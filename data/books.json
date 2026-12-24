@@ -5109,5 +5109,1031 @@
       "published": "2015-08-06",
       "pages": 192
     }
+  },
+  "h639194": {
+    "title": "恋愛ってなんだろう？",
+    "author": "大森 美佐 著",
+    "url": "https://www.heibonsha.co.jp/book/b639194.html",
+    "amazon": "https://www.amazon.co.jp/dp/4582839444",
+    "cover": {
+      "credit": "大森 美佐 著『恋愛ってなんだろう？』（平凡社刊）",
+      "evidence": "https://www.heibonsha.co.jp/news/n65270.html",
+      "file": "9784582839449.jpg",
+      "image": "https://www.heibonsha.co.jp/images/book/639194.jpg",
+      "publisher": "平凡社",
+      "source": "https://www.heibonsha.co.jp/book/b639194.html",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.heibonsha.co.jp/news/n65270.html",
+      "conditions": "書籍紹介目的、出版社公式書影をトリミング・改変・合成せず、全著訳者名・書名・出版社名を明示する。",
+      "sha256": "3a7d504956d64141c56f0afd59064aa28098a33e894be00406b625fdc31a8c4d",
+      "width": 200,
+      "height": 294
+    },
+    "metadata": {
+      "isbn": "9784582839449",
+      "format": "4-6",
+      "published": "2024-02",
+      "pages": 224
+    }
+  },
+  "e9784781615684": {
+    "title": "生き抜くための恋愛相談",
+    "author": "桃山商事 著",
+    "url": "https://www.eastpress.co.jp/goods/detail/9784781615684",
+    "amazon": "https://www.amazon.co.jp/dp/4781615686",
+    "cover": {
+      "credit": "桃山商事 著『生き抜くための恋愛相談』（イースト・プレス刊）",
+      "evidence": "https://www.eastpress.co.jp/copyrights",
+      "file": "9784781615684.jpg",
+      "image": "https://www.eastpress.co.jp:443/img/cover_image_l/9784781615684.jpg",
+      "publisher": "イースト・プレス",
+      "source": "https://www.eastpress.co.jp/goods/detail/9784781615684",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.eastpress.co.jp/copyrights",
+      "conditions": "書籍紹介目的の公式書影を加工せず、全著訳者名・書名・出版社名を明示する。",
+      "sha256": "a1672c59f620481e7913ee327179225b4ef64eb521be7a69ded4647f595b47b6",
+      "width": 800,
+      "height": 1175
+    },
+    "metadata": {
+      "isbn": "9784781615684",
+      "format": "四六判",
+      "published": "2017-09-05",
+      "pages": 224
+    }
+  },
+  "e9784781671840": {
+    "title": "モテとか愛され以外の恋愛のすべて",
+    "author": "桃山商事 著",
+    "url": "https://www.eastpress.co.jp/goods/detail/9784781671840",
+    "amazon": "https://www.amazon.co.jp/dp/4781671845",
+    "cover": {
+      "credit": "桃山商事 著『モテとか愛され以外の恋愛のすべて』（イースト・プレス刊）",
+      "evidence": "https://www.eastpress.co.jp/copyrights",
+      "file": "9784781671840.jpg",
+      "image": "https://www.eastpress.co.jp:443/img/cover_image_l/9784781671840.jpg",
+      "publisher": "イースト・プレス",
+      "source": "https://www.eastpress.co.jp/goods/detail/9784781671840",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.eastpress.co.jp/copyrights",
+      "conditions": "書籍紹介目的の公式書影を加工せず、全著訳者名・書名・出版社名を明示する。",
+      "sha256": "6f38477b54ee31d0ab9551af62707fe717ce1a32bb2acd757327b737e7599bc3",
+      "width": 355,
+      "height": 500
+    },
+    "metadata": {
+      "isbn": "9784781671840",
+      "format": "文庫判",
+      "published": "2019-06-07",
+      "pages": 312
+    }
+  },
+  "h678059": {
+    "title": "宇野千代のことば 書いて、恋して、おしゃれして",
+    "author": "宇野 千代 著",
+    "url": "https://www.heibonsha.co.jp/book/b678059.html",
+    "amazon": "https://www.amazon.co.jp/dp/4582861113",
+    "cover": {
+      "credit": "宇野 千代 著『宇野千代のことば 書いて、恋して、おしゃれして』（平凡社刊）",
+      "evidence": "https://www.heibonsha.co.jp/news/n65270.html",
+      "file": "9784582861112.jpg",
+      "image": "https://www.heibonsha.co.jp/images/book/678059.jpg",
+      "publisher": "平凡社",
+      "source": "https://www.heibonsha.co.jp/book/b678059.html",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.heibonsha.co.jp/news/n65270.html",
+      "conditions": "書籍紹介目的、出版社公式書影をトリミング・改変・合成せず、全著訳者名・書名・出版社名を明示する。",
+      "sha256": "a6c73c18bdeef85d9eeb7a6763607b0170e055d044a75ac8f5f66949c5316ac8",
+      "width": 183,
+      "height": 300
+    },
+    "metadata": {
+      "isbn": "9784582861112",
+      "format": "新書",
+      "published": "2026-08",
+      "pages": 224
+    }
+  },
+  "h561030": {
+    "title": "河合隼雄 物語とたましい",
+    "author": "河合 隼雄 著",
+    "url": "https://www.heibonsha.co.jp/book/b561030.html",
+    "amazon": "https://www.amazon.co.jp/dp/4582531792",
+    "cover": {
+      "credit": "河合 隼雄 著『河合隼雄 物語とたましい』（平凡社刊）",
+      "evidence": "https://www.heibonsha.co.jp/news/n65270.html",
+      "file": "9784582531794.jpg",
+      "image": "https://www.heibonsha.co.jp/images/book/561030.jpg",
+      "publisher": "平凡社",
+      "source": "https://www.heibonsha.co.jp/book/b561030.html",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.heibonsha.co.jp/news/n65270.html",
+      "conditions": "書籍紹介目的、出版社公式書影をトリミング・改変・合成せず、全著訳者名・書名・出版社名を明示する。",
+      "sha256": "0fd05d6a026755ea60449b666f02d960a542d7f4e6975dfc64aa3bad784c1cda",
+      "width": 190,
+      "height": 300
+    },
+    "metadata": {
+      "isbn": "9784582531794",
+      "format": "B6変",
+      "published": "2021-05",
+      "pages": 224
+    }
+  },
+  "h457707": {
+    "title": "今和次郎 思い出の品の整理学",
+    "author": "今 和次郎 著",
+    "url": "https://www.heibonsha.co.jp/book/b457707.html",
+    "amazon": "https://www.amazon.co.jp/dp/4582531733",
+    "cover": {
+      "credit": "今 和次郎 著『今和次郎 思い出の品の整理学』（平凡社刊）",
+      "evidence": "https://www.heibonsha.co.jp/news/n65270.html",
+      "file": "9784582531732.jpg",
+      "image": "https://www.heibonsha.co.jp/images/book/457707.jpg",
+      "publisher": "平凡社",
+      "source": "https://www.heibonsha.co.jp/book/b457707.html",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.heibonsha.co.jp/news/n65270.html",
+      "conditions": "書籍紹介目的、出版社公式書影をトリミング・改変・合成せず、全著訳者名・書名・出版社名を明示する。",
+      "sha256": "9cca4be0d563212b291658b91ec2fbf3300976459d51492ad9f163ef927ea437",
+      "width": 189,
+      "height": 300
+    },
+    "metadata": {
+      "isbn": "9784582531732",
+      "format": "B6変",
+      "published": "2019-08",
+      "pages": 224
+    }
+  },
+  "h674326": {
+    "title": "作家と住まい",
+    "author": "平凡社編集部 編",
+    "url": "https://www.heibonsha.co.jp/book/b674326.html",
+    "amazon": "https://www.amazon.co.jp/dp/4582747183",
+    "cover": {
+      "credit": "平凡社編集部 編『作家と住まい』（平凡社刊）",
+      "evidence": "https://www.heibonsha.co.jp/news/n65270.html",
+      "file": "9784582747188.jpg",
+      "image": "https://www.heibonsha.co.jp/images/book/674326.jpg",
+      "publisher": "平凡社",
+      "source": "https://www.heibonsha.co.jp/book/b674326.html",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.heibonsha.co.jp/news/n65270.html",
+      "conditions": "書籍紹介目的、出版社公式書影をトリミング・改変・合成せず、全著訳者名・書名・出版社名を明示する。",
+      "sha256": "6a5500383d7048dfb8b255a4f20abf50130ffe02a66909c8285887c57b43a686",
+      "width": 200,
+      "height": 275
+    },
+    "metadata": {
+      "isbn": "9784582747188",
+      "format": "B6変",
+      "published": "2026-04",
+      "pages": 280
+    }
+  },
+  "e9784781651248": {
+    "title": "ドリーム・ハラスメント 「夢」で若者を追い詰める大人たち",
+    "author": "高部大問 著",
+    "url": "https://www.eastpress.co.jp/goods/detail/9784781651248",
+    "amazon": "https://www.amazon.co.jp/dp/4781651240",
+    "cover": {
+      "credit": "高部大問 著『ドリーム・ハラスメント 「夢」で若者を追い詰める大人たち』（イースト・プレス刊）",
+      "evidence": "https://www.eastpress.co.jp/copyrights",
+      "file": "9784781651248.jpg",
+      "image": "https://www.eastpress.co.jp:443/img/cover_image_l/9784781651248.jpg",
+      "publisher": "イースト・プレス",
+      "source": "https://www.eastpress.co.jp/goods/detail/9784781651248",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.eastpress.co.jp/copyrights",
+      "conditions": "書籍紹介目的の公式書影を加工せず、全著訳者名・書名・出版社名を明示する。",
+      "sha256": "70d0fccde9888d1befbfa58d1018caea76eb58dd5a635c9f34e8038a0dc3c189",
+      "width": 312,
+      "height": 500
+    },
+    "metadata": {
+      "isbn": "9784781651248",
+      "format": "新書判",
+      "published": "2020-06-10",
+      "pages": 280
+    }
+  },
+  "h645410": {
+    "title": "日本の台所とキッチン一〇〇年物語",
+    "author": "阿古 真理 著",
+    "url": "https://www.heibonsha.co.jp/book/b645410.html",
+    "amazon": "https://www.amazon.co.jp/dp/4582544797",
+    "cover": {
+      "credit": "阿古 真理 著『日本の台所とキッチン一〇〇年物語』（平凡社刊）",
+      "evidence": "https://www.heibonsha.co.jp/news/n65270.html",
+      "file": "9784582544794.jpg",
+      "image": "https://www.heibonsha.co.jp/images/book/645410.jpg",
+      "publisher": "平凡社",
+      "source": "https://www.heibonsha.co.jp/book/b645410.html",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.heibonsha.co.jp/news/n65270.html",
+      "conditions": "書籍紹介目的、出版社公式書影をトリミング・改変・合成せず、全著訳者名・書名・出版社名を明示する。",
+      "sha256": "bcb6055e664826a8c8e3200074585d4fc265047c083e6c69ece0e31b95757503",
+      "width": 200,
+      "height": 289
+    },
+    "metadata": {
+      "isbn": "9784582544794",
+      "format": "4-6",
+      "published": "2024-06",
+      "pages": 385
+    }
+  },
+  "e9784781618944": {
+    "title": "読書する女たち フェミニズムの名著は私の人生をどう変えたか",
+    "author": "ステファニー・スタール 著 / 伊達尚美 翻訳",
+    "url": "https://www.eastpress.co.jp/goods/detail/9784781618944",
+    "amazon": "https://www.amazon.co.jp/dp/4781618944",
+    "cover": {
+      "credit": "ステファニー・スタール 著 / 伊達尚美 翻訳『読書する女たち フェミニズムの名著は私の人生をどう変えたか』（イースト・プレス刊）",
+      "evidence": "https://www.eastpress.co.jp/copyrights",
+      "file": "9784781618944.jpg",
+      "image": "https://www.eastpress.co.jp:443/img/cover_image_l/9784781618944.jpg",
+      "publisher": "イースト・プレス",
+      "source": "https://www.eastpress.co.jp/goods/detail/9784781618944",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.eastpress.co.jp/copyrights",
+      "conditions": "書籍紹介目的の公式書影を加工せず、全著訳者名・書名・出版社名を明示する。",
+      "sha256": "3ac48210eb98956a926a1bafba1b16e4b12fb2016c6bfbb04f89562b52b89e05",
+      "width": 340,
+      "height": 500
+    },
+    "metadata": {
+      "isbn": "9784781618944",
+      "format": "四六判",
+      "published": "2020-06-17",
+      "pages": 352
+    }
+  },
+  "e9784781625003": {
+    "title": "CHOICE 人生を自分で選ぶための「性」の知識 増補版",
+    "author": "シオリーヌ（大貫詩織） 著",
+    "url": "https://www.eastpress.co.jp/goods/detail/9784781625003",
+    "amazon": "https://www.amazon.co.jp/dp/4781625002",
+    "cover": {
+      "credit": "シオリーヌ（大貫詩織） 著『CHOICE 人生を自分で選ぶための「性」の知識 増補版』（イースト・プレス刊）",
+      "evidence": "https://www.eastpress.co.jp/copyrights",
+      "file": "9784781625003.jpg",
+      "image": "https://www.eastpress.co.jp:443/img/cover_image_l/9784781625003.jpg",
+      "publisher": "イースト・プレス",
+      "source": "https://www.eastpress.co.jp/goods/detail/9784781625003",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.eastpress.co.jp/copyrights",
+      "conditions": "書籍紹介目的の公式書影を加工せず、全著訳者名・書名・出版社名を明示する。",
+      "sha256": "8340c3e33d41d29915da434c8ab4994be49e9b3d524ee5a04ed9e6b2d9e459f1",
+      "width": 341,
+      "height": 500
+    },
+    "metadata": {
+      "isbn": "9784781625003",
+      "format": "四六判",
+      "published": "2025-10-20",
+      "pages": 208
+    }
+  },
+  "e9784781621524": {
+    "title": "ひとつにならない 発達障害者がセックスについて語ること",
+    "author": "横道誠 著",
+    "url": "https://www.eastpress.co.jp/goods/detail/9784781621524",
+    "amazon": "https://www.amazon.co.jp/dp/478162152X",
+    "cover": {
+      "credit": "横道誠 著『ひとつにならない 発達障害者がセックスについて語ること』（イースト・プレス刊）",
+      "evidence": "https://www.eastpress.co.jp/copyrights",
+      "file": "9784781621524.jpg",
+      "image": "https://www.eastpress.co.jp:443/img/cover_image_l/9784781621524.jpg",
+      "publisher": "イースト・プレス",
+      "source": "https://www.eastpress.co.jp/goods/detail/9784781621524",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.eastpress.co.jp/copyrights",
+      "conditions": "書籍紹介目的の公式書影を加工せず、全著訳者名・書名・出版社名を明示する。",
+      "sha256": "4926807cba6bd9699dd5bd045776ce028b78926250c2d439d0000bb177001ead",
+      "width": 341,
+      "height": 500
+    },
+    "metadata": {
+      "isbn": "9784781621524",
+      "format": "四六判",
+      "published": "2023-01-13",
+      "pages": 232
+    }
+  },
+  "h681146": {
+    "title": "100本のネジをゆるめる",
+    "author": "しりあがり 寿 著",
+    "url": "https://www.heibonsha.co.jp/book/b681146.html",
+    "amazon": "https://www.amazon.co.jp/dp/4582839797",
+    "cover": {
+      "credit": "しりあがり 寿 著『100本のネジをゆるめる』（平凡社刊）",
+      "evidence": "https://www.heibonsha.co.jp/news/n65270.html",
+      "file": "9784582839791.jpg",
+      "image": "https://www.heibonsha.co.jp/images/book/681146.jpg",
+      "publisher": "平凡社",
+      "source": "https://www.heibonsha.co.jp/book/b681146.html",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.heibonsha.co.jp/news/n65270.html",
+      "conditions": "書籍紹介目的、出版社公式書影をトリミング・改変・合成せず、全著訳者名・書名・出版社名を明示する。",
+      "sha256": "53d2a1bdd96279b80c0f0c9c130f857236a533c2360a4dc131a0fc72d5c06f91",
+      "width": 200,
+      "height": 294
+    },
+    "metadata": {
+      "isbn": "9784582839791",
+      "format": "4-6",
+      "published": "2026-12",
+      "pages": 172
+    }
+  },
+  "h665172": {
+    "title": "ルッキズムってなんだろう？ ─ みんなで考える外見のこと",
+    "author": "西倉 実季 著",
+    "url": "https://www.heibonsha.co.jp/book/b665172.html",
+    "amazon": "https://www.amazon.co.jp/dp/4582839894",
+    "cover": {
+      "credit": "西倉 実季 著『ルッキズムってなんだろう？ ─ みんなで考える外見のこと』（平凡社刊）",
+      "evidence": "https://www.heibonsha.co.jp/news/n65270.html",
+      "file": "9784582839890.jpg",
+      "image": "https://www.heibonsha.co.jp/images/book/665172.jpg",
+      "publisher": "平凡社",
+      "source": "https://www.heibonsha.co.jp/book/b665172.html",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.heibonsha.co.jp/news/n65270.html",
+      "conditions": "書籍紹介目的、出版社公式書影をトリミング・改変・合成せず、全著訳者名・書名・出版社名を明示する。",
+      "sha256": "423b0575118ab87e876aac7ad475af622dba24d3a1ddaddb33d2393e3bc5e64b",
+      "width": 200,
+      "height": 294
+    },
+    "metadata": {
+      "isbn": "9784582839890",
+      "format": "4-6",
+      "published": "2025-08",
+      "pages": 216
+    }
+  },
+  "h647345": {
+    "title": "作家とおしゃれ",
+    "author": "平凡社編集部 編",
+    "url": "https://www.heibonsha.co.jp/book/b647345.html",
+    "amazon": "https://www.amazon.co.jp/dp/4582747159",
+    "cover": {
+      "credit": "平凡社編集部 編『作家とおしゃれ』（平凡社刊）",
+      "evidence": "https://www.heibonsha.co.jp/news/n65270.html",
+      "file": "9784582747157.jpg",
+      "image": "https://www.heibonsha.co.jp/images/book/647345.png",
+      "publisher": "平凡社",
+      "source": "https://www.heibonsha.co.jp/book/b647345.html",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.heibonsha.co.jp/news/n65270.html",
+      "conditions": "書籍紹介目的、出版社公式書影をトリミング・改変・合成せず、全著訳者名・書名・出版社名を明示する。",
+      "sha256": "52d930bdf1934926e4f572ed1a9e5e0a1c4d5ca2d4f6fc34a3b19d509a058b98",
+      "width": 200,
+      "height": 274
+    },
+    "metadata": {
+      "isbn": "9784582747157",
+      "format": "B6変",
+      "published": "2024-09",
+      "pages": 256
+    }
+  },
+  "e9784781622439": {
+    "title": "MY BASIC,MY ICONS 10年後も着たい服",
+    "author": "福田麻琴 著",
+    "url": "https://www.eastpress.co.jp/goods/detail/9784781622439",
+    "amazon": "https://www.amazon.co.jp/dp/4781622437",
+    "cover": {
+      "credit": "福田麻琴 著『MY BASIC,MY ICONS 10年後も着たい服』（イースト・プレス刊）",
+      "evidence": "https://www.eastpress.co.jp/copyrights",
+      "file": "9784781622439.jpg",
+      "image": "https://www.eastpress.co.jp:443/img/cover_image_l/9784781622439.jpg",
+      "publisher": "イースト・プレス",
+      "source": "https://www.eastpress.co.jp/goods/detail/9784781622439",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.eastpress.co.jp/copyrights",
+      "conditions": "書籍紹介目的の公式書影を加工せず、全著訳者名・書名・出版社名を明示する。",
+      "sha256": "26406716c2c357ac84531e401a814345e58df23215e86e6c0bd1f0f53d60429e",
+      "width": 341,
+      "height": 500
+    },
+    "metadata": {
+      "isbn": "9784781622439",
+      "format": "四六判",
+      "published": "2023-09-12",
+      "pages": 192
+    }
+  },
+  "e9784781619569": {
+    "title": "生きるために毒親から逃げました。",
+    "author": "尾添椿 著",
+    "url": "https://www.eastpress.co.jp/goods/detail/9784781619569",
+    "amazon": "https://www.amazon.co.jp/dp/4781619568",
+    "cover": {
+      "credit": "尾添椿 著『生きるために毒親から逃げました。』（イースト・プレス刊）",
+      "evidence": "https://www.eastpress.co.jp/copyrights",
+      "file": "9784781619569.jpg",
+      "image": "https://www.eastpress.co.jp:443/img/cover_image_l/9784781619569.jpg",
+      "publisher": "イースト・プレス",
+      "source": "https://www.eastpress.co.jp/goods/detail/9784781619569",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.eastpress.co.jp/copyrights",
+      "conditions": "書籍紹介目的の公式書影を加工せず、全著訳者名・書名・出版社名を明示する。",
+      "sha256": "fc424be2ed8f29d80f8503927902b340dc928f66153dacbbe61441403f9ff6c9",
+      "width": 353,
+      "height": 500
+    },
+    "metadata": {
+      "isbn": "9784781619569",
+      "format": "A5判",
+      "published": "2021-02-17",
+      "pages": 168
+    }
+  },
+  "h625253": {
+    "title": "思春期のしんどさってなんだろう？ ─ あなたと考えたいあなたを苦しめる社会の問題",
+    "author": "鴻巣 麻里香 著",
+    "url": "https://www.heibonsha.co.jp/book/b625253.html",
+    "amazon": "https://www.amazon.co.jp/dp/4582839282",
+    "cover": {
+      "credit": "鴻巣 麻里香 著『思春期のしんどさってなんだろう？ ─ あなたと考えたいあなたを苦しめる社会の問題』（平凡社刊）",
+      "evidence": "https://www.heibonsha.co.jp/news/n65270.html",
+      "file": "9784582839289.jpg",
+      "image": "https://www.heibonsha.co.jp/images/book/625253.jpg",
+      "publisher": "平凡社",
+      "source": "https://www.heibonsha.co.jp/book/b625253.html",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.heibonsha.co.jp/news/n65270.html",
+      "conditions": "書籍紹介目的、出版社公式書影をトリミング・改変・合成せず、全著訳者名・書名・出版社名を明示する。",
+      "sha256": "b2a1845cebb7b012c310f158b1d9725a5cf4ccde95006f13ac2d4d9282a1f430",
+      "width": 200,
+      "height": 298
+    },
+    "metadata": {
+      "isbn": "9784582839289",
+      "format": "4-6",
+      "published": "2023-06",
+      "pages": 224
+    }
+  },
+  "e9784781620923": {
+    "title": "葬儀屋さんになったわけ",
+    "author": "はがあおい 著",
+    "url": "https://www.eastpress.co.jp/goods/detail/9784781620923",
+    "amazon": "https://www.amazon.co.jp/dp/4781620922",
+    "cover": {
+      "credit": "はがあおい 著『葬儀屋さんになったわけ』（イースト・プレス刊）",
+      "evidence": "https://www.eastpress.co.jp/copyrights",
+      "file": "9784781620923.jpg",
+      "image": "https://www.eastpress.co.jp:443/img/cover_image_l/9784781620923.jpg",
+      "publisher": "イースト・プレス",
+      "source": "https://www.eastpress.co.jp/goods/detail/9784781620923",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.eastpress.co.jp/copyrights",
+      "conditions": "書籍紹介目的の公式書影を加工せず、全著訳者名・書名・出版社名を明示する。",
+      "sha256": "f0ecb733c616a4a8d9f84b62be41fbe3241e330ff5636f16a7609c24034263c3",
+      "width": 353,
+      "height": 500
+    },
+    "metadata": {
+      "isbn": "9784781620923",
+      "format": "A5判",
+      "published": "2022-06-17",
+      "pages": 160
+    }
+  },
+  "h557463": {
+    "title": "作家と猫",
+    "author": "平凡社 編 夏目漱石、谷崎潤一郎、石井桃子、佐野洋子、中島らも、水木しげる ほか 著",
+    "url": "https://www.heibonsha.co.jp/book/b557463.html",
+    "amazon": "https://www.amazon.co.jp/dp/4582747116",
+    "cover": {
+      "credit": "平凡社 編 夏目漱石、谷崎潤一郎、石井桃子、佐野洋子、中島らも、水木しげる ほか 著『作家と猫』（平凡社刊）",
+      "evidence": "https://www.heibonsha.co.jp/news/n65270.html",
+      "file": "9784582747119.jpg",
+      "image": "https://www.heibonsha.co.jp/images/book/557463.jpg",
+      "publisher": "平凡社",
+      "source": "https://www.heibonsha.co.jp/book/b557463.html",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.heibonsha.co.jp/news/n65270.html",
+      "conditions": "書籍紹介目的、出版社公式書影をトリミング・改変・合成せず、全著訳者名・書名・出版社名を明示する。",
+      "sha256": "337a58fba4504dc8b473fc1fd9f32b1df122de0e35d810e1fad80e9ca786e37c",
+      "width": 200,
+      "height": 275
+    },
+    "metadata": {
+      "isbn": "9784582747119",
+      "format": "B6変",
+      "published": "2021-03",
+      "pages": 304
+    }
+  },
+  "e9784781680750": {
+    "title": "文豪の愛した猫",
+    "author": "開発社 編著",
+    "url": "https://www.eastpress.co.jp/goods/detail/9784781680750",
+    "amazon": "https://www.amazon.co.jp/dp/4781680755",
+    "cover": {
+      "credit": "開発社 編著『文豪の愛した猫』（イースト・プレス刊）",
+      "evidence": "https://www.eastpress.co.jp/copyrights",
+      "file": "9784781680750.jpg",
+      "image": "https://www.eastpress.co.jp:443/img/cover_image_l/9784781680750.jpg",
+      "publisher": "イースト・プレス",
+      "source": "https://www.eastpress.co.jp/goods/detail/9784781680750",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.eastpress.co.jp/copyrights",
+      "conditions": "書籍紹介目的の公式書影を加工せず、全著訳者名・書名・出版社名を明示する。",
+      "sha256": "3f07c12d3844ed4c891a3b110902beef9d14f000328f04b2b7fd9177a721da9a",
+      "width": 312,
+      "height": 500
+    },
+    "metadata": {
+      "isbn": "9784781680750",
+      "format": "新書判",
+      "published": "2021-09-10",
+      "pages": 192
+    }
+  },
+  "h673086": {
+    "title": "小さな古民家に暮らす ─ 受け継ぎ、直し、住みこなす",
+    "author": "別冊太陽編集部 編",
+    "url": "https://www.heibonsha.co.jp/book/b673086.html",
+    "amazon": "https://www.amazon.co.jp/dp/4582946372",
+    "cover": {
+      "credit": "別冊太陽編集部 編『小さな古民家に暮らす ─ 受け継ぎ、直し、住みこなす』（平凡社刊）",
+      "evidence": "https://www.heibonsha.co.jp/news/n65270.html",
+      "file": "9784582946376.jpg",
+      "image": "https://www.heibonsha.co.jp/images/book/673086.jpg",
+      "publisher": "平凡社",
+      "source": "https://www.heibonsha.co.jp/book/b673086.html",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.heibonsha.co.jp/news/n65270.html",
+      "conditions": "書籍紹介目的、出版社公式書影をトリミング・改変・合成せず、全著訳者名・書名・出版社名を明示する。",
+      "sha256": "21e0ec1bb0ac76664b54265744725c6efe1586c487e54b8009d1edd49f35d23b",
+      "width": 200,
+      "height": 264
+    },
+    "metadata": {
+      "isbn": "9784582946376",
+      "format": "A4変",
+      "published": "2026-04",
+      "pages": 128
+    }
+  },
+  "h553132": {
+    "title": "松田道雄 子どものものさし",
+    "author": "松田 道雄 著",
+    "url": "https://www.heibonsha.co.jp/book/b553132.html",
+    "amazon": "https://www.amazon.co.jp/dp/4582531784",
+    "cover": {
+      "credit": "松田 道雄 著『松田道雄 子どものものさし』（平凡社刊）",
+      "evidence": "https://www.heibonsha.co.jp/news/n65270.html",
+      "file": "9784582531787.jpg",
+      "image": "https://www.heibonsha.co.jp/images/book/553132.jpg",
+      "publisher": "平凡社",
+      "source": "https://www.heibonsha.co.jp/book/b553132.html",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.heibonsha.co.jp/news/n65270.html",
+      "conditions": "書籍紹介目的、出版社公式書影をトリミング・改変・合成せず、全著訳者名・書名・出版社名を明示する。",
+      "sha256": "25f8817c0e7febf50bc5e663a30b10b8f8615a7c817f7a0a15ff67a1268e8241",
+      "width": 188,
+      "height": 300
+    },
+    "metadata": {
+      "isbn": "9784582531787",
+      "format": "B6変",
+      "published": "2021-02",
+      "pages": 224
+    }
+  },
+  "e9784781617770": {
+    "title": "北欧！自由気ままに子連れ旅",
+    "author": "織田博子 著",
+    "url": "https://www.eastpress.co.jp/goods/detail/9784781617770",
+    "amazon": "https://www.amazon.co.jp/dp/4781617778",
+    "cover": {
+      "credit": "織田博子 著『北欧！自由気ままに子連れ旅』（イースト・プレス刊）",
+      "evidence": "https://www.eastpress.co.jp/copyrights",
+      "file": "9784781617770.jpg",
+      "image": "https://www.eastpress.co.jp:443/img/cover_image_l/9784781617770.jpg",
+      "publisher": "イースト・プレス",
+      "source": "https://www.eastpress.co.jp/goods/detail/9784781617770",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.eastpress.co.jp/copyrights",
+      "conditions": "書籍紹介目的の公式書影を加工せず、全著訳者名・書名・出版社名を明示する。",
+      "sha256": "bedb4317f613e7555f801174b8ab405fddbfa14f76281b2031f7b0780faa9c51",
+      "width": 800,
+      "height": 1135
+    },
+    "metadata": {
+      "isbn": "9784781617770",
+      "format": "A5判",
+      "published": "2019-04-10",
+      "pages": 176
+    }
+  },
+  "h643615": {
+    "title": "こんなふうに、暮らしと人を書いてきた",
+    "author": "大平 一枝 著",
+    "url": "https://www.heibonsha.co.jp/book/b643615.html",
+    "amazon": "https://www.amazon.co.jp/dp/4582839622",
+    "cover": {
+      "credit": "大平 一枝 著『こんなふうに、暮らしと人を書いてきた』（平凡社刊）",
+      "evidence": "https://www.heibonsha.co.jp/news/n65270.html",
+      "file": "9784582839623.jpg",
+      "image": "https://www.heibonsha.co.jp/images/book/643615.jpg",
+      "publisher": "平凡社",
+      "source": "https://www.heibonsha.co.jp/book/b643615.html",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.heibonsha.co.jp/news/n65270.html",
+      "conditions": "書籍紹介目的、出版社公式書影をトリミング・改変・合成せず、全著訳者名・書名・出版社名を明示する。",
+      "sha256": "9d0ed76fe9977c1bf652a0a71691b3c940f1b5dc0d345dd5d38cba9cf5224a8c",
+      "width": 200,
+      "height": 297
+    },
+    "metadata": {
+      "isbn": "9784582839623",
+      "format": "4-6",
+      "published": "2024-05",
+      "pages": 232
+    }
+  },
+  "h512116": {
+    "title": "こども文様じてん",
+    "author": "下中 菜穂 著",
+    "url": "https://www.heibonsha.co.jp/book/b512116.html",
+    "amazon": "https://www.amazon.co.jp/dp/4582407498",
+    "cover": {
+      "credit": "下中 菜穂 著『こども文様じてん』（平凡社刊）",
+      "evidence": "https://www.heibonsha.co.jp/news/n65270.html",
+      "file": "9784582407495.jpg",
+      "image": "https://www.heibonsha.co.jp/images/book/512116.jpg",
+      "publisher": "平凡社",
+      "source": "https://www.heibonsha.co.jp/book/b512116.html",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.heibonsha.co.jp/news/n65270.html",
+      "conditions": "書籍紹介目的、出版社公式書影をトリミング・改変・合成せず、全著訳者名・書名・出版社名を明示する。",
+      "sha256": "fa0771d2b886b5fa745f94fa0263fe45d1e3cdc85201e28bc0a29ad0994b7503",
+      "width": 200,
+      "height": 261
+    },
+    "metadata": {
+      "isbn": "9784582407495",
+      "format": "A4変",
+      "published": "2020-07",
+      "pages": 48
+    }
+  },
+  "h678072": {
+    "title": "スポーツってなんだろう？ ─ あなたと考えたい自由にスポーツを楽しむこと",
+    "author": "平尾 剛 著",
+    "url": "https://www.heibonsha.co.jp/book/b678072.html",
+    "amazon": "https://www.amazon.co.jp/dp/4582840108",
+    "cover": {
+      "credit": "平尾 剛 著『スポーツってなんだろう？ ─ あなたと考えたい自由にスポーツを楽しむこと』（平凡社刊）",
+      "evidence": "https://www.heibonsha.co.jp/news/n65270.html",
+      "file": "9784582840100.jpg",
+      "image": "https://www.heibonsha.co.jp/images/book/678072.jpg",
+      "publisher": "平凡社",
+      "source": "https://www.heibonsha.co.jp/book/b678072.html",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.heibonsha.co.jp/news/n65270.html",
+      "conditions": "書籍紹介目的、出版社公式書影をトリミング・改変・合成せず、全著訳者名・書名・出版社名を明示する。",
+      "sha256": "6d057c1becc180f1e9c41529e944a4e635712fb64e98b5ce2d6b589c3b4f5126",
+      "width": 200,
+      "height": 294
+    },
+    "metadata": {
+      "isbn": "9784582840100",
+      "format": "4-6",
+      "published": "2026-08",
+      "pages": 224
+    }
+  },
+  "h678813": {
+    "title": "闇の広告史 ─ プロパガンダからターゲティング広告まで",
+    "author": "亀田 真澄 著",
+    "url": "https://www.heibonsha.co.jp/book/b678813.html",
+    "amazon": "https://www.amazon.co.jp/dp/4582861148",
+    "cover": {
+      "credit": "亀田 真澄 著『闇の広告史 ─ プロパガンダからターゲティング広告まで』（平凡社刊）",
+      "evidence": "https://www.heibonsha.co.jp/news/n65270.html",
+      "file": "9784582861143.jpg",
+      "image": "https://www.heibonsha.co.jp/images/book/678813.jpg",
+      "publisher": "平凡社",
+      "source": "https://www.heibonsha.co.jp/book/b678813.html",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.heibonsha.co.jp/news/n65270.html",
+      "conditions": "書籍紹介目的、出版社公式書影をトリミング・改変・合成せず、全著訳者名・書名・出版社名を明示する。",
+      "sha256": "0bb17707921054a4f579867557f4820f4cb5d13e91aac7013af0197e760893fe",
+      "width": 183,
+      "height": 300
+    },
+    "metadata": {
+      "isbn": "9784582861143",
+      "format": "新書",
+      "published": "2026-09",
+      "pages": 296
+    }
+  },
+  "h591905": {
+    "title": "平等ってなんだろう？ ─ あなたと考えたい身近な社会の不平等",
+    "author": "齋藤 純一 著",
+    "url": "https://www.heibonsha.co.jp/book/b591905.html",
+    "amazon": "https://www.amazon.co.jp/dp/4582838820",
+    "cover": {
+      "credit": "齋藤 純一 著『平等ってなんだろう？ ─ あなたと考えたい身近な社会の不平等』（平凡社刊）",
+      "evidence": "https://www.heibonsha.co.jp/news/n65270.html",
+      "file": "9784582838824.jpg",
+      "image": "https://www.heibonsha.co.jp/images/book/591905.jpg",
+      "publisher": "平凡社",
+      "source": "https://www.heibonsha.co.jp/book/b591905.html",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.heibonsha.co.jp/news/n65270.html",
+      "conditions": "書籍紹介目的、出版社公式書影をトリミング・改変・合成せず、全著訳者名・書名・出版社名を明示する。",
+      "sha256": "ac37d5499a7d4c6ff6e34780dd89105c72de5e4af38ff22ea342e01bab9e3025",
+      "width": 200,
+      "height": 292
+    },
+    "metadata": {
+      "isbn": "9784582838824",
+      "format": "4-6",
+      "published": "2021-11",
+      "pages": 208
+    }
+  },
+  "e9784781621562": {
+    "title": "ざんねんな家づくり（にしない）事典",
+    "author": "倉坪茂親 著",
+    "url": "https://www.eastpress.co.jp/goods/detail/9784781621562",
+    "amazon": "https://www.amazon.co.jp/dp/4781621562",
+    "cover": {
+      "credit": "倉坪茂親 著『ざんねんな家づくり（にしない）事典』（イースト・プレス刊）",
+      "evidence": "https://www.eastpress.co.jp/copyrights",
+      "file": "9784781621562.jpg",
+      "image": "https://www.eastpress.co.jp:443/img/cover_image_l/9784781621562.jpg",
+      "publisher": "イースト・プレス",
+      "source": "https://www.eastpress.co.jp/goods/detail/9784781621562",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.eastpress.co.jp/copyrights",
+      "conditions": "書籍紹介目的の公式書影を加工せず、全著訳者名・書名・出版社名を明示する。",
+      "sha256": "145f25bda7c976bd21d6de09a559a794946b78963002a26a49b827feef5b8af6",
+      "width": 341,
+      "height": 500
+    },
+    "metadata": {
+      "isbn": "9784781621562",
+      "format": "四六判",
+      "published": "2022-12-14",
+      "pages": 256
+    }
+  },
+  "e9784781619811": {
+    "title": "世界家庭料理の旅",
+    "author": "織田博子 著",
+    "url": "https://www.eastpress.co.jp/goods/detail/9784781619811",
+    "amazon": "https://www.amazon.co.jp/dp/4781619819",
+    "cover": {
+      "credit": "織田博子 著『世界家庭料理の旅』（イースト・プレス刊）",
+      "evidence": "https://www.eastpress.co.jp/copyrights",
+      "file": "9784781619811.jpg",
+      "image": "https://www.eastpress.co.jp:443/img/cover_image_l/9784781619811.jpg",
+      "publisher": "イースト・プレス",
+      "source": "https://www.eastpress.co.jp/goods/detail/9784781619811",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.eastpress.co.jp/copyrights",
+      "conditions": "書籍紹介目的の公式書影を加工せず、全著訳者名・書名・出版社名を明示する。",
+      "sha256": "29fbe518b3a250744aa7cbfa1abfa99ed2bc5f282d8b7aead473198ff136a093",
+      "width": 353,
+      "height": 500
+    },
+    "metadata": {
+      "isbn": "9784781619811",
+      "format": "A5判",
+      "published": "2021-06-17",
+      "pages": 168
+    }
+  },
+  "e9784781625522": {
+    "title": "annasのどうぶつ刺繍 増補版",
+    "author": "川畑杏奈 著",
+    "url": "https://www.eastpress.co.jp/goods/detail/9784781625522",
+    "amazon": "https://www.amazon.co.jp/dp/4781625525",
+    "cover": {
+      "credit": "川畑杏奈 著『annasのどうぶつ刺繍 増補版』（イースト・プレス刊）",
+      "evidence": "https://www.eastpress.co.jp/copyrights",
+      "file": "9784781625522.jpg",
+      "image": "https://www.eastpress.co.jp:443/img/cover_image_l/9784781625522.jpg",
+      "publisher": "イースト・プレス",
+      "source": "https://www.eastpress.co.jp/goods/detail/9784781625522",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.eastpress.co.jp/copyrights",
+      "conditions": "書籍紹介目的の公式書影を加工せず、全著訳者名・書名・出版社名を明示する。",
+      "sha256": "a14677529c2a433839149a50d18f0f62844a268f3ee693c28fccce2879e769c2",
+      "width": 500,
+      "height": 350
+    },
+    "metadata": {
+      "isbn": "9784781625522",
+      "format": "A5判変",
+      "published": "2026-05-26",
+      "pages": 112
+    }
+  },
+  "h659321": {
+    "title": "作家とおやつ",
+    "author": "平凡社編集部 編",
+    "url": "https://www.heibonsha.co.jp/book/b659321.html",
+    "amazon": "https://www.amazon.co.jp/dp/4582747167",
+    "cover": {
+      "credit": "平凡社編集部 編『作家とおやつ』（平凡社刊）",
+      "evidence": "https://www.heibonsha.co.jp/news/n65270.html",
+      "file": "9784582747164.jpg",
+      "image": "https://www.heibonsha.co.jp/images/book/659321.jpg",
+      "publisher": "平凡社",
+      "source": "https://www.heibonsha.co.jp/book/b659321.html",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.heibonsha.co.jp/news/n65270.html",
+      "conditions": "書籍紹介目的、出版社公式書影をトリミング・改変・合成せず、全著訳者名・書名・出版社名を明示する。",
+      "sha256": "c1a50873bbc7529055583ec93a510723d6a4beaa597a37d2ff74ab8738d1a07b",
+      "width": 200,
+      "height": 275
+    },
+    "metadata": {
+      "isbn": "9784582747164",
+      "format": "B6変",
+      "published": "2025-04",
+      "pages": 288
+    }
+  },
+  "e9784781617312": {
+    "title": "夜行バスで出かけましょう",
+    "author": "小川かりん 著",
+    "url": "https://www.eastpress.co.jp/goods/detail/9784781617312",
+    "amazon": "https://www.amazon.co.jp/dp/478161731X",
+    "cover": {
+      "credit": "小川かりん 著『夜行バスで出かけましょう』（イースト・プレス刊）",
+      "evidence": "https://www.eastpress.co.jp/copyrights",
+      "file": "9784781617312.jpg",
+      "image": "https://www.eastpress.co.jp:443/img/cover_image_l/9784781617312.jpg",
+      "publisher": "イースト・プレス",
+      "source": "https://www.eastpress.co.jp/goods/detail/9784781617312",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.eastpress.co.jp/copyrights",
+      "conditions": "書籍紹介目的の公式書影を加工せず、全著訳者名・書名・出版社名を明示する。",
+      "sha256": "11109a6619ab4e552f18a4e2e3d114867f7800e445ebd511a93418ab62f21e4c",
+      "width": 355,
+      "height": 500
+    },
+    "metadata": {
+      "isbn": "9784781617312",
+      "format": "A5判",
+      "published": "2018-12-05",
+      "pages": 136
+    }
+  },
+  "h681148": {
+    "title": "夜ふけに読みたい マザーグースのおとぎ話",
+    "author": "アーサー・ラッカム 編・絵 和爾 桃子 編訳",
+    "url": "https://www.heibonsha.co.jp/book/b681148.html",
+    "amazon": "https://www.amazon.co.jp/dp/4582840221",
+    "cover": {
+      "credit": "アーサー・ラッカム 編・絵 和爾 桃子 編訳『夜ふけに読みたい マザーグースのおとぎ話』（平凡社刊）",
+      "evidence": "https://www.heibonsha.co.jp/news/n65270.html",
+      "file": "9784582840223.jpg",
+      "image": "https://www.heibonsha.co.jp/images/book/681148.jpg",
+      "publisher": "平凡社",
+      "source": "https://www.heibonsha.co.jp/book/b681148.html",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.heibonsha.co.jp/news/n65270.html",
+      "conditions": "書籍紹介目的、出版社公式書影をトリミング・改変・合成せず、全著訳者名・書名・出版社名を明示する。",
+      "sha256": "dbcdc8c5fde52c1a15c740f56cdccb6ea9f5c25ccf183064ced98c1c49643d6b",
+      "width": 200,
+      "height": 284
+    },
+    "metadata": {
+      "isbn": "9784582840223",
+      "format": "B6変",
+      "published": "2026-12",
+      "pages": 184
+    }
+  },
+  "h547335": {
+    "title": "星野道夫 約束の川",
+    "author": "星野 道夫 著",
+    "url": "https://www.heibonsha.co.jp/book/b547335.html",
+    "amazon": "https://www.amazon.co.jp/dp/4582531776",
+    "cover": {
+      "credit": "星野 道夫 著『星野道夫 約束の川』（平凡社刊）",
+      "evidence": "https://www.heibonsha.co.jp/news/n65270.html",
+      "file": "9784582531770.jpg",
+      "image": "https://www.heibonsha.co.jp/images/book/547335.jpg",
+      "publisher": "平凡社",
+      "source": "https://www.heibonsha.co.jp/book/b547335.html",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.heibonsha.co.jp/news/n65270.html",
+      "conditions": "書籍紹介目的、出版社公式書影をトリミング・改変・合成せず、全著訳者名・書名・出版社名を明示する。",
+      "sha256": "725dacb5314929b7e6c40c3a7cd945c62ad03fc5c5721f25018721a10792a608",
+      "width": 188,
+      "height": 300
+    },
+    "metadata": {
+      "isbn": "9784582531770",
+      "format": "B6変",
+      "published": "2021-02",
+      "pages": 224
+    }
+  },
+  "e9784781621326": {
+    "title": "70歳からの価齢なる人生の楽しみ方",
+    "author": "ボナ植木 著",
+    "url": "https://www.eastpress.co.jp/goods/detail/9784781621326",
+    "amazon": "https://www.amazon.co.jp/dp/4781621325",
+    "cover": {
+      "credit": "ボナ植木 著『70歳からの価齢なる人生の楽しみ方』（イースト・プレス刊）",
+      "evidence": "https://www.eastpress.co.jp/copyrights",
+      "file": "9784781621326.jpg",
+      "image": "https://www.eastpress.co.jp:443/img/cover_image_l/9784781621326.jpg",
+      "publisher": "イースト・プレス",
+      "source": "https://www.eastpress.co.jp/goods/detail/9784781621326",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.eastpress.co.jp/copyrights",
+      "conditions": "書籍紹介目的の公式書影を加工せず、全著訳者名・書名・出版社名を明示する。",
+      "sha256": "05e4331f28ffa687a75875a76f2893451b8c61a24dc4344f3be04c3699681e06",
+      "width": 341,
+      "height": 500
+    },
+    "metadata": {
+      "isbn": "9784781621326",
+      "format": "四六判",
+      "published": "2022-10-13",
+      "pages": 208
+    }
+  },
+  "e9784781621012": {
+    "title": "ドーナツのしあわせ 年間500種類食べる“ドーナツ探求家”の偏愛ノート",
+    "author": "溝呂木一美 著",
+    "url": "https://www.eastpress.co.jp/goods/detail/9784781621012",
+    "amazon": "https://www.amazon.co.jp/dp/4781621015",
+    "cover": {
+      "credit": "溝呂木一美 著『ドーナツのしあわせ 年間500種類食べる“ドーナツ探求家”の偏愛ノート』（イースト・プレス刊）",
+      "evidence": "https://www.eastpress.co.jp/copyrights",
+      "file": "9784781621012.jpg",
+      "image": "https://www.eastpress.co.jp:443/img/cover_image_l/9784781621012.jpg",
+      "publisher": "イースト・プレス",
+      "source": "https://www.eastpress.co.jp/goods/detail/9784781621012",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.eastpress.co.jp/copyrights",
+      "conditions": "書籍紹介目的の公式書影を加工せず、全著訳者名・書名・出版社名を明示する。",
+      "sha256": "8bd12b801e709c0846b2ebdcfa4de35ccd4322b8336a9ad907e1ca895f1b4af1",
+      "width": 353,
+      "height": 500
+    },
+    "metadata": {
+      "isbn": "9784781621012",
+      "format": "A5判",
+      "published": "2022-07-20",
+      "pages": 168
+    }
   }
 }
