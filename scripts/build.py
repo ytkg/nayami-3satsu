@@ -1,7 +1,7 @@
 from pathlib import Path
 import json,html,shutil,sys,hashlib
 from urllib.parse import urljoin
-ROOT=Path(__file__).resolve().parents[1]; PUBLISH='--publish' in sys.argv; OUT=ROOT/('docs' if PUBLISH else 'preview'); BASE='https://ytkg.github.io/nayami-3satsu/'
+ROOT=Path(__file__).resolve().parents[1]; PUBLISH='--publish' in sys.argv; OUT=ROOT/('docs' if PUBLISH else 'preview'); BASE='https://nayami.3satsu.com/'
 books=json.loads((ROOT/'data/books.json').read_text()); themes=json.loads((ROOT/'data/selections.json').read_text())
 GOALS={'change':('状況を変えたい','行動のヒントを見つける'),'understand':('気持ちを整理したい','考え方や見方を広げる'),'rest':('少し休みたい','物語や日々の言葉にふれる')}
 e=html.escape
@@ -69,6 +69,7 @@ for k,b in books.items():
 save(save_path,shell('本の一覧',f'<main class="wrap section"><span class="eyebrow">BOOKS</span><h2>本の一覧</h2><p class="lead">{len(books)}冊を掲載。気になった本からも悩みを探せます。</p><div class="book-index">{"".join(items)}</div></main>','../','books/'))
 if PUBLISH:
  (OUT/'.nojekyll').touch()
+ (OUT/'CNAME').write_text('nayami.3satsu.com\n')
  import xml.etree.ElementTree as ET
  root=ET.Element('urlset',xmlns='http://www.sitemaps.org/schemas/sitemap/0.9')
  for p in sorted(OUT.rglob('*.html')):
