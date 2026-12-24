@@ -4218,5 +4218,896 @@
       "price_yen": 1540
     },
     "amazon": "https://www.amazon.co.jp/dp/4781617395"
+  },
+  "s9784791628926": {
+    "title": "新版 電話応対＆敬語・話し方のビジネスマナー",
+    "author": "尾形圭子／監修",
+    "url": "https://www.seitosha.co.jp/book/9784791628926/",
+    "amazon": "https://www.amazon.co.jp/dp/4791628926",
+    "cover": {
+      "credit": "尾形圭子／監修『新版 電話応対＆敬語・話し方のビジネスマナー』（西東社刊）",
+      "evidence": "https://www.seitosha.co.jp/copyright/",
+      "file": "9784791628926.jpg",
+      "image": "https://www.seitosha.co.jp/cover/9784791628926.jpg",
+      "publisher": "西東社",
+      "source": "https://www.seitosha.co.jp/book/9784791628926/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.seitosha.co.jp/copyright/",
+      "conditions": "書籍紹介に限り、出版社公式書影を加工せず、書名・著者名・出版社名を明示する。",
+      "sha256": "24e3e2d236aa90a56785076d669fc0af26f3702976973198468920a33778f5da",
+      "width": 480,
+      "height": 685
+    },
+    "metadata": {
+      "isbn": "9784791628926",
+      "format": "B6",
+      "published": "2020-02-07",
+      "pages": 192
+    }
+  },
+  "s9784791621668": {
+    "title": "デキる社会人になる！基本のビジネスマナー",
+    "author": "相部博子／監修",
+    "url": "https://www.seitosha.co.jp/book/9784791621668/",
+    "amazon": "https://www.amazon.co.jp/dp/4791621662",
+    "cover": {
+      "credit": "相部博子／監修『デキる社会人になる！基本のビジネスマナー』（西東社刊）",
+      "evidence": "https://www.seitosha.co.jp/copyright/",
+      "file": "9784791621668.jpg",
+      "image": "https://www.seitosha.co.jp/cover/9784791621668.jpg",
+      "publisher": "西東社",
+      "source": "https://www.seitosha.co.jp/book/9784791621668/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.seitosha.co.jp/copyright/",
+      "conditions": "書籍紹介に限り、出版社公式書影を加工せず、書名・著者名・出版社名を明示する。",
+      "sha256": "4c2a24b23608d4bcaf4c7dca24117b3aaca5cbb1cb754854cb43a335a4c3f676",
+      "width": 694,
+      "height": 985
+    },
+    "metadata": {
+      "isbn": "9784791621668",
+      "format": "A5",
+      "published": "2014-03-13",
+      "pages": 208
+    }
+  },
+  "s9784791634347": {
+    "title": "ひと言で印象が変わる 言いかえの「語彙力」2496",
+    "author": "西東社編集部／編",
+    "url": "https://www.seitosha.co.jp/book/9784791634347/",
+    "amazon": "https://www.amazon.co.jp/dp/4791634349",
+    "cover": {
+      "credit": "西東社編集部／編『ひと言で印象が変わる 言いかえの「語彙力」2496』（西東社刊）",
+      "evidence": "https://www.seitosha.co.jp/copyright/",
+      "file": "9784791634347.jpg",
+      "image": "https://www.seitosha.co.jp/wp-content/uploads/2025/05/3434_cover.jpg",
+      "publisher": "西東社",
+      "source": "https://www.seitosha.co.jp/book/9784791634347/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.seitosha.co.jp/copyright/",
+      "conditions": "書籍紹介に限り、出版社公式書影を加工せず、書名・著者名・出版社名を明示する。",
+      "sha256": "3d5a5395c5fe48b1bcd2f9cfb63c83c02eec322120c62e3927e69b7a54fa9267",
+      "width": 1515,
+      "height": 2151
+    },
+    "metadata": {
+      "isbn": "9784791634347",
+      "format": "B6",
+      "published": "2025-06-13",
+      "pages": 320
+    }
+  },
+  "s9784791632053": {
+    "title": "イラスト＆図解 知識ゼロでも楽しく読める！人間関係の心理学",
+    "author": "齊藤 勇／監修",
+    "url": "https://www.seitosha.co.jp/book/9784791632053/",
+    "amazon": "https://www.amazon.co.jp/dp/4791632052",
+    "cover": {
+      "credit": "齊藤 勇／監修『イラスト＆図解 知識ゼロでも楽しく読める！人間関係の心理学』（西東社刊）",
+      "evidence": "https://www.seitosha.co.jp/copyright/",
+      "file": "9784791632053.jpg",
+      "image": "https://www.seitosha.co.jp/cover/9784791632053.jpg",
+      "publisher": "西東社",
+      "source": "https://www.seitosha.co.jp/book/9784791632053/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.seitosha.co.jp/copyright/",
+      "conditions": "書籍紹介に限り、出版社公式書影を加工せず、書名・著者名・出版社名を明示する。",
+      "sha256": "a47403b0ea25f96bd2704f9468dae8e9865d8921ac1cc30a10a573d85dfaba97",
+      "width": 480,
+      "height": 686
+    },
+    "metadata": {
+      "isbn": "9784791632053",
+      "format": "B6",
+      "published": "2022-11-15",
+      "pages": 192
+    }
+  },
+  "s9784791634859": {
+    "title": "改訂新版 個人事業の始め方 開業、運営、経理、税金まですべてわかる！",
+    "author": "中野裕哲／監修",
+    "url": "https://www.seitosha.co.jp/book/9784791634859/",
+    "amazon": "https://www.amazon.co.jp/dp/4791634853",
+    "cover": {
+      "credit": "中野裕哲／監修『改訂新版 個人事業の始め方 開業、運営、経理、税金まですべてわかる！』（西東社刊）",
+      "evidence": "https://www.seitosha.co.jp/copyright/",
+      "file": "9784791634859.jpg",
+      "image": "https://www.seitosha.co.jp/wp-content/uploads/2026/04/46a3ee2c84a09d93e547d96a91e0477b.jpg",
+      "publisher": "西東社",
+      "source": "https://www.seitosha.co.jp/book/9784791634859/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.seitosha.co.jp/copyright/",
+      "conditions": "書籍紹介に限り、出版社公式書影を加工せず、書名・著者名・出版社名を明示する。",
+      "sha256": "2c8710c3ce309628296ff7cc354ad9d4453d63433e15d56d0698fae94958948f",
+      "width": 1772,
+      "height": 2500
+    },
+    "metadata": {
+      "isbn": "9784791634859",
+      "format": "A5",
+      "published": "2026-05-19",
+      "pages": 208
+    }
+  },
+  "s9784791635245": {
+    "title": "「嫌な記憶」を忘れる心理学",
+    "author": "小林正法／著",
+    "url": "https://www.seitosha.co.jp/book/9784791635245/",
+    "amazon": "https://www.amazon.co.jp/dp/4791635248",
+    "cover": {
+      "credit": "小林正法／著『「嫌な記憶」を忘れる心理学』（西東社刊）",
+      "evidence": "https://www.seitosha.co.jp/copyright/",
+      "file": "9784791635245.jpg",
+      "image": "https://www.seitosha.co.jp/wp-content/uploads/2026/04/4c6c8b445f4baf84e6a9c9f1de6c40a4-1.jpg",
+      "publisher": "西東社",
+      "source": "https://www.seitosha.co.jp/book/9784791635245/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.seitosha.co.jp/copyright/",
+      "conditions": "書籍紹介に限り、出版社公式書影を加工せず、書名・著者名・出版社名を明示する。",
+      "sha256": "8385ccb84a20af4387cf5e0a82a269574ee47eda330e3ca74eebe35f49ddc30b",
+      "width": 1700,
+      "height": 2500
+    },
+    "metadata": {
+      "isbn": "9784791635245",
+      "format": "四六",
+      "published": "2026-05-19",
+      "pages": 192
+    }
+  },
+  "s9784791633746": {
+    "title": "イラスト＆図解 知識ゼロでも楽しく読める！ アドラー心理学",
+    "author": "鈴木義也／監修",
+    "url": "https://www.seitosha.co.jp/book/9784791633746/",
+    "amazon": "https://www.amazon.co.jp/dp/4791633741",
+    "cover": {
+      "credit": "鈴木義也／監修『イラスト＆図解 知識ゼロでも楽しく読める！ アドラー心理学』（西東社刊）",
+      "evidence": "https://www.seitosha.co.jp/copyright/",
+      "file": "9784791633746.jpg",
+      "image": "https://www.seitosha.co.jp/wp-content/uploads/2025/01/8ed15aa6b19b65f56e96a51acc7e802a.jpg",
+      "publisher": "西東社",
+      "source": "https://www.seitosha.co.jp/book/9784791633746/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.seitosha.co.jp/copyright/",
+      "conditions": "書籍紹介に限り、出版社公式書影を加工せず、書名・著者名・出版社名を明示する。",
+      "sha256": "90844abfcece867e6ab07f17b7fe667649edaef10bf360f586a7497a4dd12cba",
+      "width": 1055,
+      "height": 1500
+    },
+    "metadata": {
+      "isbn": "9784791633746",
+      "format": "B6",
+      "published": "2025-02-05",
+      "pages": 192
+    }
+  },
+  "s9784791633784": {
+    "title": "人づきあいがラクになる マンガ 人間関係の心理学大全",
+    "author": "ゆうきゆう／監修",
+    "url": "https://www.seitosha.co.jp/book/9784791633784/",
+    "amazon": "https://www.amazon.co.jp/dp/4791633784",
+    "cover": {
+      "credit": "ゆうきゆう／監修『人づきあいがラクになる マンガ 人間関係の心理学大全』（西東社刊）",
+      "evidence": "https://www.seitosha.co.jp/copyright/",
+      "file": "9784791633784.jpg",
+      "image": "https://www.seitosha.co.jp/cover/9784791633784.jpg",
+      "publisher": "西東社",
+      "source": "https://www.seitosha.co.jp/book/9784791633784/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.seitosha.co.jp/copyright/",
+      "conditions": "書籍紹介に限り、出版社公式書影を加工せず、書名・著者名・出版社名を明示する。",
+      "sha256": "9b79fcf7a36c2d7a97f08c2eed2e3b7af4acd95782e3264634bf907d6f2b9ec7",
+      "width": 480,
+      "height": 684
+    },
+    "metadata": {
+      "isbn": "9784791633784",
+      "format": "B6",
+      "published": "2024-05-29",
+      "pages": 256
+    }
+  },
+  "s9784791627165": {
+    "title": "マンガでわかる！対人関係の心理学",
+    "author": "ゆうきゆう／監修",
+    "url": "https://www.seitosha.co.jp/book/9784791627165/",
+    "amazon": "https://www.amazon.co.jp/dp/4791627164",
+    "cover": {
+      "credit": "ゆうきゆう／監修『マンガでわかる！対人関係の心理学』（西東社刊）",
+      "evidence": "https://www.seitosha.co.jp/copyright/",
+      "file": "9784791627165.jpg",
+      "image": "https://www.seitosha.co.jp/cover/9784791627165.jpg",
+      "publisher": "西東社",
+      "source": "https://www.seitosha.co.jp/book/9784791627165/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.seitosha.co.jp/copyright/",
+      "conditions": "書籍紹介に限り、出版社公式書影を加工せず、書名・著者名・出版社名を明示する。",
+      "sha256": "ee5a4a5f8b0f62e15f82388924dbbe729cb054a8993eed158c1d1e965679e35a",
+      "width": 480,
+      "height": 705
+    },
+    "metadata": {
+      "isbn": "9784791627165",
+      "format": "四六",
+      "published": "2019-03-18",
+      "pages": 288
+    }
+  },
+  "s9784791634590": {
+    "title": "心の深層をのぞいてみる図鑑",
+    "author": "青木滋之・齊藤 勇／監修",
+    "url": "https://www.seitosha.co.jp/book/9784791634590/",
+    "amazon": "https://www.amazon.co.jp/dp/4791634594",
+    "cover": {
+      "credit": "青木滋之・齊藤 勇／監修『心の深層をのぞいてみる図鑑』（西東社刊）",
+      "evidence": "https://www.seitosha.co.jp/copyright/",
+      "file": "9784791634590.jpg",
+      "image": "https://www.seitosha.co.jp/wp-content/uploads/2026/01/9784791634590.MAIN_-scaled.jpg",
+      "publisher": "西東社",
+      "source": "https://www.seitosha.co.jp/book/9784791634590/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.seitosha.co.jp/copyright/",
+      "conditions": "書籍紹介に限り、出版社公式書影を加工せず、書名・著者名・出版社名を明示する。",
+      "sha256": "e4ff4a6997e8d776feb30993295c46c3ee9ba44a467d43c329f321d11c77601d",
+      "width": 1804,
+      "height": 2560
+    },
+    "metadata": {
+      "isbn": "9784791634590",
+      "format": "A5",
+      "published": "2026-02-05",
+      "pages": 192
+    }
+  },
+  "s9784791634057": {
+    "title": "知れば明日の“わたし”が変わる マンガ 自分の心理学大全",
+    "author": "ゆうきゆう／監修",
+    "url": "https://www.seitosha.co.jp/book/9784791634057/",
+    "amazon": "https://www.amazon.co.jp/dp/4791634055",
+    "cover": {
+      "credit": "ゆうきゆう／監修『知れば明日の“わたし”が変わる マンガ 自分の心理学大全』（西東社刊）",
+      "evidence": "https://www.seitosha.co.jp/copyright/",
+      "file": "9784791634057.jpg",
+      "image": "https://www.seitosha.co.jp/wp-content/uploads/2025/03/2d9106ba214ae47668c6d7d226ea5278.jpg",
+      "publisher": "西東社",
+      "source": "https://www.seitosha.co.jp/book/9784791634057/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.seitosha.co.jp/copyright/",
+      "conditions": "書籍紹介に限り、出版社公式書影を加工せず、書名・著者名・出版社名を明示する。",
+      "sha256": "194f6ad90244bc96184a8423ef86d39d58e612da54cbfa396dba2f9848b36ff6",
+      "width": 562,
+      "height": 800
+    },
+    "metadata": {
+      "isbn": "9784791634057",
+      "format": "B6",
+      "published": "2025-04-28",
+      "pages": 256
+    }
+  },
+  "s9784791624980": {
+    "title": "「こころ」が伝わる手紙の書き方とマナー文例集",
+    "author": "西東社編集部／編",
+    "url": "https://www.seitosha.co.jp/book/9784791624980/",
+    "amazon": "https://www.amazon.co.jp/dp/479162498X",
+    "cover": {
+      "credit": "西東社編集部／編『「こころ」が伝わる手紙の書き方とマナー文例集』（西東社刊）",
+      "evidence": "https://www.seitosha.co.jp/copyright/",
+      "file": "9784791624980.jpg",
+      "image": "https://www.seitosha.co.jp/cover/9784791624980.jpg",
+      "publisher": "西東社",
+      "source": "https://www.seitosha.co.jp/book/9784791624980/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.seitosha.co.jp/copyright/",
+      "conditions": "書籍紹介に限り、出版社公式書影を加工せず、書名・著者名・出版社名を明示する。",
+      "sha256": "216801d82ca602af00711904af46377ad7f033e8224a457582b94869e4f4bd14",
+      "width": 480,
+      "height": 681
+    },
+    "metadata": {
+      "isbn": "9784791624980",
+      "format": "A5",
+      "published": "2016-10-12",
+      "pages": 320
+    }
+  },
+  "s9784791622948": {
+    "title": "「なるほど！」とわかるマンガはじめての恋愛心理学",
+    "author": "ゆうきゆう／監修",
+    "url": "https://www.seitosha.co.jp/book/9784791622948/",
+    "amazon": "https://www.amazon.co.jp/dp/4791622944",
+    "cover": {
+      "credit": "ゆうきゆう／監修『「なるほど！」とわかるマンガはじめての恋愛心理学』（西東社刊）",
+      "evidence": "https://www.seitosha.co.jp/copyright/",
+      "file": "9784791622948.jpg",
+      "image": "https://www.seitosha.co.jp/cover/9784791622948.jpg",
+      "publisher": "西東社",
+      "source": "https://www.seitosha.co.jp/book/9784791622948/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.seitosha.co.jp/copyright/",
+      "conditions": "書籍紹介に限り、出版社公式書影を加工せず、書名・著者名・出版社名を明示する。",
+      "sha256": "12bd5d281820e346d66636ec883468fbb4c793140b927f9927ff0d231131df43",
+      "width": 694,
+      "height": 1027
+    },
+    "metadata": {
+      "isbn": "9784791622948",
+      "format": "A5",
+      "published": "2014-12-05",
+      "pages": 192
+    }
+  },
+  "s9784791630448": {
+    "title": "最新 一番よくわかる離婚の準備・手続き・生活設計",
+    "author": "森公任・森元みのり／監修",
+    "url": "https://www.seitosha.co.jp/book/9784791630448/",
+    "amazon": "https://www.amazon.co.jp/dp/4791630440",
+    "cover": {
+      "credit": "森公任・森元みのり／監修『最新 一番よくわかる離婚の準備・手続き・生活設計』（西東社刊）",
+      "evidence": "https://www.seitosha.co.jp/copyright/",
+      "file": "9784791630448.jpg",
+      "image": "https://www.seitosha.co.jp/cover/9784791630448.jpg",
+      "publisher": "西東社",
+      "source": "https://www.seitosha.co.jp/book/9784791630448/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.seitosha.co.jp/copyright/",
+      "conditions": "書籍紹介に限り、出版社公式書影を加工せず、書名・著者名・出版社名を明示する。",
+      "sha256": "d0dedf326b1b3bd955e6c7979cdc066d1d083919f70ad3381e9db3e73a7f23e2",
+      "width": 480,
+      "height": 686
+    },
+    "metadata": {
+      "isbn": "9784791630448",
+      "format": "A5",
+      "published": "2021-07-05",
+      "pages": 256
+    }
+  },
+  "s9784791624607": {
+    "title": "必ず知っておきたい お金の貯め方・使い方 オールカラー",
+    "author": "岡崎充輝／監修",
+    "url": "https://www.seitosha.co.jp/book/9784791624607/",
+    "amazon": "https://www.amazon.co.jp/dp/4791624602",
+    "cover": {
+      "credit": "岡崎充輝／監修『必ず知っておきたい お金の貯め方・使い方 オールカラー』（西東社刊）",
+      "evidence": "https://www.seitosha.co.jp/copyright/",
+      "file": "9784791624607.jpg",
+      "image": "https://www.seitosha.co.jp/cover/9784791624607.jpg",
+      "publisher": "西東社",
+      "source": "https://www.seitosha.co.jp/book/9784791624607/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.seitosha.co.jp/copyright/",
+      "conditions": "書籍紹介に限り、出版社公式書影を加工せず、書名・著者名・出版社名を明示する。",
+      "sha256": "29ff768ebe0f82d34b130711ad9210555e3b53a765b187ccea78033862ca82ab",
+      "width": 480,
+      "height": 682
+    },
+    "metadata": {
+      "isbn": "9784791624607",
+      "format": "A5",
+      "published": "2016-09-15",
+      "pages": 224
+    }
+  },
+  "s9784791627172": {
+    "title": "後悔しない超選択術",
+    "author": "メンタリストDaiGo／著",
+    "url": "https://www.seitosha.co.jp/book/9784791627172/",
+    "amazon": "https://www.amazon.co.jp/dp/4791627172",
+    "cover": {
+      "credit": "メンタリストDaiGo／著『後悔しない超選択術』（西東社刊）",
+      "evidence": "https://www.seitosha.co.jp/copyright/",
+      "file": "9784791627172.jpg",
+      "image": "https://www.seitosha.co.jp/cover/9784791627172.jpg",
+      "publisher": "西東社",
+      "source": "https://www.seitosha.co.jp/book/9784791627172/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.seitosha.co.jp/copyright/",
+      "conditions": "書籍紹介に限り、出版社公式書影を加工せず、書名・著者名・出版社名を明示する。",
+      "sha256": "69e403afd470ac6a886f679d9aa4fac310cbd08a608a6fc7f114a26f0b0481e7",
+      "width": 480,
+      "height": 704
+    },
+    "metadata": {
+      "isbn": "9784791627172",
+      "format": "四六",
+      "published": "2018-11-19",
+      "pages": 256
+    }
+  },
+  "s9784791625611": {
+    "title": "「なるほど！」とわかる マンガ見ための心理学",
+    "author": "ゆうきゆう／監修",
+    "url": "https://www.seitosha.co.jp/book/9784791625611/",
+    "amazon": "https://www.amazon.co.jp/dp/4791625617",
+    "cover": {
+      "credit": "ゆうきゆう／監修『「なるほど！」とわかる マンガ見ための心理学』（西東社刊）",
+      "evidence": "https://www.seitosha.co.jp/copyright/",
+      "file": "9784791625611.jpg",
+      "image": "https://www.seitosha.co.jp/cover/9784791625611.jpg",
+      "publisher": "西東社",
+      "source": "https://www.seitosha.co.jp/book/9784791625611/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.seitosha.co.jp/copyright/",
+      "conditions": "書籍紹介に限り、出版社公式書影を加工せず、書名・著者名・出版社名を明示する。",
+      "sha256": "bf21af8353adc2fc97b670e9dfe2b048fbe35e0cd34b8e41929c2f0bfdc7555c",
+      "width": 480,
+      "height": 686
+    },
+    "metadata": {
+      "isbn": "9784791625611",
+      "format": "A5",
+      "published": "2017-12-28",
+      "pages": 192
+    }
+  },
+  "s9784791629428": {
+    "title": "一番よくわかる身近な人が亡くなったときの届け出・手続き・生活設計",
+    "author": "税理士法人TOTAL グラディアトル法律事務所 豊田眞弓（ファイナンシャルプランナー）／監修",
+    "url": "https://www.seitosha.co.jp/book/9784791629428/",
+    "amazon": "https://www.amazon.co.jp/dp/4791629426",
+    "cover": {
+      "credit": "税理士法人TOTAL グラディアトル法律事務所 豊田眞弓（ファイナンシャルプランナー）／監修『一番よくわかる身近な人が亡くなったときの届け出・手続き・生活設計』（西東社刊）",
+      "evidence": "https://www.seitosha.co.jp/copyright/",
+      "file": "9784791629428.jpg",
+      "image": "https://www.seitosha.co.jp/cover/9784791629428.jpg",
+      "publisher": "西東社",
+      "source": "https://www.seitosha.co.jp/book/9784791629428/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.seitosha.co.jp/copyright/",
+      "conditions": "書籍紹介に限り、出版社公式書影を加工せず、書名・著者名・出版社名を明示する。",
+      "sha256": "24cb65eee6767b9e4a2f578d548b1c3b97cd996072ebd54fa6c0ddc423862d4c",
+      "width": 480,
+      "height": 616
+    },
+    "metadata": {
+      "isbn": "9784791629428",
+      "format": "B5変",
+      "published": "2020-12-25",
+      "pages": 224
+    }
+  },
+  "s9784791632084": {
+    "title": "まねしてラクラク迷わない！ 365日のフリージング幼児食",
+    "author": "川口由美子／監修・母子栄養協会／料理",
+    "url": "https://www.seitosha.co.jp/book/9784791632084/",
+    "amazon": "https://www.amazon.co.jp/dp/4791632087",
+    "cover": {
+      "credit": "川口由美子／監修・母子栄養協会／料理『まねしてラクラク迷わない！ 365日のフリージング幼児食』（西東社刊）",
+      "evidence": "https://www.seitosha.co.jp/copyright/",
+      "file": "9784791632084.jpg",
+      "image": "https://www.seitosha.co.jp/cover/9784791632084.jpg",
+      "publisher": "西東社",
+      "source": "https://www.seitosha.co.jp/book/9784791632084/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.seitosha.co.jp/copyright/",
+      "conditions": "書籍紹介に限り、出版社公式書影を加工せず、書名・著者名・出版社名を明示する。",
+      "sha256": "23b2b8e634068e2bce27636affaa2b523abefb07bf40b2ac0b8e921a3c662569",
+      "width": 480,
+      "height": 591
+    },
+    "metadata": {
+      "isbn": "9784791632084",
+      "format": "AB",
+      "published": "2023-03-20",
+      "pages": 144
+    }
+  },
+  "s9784791628223": {
+    "title": "まとめて作ってすぐラクごはん♪ つくりおき幼児食１歳半～５歳",
+    "author": "新谷友里江／著",
+    "url": "https://www.seitosha.co.jp/book/9784791628223/",
+    "amazon": "https://www.amazon.co.jp/dp/4791628225",
+    "cover": {
+      "credit": "新谷友里江／著『まとめて作ってすぐラクごはん♪ つくりおき幼児食１歳半～５歳』（西東社刊）",
+      "evidence": "https://www.seitosha.co.jp/copyright/",
+      "file": "9784791628223.jpg",
+      "image": "https://www.seitosha.co.jp/cover/9784791628223.jpg",
+      "publisher": "西東社",
+      "source": "https://www.seitosha.co.jp/book/9784791628223/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.seitosha.co.jp/copyright/",
+      "conditions": "書籍紹介に限り、出版社公式書影を加工せず、書名・著者名・出版社名を明示する。",
+      "sha256": "ebdec9515ff0221c9109c4674de9946f6b6ad62d96fa4d9f0bb913d81bbb1d75",
+      "width": 480,
+      "height": 591
+    },
+    "metadata": {
+      "isbn": "9784791628223",
+      "format": "AB",
+      "published": "2019-03-07",
+      "pages": 128
+    }
+  },
+  "s9784791631278": {
+    "title": "イラスト＆図解 知識ゼロでも楽しく読める！行動経済学のしくみ",
+    "author": "真壁昭夫／監修",
+    "url": "https://www.seitosha.co.jp/book/9784791631278/",
+    "amazon": "https://www.amazon.co.jp/dp/4791631277",
+    "cover": {
+      "credit": "真壁昭夫／監修『イラスト＆図解 知識ゼロでも楽しく読める！行動経済学のしくみ』（西東社刊）",
+      "evidence": "https://www.seitosha.co.jp/copyright/",
+      "file": "9784791631278.jpg",
+      "image": "https://www.seitosha.co.jp/cover/9784791631278.jpg",
+      "publisher": "西東社",
+      "source": "https://www.seitosha.co.jp/book/9784791631278/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.seitosha.co.jp/copyright/",
+      "conditions": "書籍紹介に限り、出版社公式書影を加工せず、書名・著者名・出版社名を明示する。",
+      "sha256": "6f064e9bd2c23fa25fb5657c0fcd74e777b693fdcb2cd4f41b1ebbc529eda43a",
+      "width": 480,
+      "height": 685
+    },
+    "metadata": {
+      "isbn": "9784791631278",
+      "format": "B6",
+      "published": "2022-04-07",
+      "pages": 192
+    }
+  },
+  "s9784791634071": {
+    "title": "イラスト＆図解 知識ゼロでもきちんとわかる！ お金のしくみ",
+    "author": "畠中雅子／監修",
+    "url": "https://www.seitosha.co.jp/book/9784791634071/",
+    "amazon": "https://www.amazon.co.jp/dp/4791634071",
+    "cover": {
+      "credit": "畠中雅子／監修『イラスト＆図解 知識ゼロでもきちんとわかる！ お金のしくみ』（西東社刊）",
+      "evidence": "https://www.seitosha.co.jp/copyright/",
+      "file": "9784791634071.png",
+      "image": "https://www.seitosha.co.jp/wp-content/uploads/2025/06/f9a8070be8aac9a6706458b8dff4e4b8.png",
+      "publisher": "西東社",
+      "source": "https://www.seitosha.co.jp/book/9784791634071/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.seitosha.co.jp/copyright/",
+      "conditions": "書籍紹介に限り、出版社公式書影を加工せず、書名・著者名・出版社名を明示する。",
+      "sha256": "5a8c4dd38fc57f4b8a7d831d56412d1aca5bb828a13d0993f0e50b59cba9f0e2",
+      "width": 546,
+      "height": 796
+    },
+    "metadata": {
+      "isbn": "9784791634071",
+      "format": "B6",
+      "published": "2025-07-04",
+      "pages": 192
+    }
+  },
+  "s9784791632374": {
+    "title": "おいしいスープがあればいい 三國流おうちでつくる極上スープ",
+    "author": "三國清三／著",
+    "url": "https://www.seitosha.co.jp/book/9784791632374/",
+    "amazon": "https://www.amazon.co.jp/dp/4791632370",
+    "cover": {
+      "credit": "三國清三／著『おいしいスープがあればいい 三國流おうちでつくる極上スープ』（西東社刊）",
+      "evidence": "https://www.seitosha.co.jp/copyright/",
+      "file": "9784791632374.jpg",
+      "image": "https://www.seitosha.co.jp/wp-content/uploads/2024/09/9784791632374_1_4.jpg",
+      "publisher": "西東社",
+      "source": "https://www.seitosha.co.jp/book/9784791632374/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.seitosha.co.jp/copyright/",
+      "conditions": "書籍紹介に限り、出版社公式書影を加工せず、書名・著者名・出版社名を明示する。",
+      "sha256": "971024980075073ab66078674e04c41342dd0bda01b3f01dc34d5906bc069b96",
+      "width": 906,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "9784791632374",
+      "format": "B5変",
+      "published": "2024-10-04",
+      "pages": 128
+    }
+  },
+  "s9784791633128": {
+    "title": "野菜を美味しく食べたい人のための超速つくりおき339",
+    "author": "食のスタジオ／編",
+    "url": "https://www.seitosha.co.jp/book/9784791633128/",
+    "amazon": "https://www.amazon.co.jp/dp/4791633121",
+    "cover": {
+      "credit": "食のスタジオ／編『野菜を美味しく食べたい人のための超速つくりおき339』（西東社刊）",
+      "evidence": "https://www.seitosha.co.jp/copyright/",
+      "file": "9784791633128.jpg",
+      "image": "https://www.seitosha.co.jp/cover/9784791633128.jpg",
+      "publisher": "西東社",
+      "source": "https://www.seitosha.co.jp/book/9784791633128/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.seitosha.co.jp/copyright/",
+      "conditions": "書籍紹介に限り、出版社公式書影を加工せず、書名・著者名・出版社名を明示する。",
+      "sha256": "57e9dc36a9093ef1b53742cc262e386bccd186334debc7a8f63cf6606005565a",
+      "width": 480,
+      "height": 641
+    },
+    "metadata": {
+      "isbn": "9784791633128",
+      "format": "B5変",
+      "published": "2024-02-28",
+      "pages": 160
+    }
+  },
+  "s9784791633647": {
+    "title": "ベジ道楽 野菜をおいしく楽しむための偏愛ガイド",
+    "author": "稲田俊輔／著",
+    "url": "https://www.seitosha.co.jp/book/9784791633647/",
+    "amazon": "https://www.amazon.co.jp/dp/4791633644",
+    "cover": {
+      "credit": "稲田俊輔／著『ベジ道楽 野菜をおいしく楽しむための偏愛ガイド』（西東社刊）",
+      "evidence": "https://www.seitosha.co.jp/copyright/",
+      "file": "9784791633647.jpg",
+      "image": "https://www.seitosha.co.jp/wp-content/uploads/2025/04/3364_vegi_cover_final_250326.jpg",
+      "publisher": "西東社",
+      "source": "https://www.seitosha.co.jp/book/9784791633647/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.seitosha.co.jp/copyright/",
+      "conditions": "書籍紹介に限り、出版社公式書影を加工せず、書名・著者名・出版社名を明示する。",
+      "sha256": "3dad4c5066c5bdd01970d3357e6c8cce0eab717f694c1e8c10f11c4909f35a94",
+      "width": 1755,
+      "height": 2487
+    },
+    "metadata": {
+      "isbn": "9784791633647",
+      "format": "A5",
+      "published": "2025-04-24",
+      "pages": 160
+    }
+  },
+  "s9784791635252": {
+    "title": "英訳&千代紙72枚付き 日本のおりがみ Japanese Origami with 72 Chiyogami Sheets & English Translation",
+    "author": "山田勝久／著",
+    "url": "https://www.seitosha.co.jp/book/9784791635252/",
+    "amazon": "https://www.amazon.co.jp/dp/4791635256",
+    "cover": {
+      "credit": "山田勝久／著『英訳&千代紙72枚付き 日本のおりがみ Japanese Origami with 72 Chiyogami Sheets & English Translation』（西東社刊）",
+      "evidence": "https://www.seitosha.co.jp/copyright/",
+      "file": "9784791635252.jpg",
+      "image": "https://www.seitosha.co.jp/wp-content/uploads/2026/04/face184d575298dcb892a83a4a2c7ea3.jpg",
+      "publisher": "西東社",
+      "source": "https://www.seitosha.co.jp/book/9784791635252/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.seitosha.co.jp/copyright/",
+      "conditions": "書籍紹介に限り、出版社公式書影を加工せず、書名・著者名・出版社名を明示する。",
+      "sha256": "9ee141f75903dfbfc7ee5934a1d00d9675c4a7a4abdc899d5efbe761252100c0",
+      "width": 2480,
+      "height": 2480
+    },
+    "metadata": {
+      "isbn": "9784791635252",
+      "format": "B5変",
+      "published": "2026-05-01",
+      "pages": 208
+    }
+  },
+  "s9784791634460": {
+    "title": "あみものはじめ はじめてさんのためのかぎ針編みBOOK",
+    "author": "西東社編集部／編",
+    "url": "https://www.seitosha.co.jp/book/9784791634460/",
+    "amazon": "https://www.amazon.co.jp/dp/4791634462",
+    "cover": {
+      "credit": "西東社編集部／編『あみものはじめ はじめてさんのためのかぎ針編みBOOK』（西東社刊）",
+      "evidence": "https://www.seitosha.co.jp/copyright/",
+      "file": "9784791634460.jpg",
+      "image": "https://www.seitosha.co.jp/wp-content/uploads/2025/08/9784791634460.MAIN_.jpg",
+      "publisher": "西東社",
+      "source": "https://www.seitosha.co.jp/book/9784791634460/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.seitosha.co.jp/copyright/",
+      "conditions": "書籍紹介に限り、出版社公式書影を加工せず、書名・著者名・出版社名を明示する。",
+      "sha256": "b45e7b81018c704e41fdcd3faede8030d508ebd041881255578a447a0b349203",
+      "width": 1840,
+      "height": 2500
+    },
+    "metadata": {
+      "isbn": "9784791634460",
+      "format": "B5変",
+      "published": "2025-09-12",
+      "pages": 144
+    }
+  },
+  "s9784791632091": {
+    "title": "決定版 極める 愉しむ 珈琲事典",
+    "author": "鈴木太郎／監修",
+    "url": "https://www.seitosha.co.jp/book/9784791632091/",
+    "amazon": "https://www.amazon.co.jp/dp/4791632095",
+    "cover": {
+      "credit": "鈴木太郎／監修『決定版 極める 愉しむ 珈琲事典』（西東社刊）",
+      "evidence": "https://www.seitosha.co.jp/copyright/",
+      "file": "9784791632091.jpg",
+      "image": "https://www.seitosha.co.jp/cover/9784791632091.jpg",
+      "publisher": "西東社",
+      "source": "https://www.seitosha.co.jp/book/9784791632091/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.seitosha.co.jp/copyright/",
+      "conditions": "書籍紹介に限り、出版社公式書影を加工せず、書名・著者名・出版社名を明示する。",
+      "sha256": "5f7ba3872a4c2a0af0218a14883bc33f411482f00c1b28a3254b99bb42e49995",
+      "width": 480,
+      "height": 684
+    },
+    "metadata": {
+      "isbn": "9784791632091",
+      "format": "A5",
+      "published": "2022-12-27",
+      "pages": 288
+    }
+  },
+  "s9784791630387": {
+    "title": "60代ミッション",
+    "author": "齋藤孝／著",
+    "url": "https://www.seitosha.co.jp/book/9784791630387/",
+    "amazon": "https://www.amazon.co.jp/dp/4791630386",
+    "cover": {
+      "credit": "齋藤孝／著『60代ミッション』（西東社刊）",
+      "evidence": "https://www.seitosha.co.jp/copyright/",
+      "file": "9784791630387.jpg",
+      "image": "https://www.seitosha.co.jp/cover/9784791630387.jpg",
+      "publisher": "西東社",
+      "source": "https://www.seitosha.co.jp/book/9784791630387/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.seitosha.co.jp/copyright/",
+      "conditions": "書籍紹介に限り、出版社公式書影を加工せず、書名・著者名・出版社名を明示する。",
+      "sha256": "df38ff8f7db9d605d53113fb9a417cd1d2a0f84196c796415ad6e87d93505916",
+      "width": 480,
+      "height": 676
+    },
+    "metadata": {
+      "isbn": "9784791630387",
+      "format": "A5",
+      "published": "2020-12-21",
+      "pages": 224
+    }
+  },
+  "s9784791631087": {
+    "title": "新版 写真とイラストですぐわかる！安全・やさしい介護術",
+    "author": "橋本正明／監修",
+    "url": "https://www.seitosha.co.jp/book/9784791631087/",
+    "amazon": "https://www.amazon.co.jp/dp/4791631080",
+    "cover": {
+      "credit": "橋本正明／監修『新版 写真とイラストですぐわかる！安全・やさしい介護術』（西東社刊）",
+      "evidence": "https://www.seitosha.co.jp/copyright/",
+      "file": "9784791631087.jpg",
+      "image": "https://www.seitosha.co.jp/cover/9784791631087.jpg",
+      "publisher": "西東社",
+      "source": "https://www.seitosha.co.jp/book/9784791631087/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.seitosha.co.jp/copyright/",
+      "conditions": "書籍紹介に限り、出版社公式書影を加工せず、書名・著者名・出版社名を明示する。",
+      "sha256": "96a6c33d6906be75eb8914f10757849698eef817358641adc5c3a901a3847b4f",
+      "width": 480,
+      "height": 677
+    },
+    "metadata": {
+      "isbn": "9784791631087",
+      "format": "B5",
+      "published": "2021-10-19",
+      "pages": 224
+    }
+  },
+  "s9784791629527": {
+    "title": "最新 困ったときにすぐひけるマナー大事典",
+    "author": "現代マナー・作法の会／編",
+    "url": "https://www.seitosha.co.jp/book/9784791629527/",
+    "amazon": "https://www.amazon.co.jp/dp/4791629523",
+    "cover": {
+      "credit": "現代マナー・作法の会／編『最新 困ったときにすぐひけるマナー大事典』（西東社刊）",
+      "evidence": "https://www.seitosha.co.jp/copyright/",
+      "file": "9784791629527.jpg",
+      "image": "https://www.seitosha.co.jp/cover/9784791629527.jpg",
+      "publisher": "西東社",
+      "source": "https://www.seitosha.co.jp/book/9784791629527/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.seitosha.co.jp/copyright/",
+      "conditions": "書籍紹介に限り、出版社公式書影を加工せず、書名・著者名・出版社名を明示する。",
+      "sha256": "99a496ca5d81ba21ed368fb860882da98a70301cecbb28af1b3b7501cbb929ee",
+      "width": 480,
+      "height": 686
+    },
+    "metadata": {
+      "isbn": "9784791629527",
+      "format": "B6",
+      "published": "2021-01-18",
+      "pages": 256
+    }
+  },
+  "s9784791631810": {
+    "title": "はじめてでもかんたん！ 朝ラク♪つくりおき園児のおべんとう",
+    "author": "新谷友里江／著",
+    "url": "https://www.seitosha.co.jp/book/9784791631810/",
+    "amazon": "https://www.amazon.co.jp/dp/4791631811",
+    "cover": {
+      "credit": "新谷友里江／著『はじめてでもかんたん！ 朝ラク♪つくりおき園児のおべんとう』（西東社刊）",
+      "evidence": "https://www.seitosha.co.jp/copyright/",
+      "file": "9784791631810.jpg",
+      "image": "https://www.seitosha.co.jp/cover/9784791631810.jpg",
+      "publisher": "西東社",
+      "source": "https://www.seitosha.co.jp/book/9784791631810/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.seitosha.co.jp/copyright/",
+      "conditions": "書籍紹介に限り、出版社公式書影を加工せず、書名・著者名・出版社名を明示する。",
+      "sha256": "7996e59c00d1e063f1dc94640ef82f7b3f1118af8570e3a335c0fd01e4fcb6a9",
+      "width": 480,
+      "height": 583
+    },
+    "metadata": {
+      "isbn": "9784791631810",
+      "format": "AB",
+      "published": "2023-02-13",
+      "pages": 128
+    }
+  },
+  "s9784791623402": {
+    "title": "「なるほど！」とわかるマンガはじめての自分の心理学",
+    "author": "ゆうきゆう／監修",
+    "url": "https://www.seitosha.co.jp/book/9784791623402/",
+    "amazon": "https://www.amazon.co.jp/dp/4791623401",
+    "cover": {
+      "credit": "ゆうきゆう／監修『「なるほど！」とわかるマンガはじめての自分の心理学』（西東社刊）",
+      "evidence": "https://www.seitosha.co.jp/copyright/",
+      "file": "9784791623402.jpg",
+      "image": "https://www.seitosha.co.jp/cover/9784791623402.jpg",
+      "publisher": "西東社",
+      "source": "https://www.seitosha.co.jp/book/9784791623402/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.seitosha.co.jp/copyright/",
+      "conditions": "書籍紹介に限り、出版社公式書影を加工せず、書名・著者名・出版社名を明示する。",
+      "sha256": "915e424513594bfa3993cf74ee759c879480574ec8613b961cd8c124f9d212c9",
+      "width": 480,
+      "height": 682
+    },
+    "metadata": {
+      "isbn": "9784791623402",
+      "format": "A5",
+      "published": "2015-08-06",
+      "pages": 192
+    }
   }
 }
