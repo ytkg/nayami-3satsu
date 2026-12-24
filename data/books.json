@@ -6864,5 +6864,491 @@
       "published": "2020-05-07",
       "pages": 160
     }
+  },
+  "isbn-9784480436276": {
+    "title": "家族最初の日",
+    "author": "植本一子",
+    "url": "https://www.chikumashobo.co.jp/product/9784480436276/",
+    "amazon": "https://www.amazon.co.jp/dp/4480436278",
+    "cover": {
+      "credit": "植本一子『家族最初の日』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480436276.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480436276.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480436276/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途",
+      "sha256": "e87b0a4c50c506c1caa8857e68a6b12258c5b7b58e00b8c63b111116bb7f0a08",
+      "width": 850,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "978-4-480-43627-6",
+      "format": "文庫判",
+      "published": "2019-11-07",
+      "pages": 400
+    }
+  },
+  "isbn-9784480062680": {
+    "title": "よく生きる",
+    "author": "岩田靖夫",
+    "url": "https://www.chikumashobo.co.jp/product/9784480062680/",
+    "amazon": "https://www.amazon.co.jp/dp/4480062688",
+    "cover": {
+      "credit": "岩田靖夫『よく生きる』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480062680.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/extra/9784480062680.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480062680/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途",
+      "sha256": "9c44142042ac76255523ba48f1d27a69960171b1ba2bdd49b6fdd9926eaec55b",
+      "width": 318,
+      "height": 514
+    },
+    "metadata": {
+      "isbn": "978-4-480-06268-0",
+      "format": "新書判",
+      "published": "2005-11-07",
+      "pages": 288
+    }
+  },
+  "s9784791631100": {
+    "title": "新生児科医・小児科医ふらいと先生の子育て「これってほんと？」答えます",
+    "author": "今西洋介／監修 おおのたろう／絵",
+    "url": "https://www.seitosha.co.jp/book/9784791631100/",
+    "amazon": "https://www.amazon.co.jp/dp/4791631102",
+    "cover": {
+      "credit": "今西洋介／監修 おおのたろう／絵『新生児科医・小児科医ふらいと先生の子育て「これってほんと？」答えます』（西東社刊）",
+      "evidence": "https://www.seitosha.co.jp/copyright/",
+      "file": "9784791631100.jpg",
+      "image": "https://www.seitosha.co.jp/cover/9784791631100.jpg",
+      "publisher": "西東社",
+      "source": "https://www.seitosha.co.jp/book/9784791631100/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.seitosha.co.jp/copyright/",
+      "conditions": "書籍紹介に限り、出版社公式書影を加工せず、書名・著者名・出版社名を明示する。",
+      "sha256": "3d9863bcadb6a26e72266ed2d0a658e719e48758f1079cf087e08e6d7c93e4ff",
+      "width": 480,
+      "height": 687
+    },
+    "metadata": {
+      "isbn": "9784791631100",
+      "format": "A5",
+      "published": "2022-07-19",
+      "pages": 160
+    }
+  },
+  "isbn-9784480511638": {
+    "title": "子どもの文化人類学",
+    "author": "原ひろ子",
+    "url": "https://www.chikumashobo.co.jp/product/9784480511638/",
+    "amazon": "https://www.amazon.co.jp/dp/4480511636",
+    "cover": {
+      "credit": "原ひろ子『子どもの文化人類学』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480511638.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480511638.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480511638/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途",
+      "sha256": "654738f65a2dde5bb26df5a52ab01a07ecba69571f0741ec3f058c7cea338a4d",
+      "width": 851,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "978-4-480-51163-8",
+      "format": "文庫判",
+      "published": "2023-01-10",
+      "pages": 272
+    }
+  },
+  "isbn-9784480873712": {
+    "title": "ラクしてハッピー！ あな吉さんの「ゆる家事」レッスン",
+    "author": "浅倉ユキ",
+    "url": "https://www.chikumashobo.co.jp/product/9784480873712/",
+    "amazon": "https://www.amazon.co.jp/dp/4480873716",
+    "cover": {
+      "credit": "浅倉ユキ『ラクしてハッピー！ あな吉さんの「ゆる家事」レッスン』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480873712.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480873712.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480873712/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途",
+      "sha256": "46e6a735685e3bb9329a412ba0adb1dc5d22a1fba005fb96f4d2e834cc2119fa",
+      "width": 829,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "978-4-480-87371-2",
+      "format": "四六判",
+      "published": "2013-07-04",
+      "pages": 240
+    }
+  },
+  "e9784781622972": {
+    "title": "80歳にして、挑む",
+    "author": "杉山定久 著",
+    "url": "https://www.eastpress.co.jp/goods/detail/9784781622972",
+    "amazon": "https://www.amazon.co.jp/dp/4781622976",
+    "cover": {
+      "credit": "杉山定久 著『80歳にして、挑む』（イースト・プレス刊）",
+      "evidence": "https://www.eastpress.co.jp/copyrights",
+      "file": "9784781622972.jpg",
+      "image": "https://www.eastpress.co.jp:443/img/cover_image_l/9784781622972.jpg",
+      "publisher": "イースト・プレス",
+      "source": "https://www.eastpress.co.jp/goods/detail/9784781622972",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.eastpress.co.jp/copyrights",
+      "conditions": "書籍紹介目的の公式書影を加工せず、全著訳者名・書名・出版社名を明示する。",
+      "sha256": "0089dcaa348cc8fb7c994e25bff8c96e1d9fa111cb0107932b1341e142d7656b",
+      "width": 341,
+      "height": 500
+    },
+    "metadata": {
+      "isbn": "9784781622972",
+      "format": "四六判",
+      "published": "2024-09-04",
+      "pages": 212
+    }
+  },
+  "isbn-9784480427946": {
+    "title": "空気の教育",
+    "author": "外山滋比古",
+    "url": "https://www.chikumashobo.co.jp/product/9784480427946/",
+    "amazon": "https://www.amazon.co.jp/dp/4480427945",
+    "cover": {
+      "credit": "外山滋比古『空気の教育』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480427946.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480427946.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480427946/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途",
+      "sha256": "855727cec2b1e2b1a6bd621290258d414688d97fd6f3305eaf1299aae7dea826",
+      "width": 851,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "978-4-480-42794-6",
+      "format": "文庫判",
+      "published": "2011-01-06",
+      "pages": 224
+    }
+  },
+  "isbn-9784480072382": {
+    "title": "夫婦幻想 ——子あり、子なし、子の成長後",
+    "author": "奥田祥子",
+    "url": "https://www.chikumashobo.co.jp/product/9784480072382/",
+    "amazon": "https://www.amazon.co.jp/dp/4480072381",
+    "cover": {
+      "credit": "奥田祥子『夫婦幻想 ——子あり、子なし、子の成長後』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480072382.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480072382.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480072382/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途",
+      "sha256": "9d6d780f99e4758264a12ba133878ef591b22762653fd57f47e0b4e39a4e6b83",
+      "width": 735,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "978-4-480-07238-2",
+      "format": "新書判",
+      "published": "2019-07-04",
+      "pages": 288
+    }
+  },
+  "isbn-9784480441362": {
+    "title": "親子で育てる ことば力と思考力",
+    "author": "今井むつみ",
+    "url": "https://www.chikumashobo.co.jp/product/9784480441362/",
+    "amazon": "https://www.amazon.co.jp/dp/4480441360",
+    "cover": {
+      "credit": "今井むつみ『親子で育てる ことば力と思考力』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480441362.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480441362.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480441362/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途",
+      "sha256": "31424b83e3b3512e7174181bc2def2ddf80678963d0d1a1909b40f04e6aed9b5",
+      "width": 852,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "978-4-480-44136-2",
+      "format": "文庫判",
+      "published": "2026-11-10",
+      "pages": 192
+    }
+  },
+  "isbn-9784480067920": {
+    "title": "子育ての哲学 ——主体的に生きる力を育む",
+    "author": "山竹伸二",
+    "url": "https://www.chikumashobo.co.jp/product/9784480067920/",
+    "amazon": "https://www.amazon.co.jp/dp/4480067922",
+    "cover": {
+      "credit": "山竹伸二『子育ての哲学 ——主体的に生きる力を育む』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480067920.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480067920.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480067920/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途",
+      "sha256": "41176909b7f6bd02fa5f44509cce51b9f74b6c78c94121381b61fff101b2af86",
+      "width": 735,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "978-4-480-06792-0",
+      "format": "新書判",
+      "published": "2014-08-05",
+      "pages": 256
+    }
+  },
+  "isbn-9784480815750": {
+    "title": "ヒトの幸福とはなにか",
+    "author": "養老孟司",
+    "url": "https://www.chikumashobo.co.jp/product/9784480815750/",
+    "amazon": "https://www.amazon.co.jp/dp/4480815759",
+    "cover": {
+      "credit": "養老孟司『ヒトの幸福とはなにか』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480815750.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480815750.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480815750/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途",
+      "sha256": "5ba521684b04c3bd9785fcbb813183951a88e5432755bf79d95b4384b5643f06",
+      "width": 829,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "978-4-480-81575-0",
+      "format": "四六判",
+      "published": "2023-11-08",
+      "pages": 256
+    }
+  },
+  "isbn-9784480251572": {
+    "title": "となりのヤングケアラー ——ＳＯＳをキャッチするには？",
+    "author": "村上靖彦",
+    "url": "https://www.chikumashobo.co.jp/product/9784480251572/",
+    "amazon": "https://www.amazon.co.jp/dp/448025157X",
+    "cover": {
+      "credit": "村上靖彦『となりのヤングケアラー ——ＳＯＳをキャッチするには？』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480251572.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480251572.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480251572/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途",
+      "sha256": "77ebcc8150fa751da01e6572174b3eea613ffcfcd0701fc4d51b10aa09a2378c",
+      "width": 804,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "978-4-480-25157-2",
+      "format": "四六変判",
+      "published": "2024-12-05",
+      "pages": 112
+    }
+  },
+  "isbn-9784480076694": {
+    "title": "貧困とは何か ——「健康で文化的な最低限度の生活」という難問",
+    "author": "志賀信夫",
+    "url": "https://www.chikumashobo.co.jp/product/9784480076694/",
+    "amazon": "https://www.amazon.co.jp/dp/4480076697",
+    "cover": {
+      "credit": "志賀信夫『貧困とは何か ——「健康で文化的な最低限度の生活」という難問』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480076694.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480076694.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480076694/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途",
+      "sha256": "0d79886e17c8294ca78a50272774a4b63cd1c42fc12c9c624c2a09b98cfb76aa",
+      "width": 735,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "978-4-480-07669-4",
+      "format": "新書判",
+      "published": "2025-02-05",
+      "pages": 224
+    }
+  },
+  "isbn-9784480427120": {
+    "title": "老いを生きる暮しの知恵",
+    "author": "南和子",
+    "url": "https://www.chikumashobo.co.jp/product/9784480427120/",
+    "amazon": "https://www.amazon.co.jp/dp/4480427120",
+    "cover": {
+      "credit": "南和子『老いを生きる暮しの知恵』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480427120.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480427120.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480427120/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途",
+      "sha256": "42189fcfcfe98ff20a55aa71555ca9c0dae449cc991855dad1f367e98ebf71b6",
+      "width": 851,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "978-4-480-42712-0",
+      "format": "文庫判",
+      "published": "2010-05-10",
+      "pages": 288
+    }
+  },
+  "isbn-9784480075796": {
+    "title": "大還暦 ——人生に年齢の「壁」はない",
+    "author": "島田裕巳",
+    "url": "https://www.chikumashobo.co.jp/product/9784480075796/",
+    "amazon": "https://www.amazon.co.jp/dp/4480075798",
+    "cover": {
+      "credit": "島田裕巳『大還暦 ——人生に年齢の「壁」はない』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480075796.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480075796.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480075796/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途",
+      "sha256": "5c747f0368912d6a7e847b9156b542e8b79d3fbcc164cddab6fed08642de531c",
+      "width": 735,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "978-4-480-07579-6",
+      "format": "新書判",
+      "published": "2023-09-05",
+      "pages": 240
+    }
+  },
+  "isbn-9784480072863": {
+    "title": "長い老後のためのお金の基本 ——年金・貯金・投資がわかる",
+    "author": "横山光昭",
+    "url": "https://www.chikumashobo.co.jp/product/9784480072863/",
+    "amazon": "https://www.amazon.co.jp/dp/4480072861",
+    "cover": {
+      "credit": "横山光昭『長い老後のためのお金の基本 ——年金・貯金・投資がわかる』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480072863.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480072863.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480072863/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途",
+      "sha256": "34a1cdfdba5f283d7671ec74fc48e04af9149fd27d089ad083e63f952752dbfc",
+      "width": 735,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "978-4-480-07286-3",
+      "format": "新書判",
+      "published": "2020-02-05",
+      "pages": 208
+    }
+  },
+  "isbn-9784480077691": {
+    "title": "日本ではなぜ子育てがこんなにつらいのか ——カネと自己責任の資本論",
+    "author": "藤田孝典",
+    "url": "https://www.chikumashobo.co.jp/product/9784480077691/",
+    "amazon": "https://www.amazon.co.jp/dp/4480077693",
+    "cover": {
+      "credit": "藤田孝典『日本ではなぜ子育てがこんなにつらいのか ——カネと自己責任の資本論』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480077691.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480077691.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480077691/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途",
+      "sha256": "7e5049d9a53de08aa10fcaf1ec4e3d465503cb9b772d667ad63eda62c0dc8c75",
+      "width": 735,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "978-4-480-07769-1",
+      "format": "新書判",
+      "published": "2026-10-06",
+      "pages": 256
+    }
+  },
+  "isbn-9784480077646": {
+    "title": "欲張らない死に方 ——賢く老いるヒント",
+    "author": "久坂部羊",
+    "url": "https://www.chikumashobo.co.jp/product/9784480077646/",
+    "amazon": "https://www.amazon.co.jp/dp/4480077642",
+    "cover": {
+      "credit": "久坂部羊『欲張らない死に方 ——賢く老いるヒント』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480077646.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480077646.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480077646/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途",
+      "sha256": "0e5a6ebf7c20764cea236b4709302977831da29727492062466f79df292c9578",
+      "width": 735,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "978-4-480-07764-6",
+      "format": "新書判",
+      "published": "2026-09-08",
+      "pages": 224
+    }
   }
 }
