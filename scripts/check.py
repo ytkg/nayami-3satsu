@@ -143,4 +143,7 @@ if (p/'docs').exists():
  assert affiliate_count >= len(used),affiliate_count
  print('AFFILIATE OK',affiliate_count,'links; disclosure and sponsorship verified')
  print('INTRODUCTIONS',len(set(introductions)&used),'/',len(used),'books',sum(x['book'] in introductions for r in pub for g in r['goals'] for x in mapping[r['id']]['goals'][g]),'/' ,sum(len(r['goals'])*3 for r in pub),'selections')
+ reviews=json.loads((p/'data/reviewed-selections.json').read_text())
+ reviewed=sum(reviews.get(r['id']+'|'+g+'|'+x['book'])==hashlib.sha256((introductions.get(x['book'],'')+x['reason']).encode()).hexdigest() for r in pub for g in r['goals'] for x in mapping[r['id']]['goals'][g])
+ print('REVIEWED REASONS',reviewed,'/',sum(len(r['goals'])*3 for r in pub))
  print('PRODUCTION OK',len(ids),'themes',len(used),'books',len(urls),'pages',sum(len(r['goals']) for r in pub),'goal sets')
