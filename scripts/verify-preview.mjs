@@ -51,4 +51,58 @@ if(folder==='docs'){
     fs.writeFileSync(d+'/affiliate-theme-'+width+'.png',Buffer.from((await cmd('Page.captureScreenshot',{format:'png'})).data,'base64'));
   }
 }
-console.log('mobile/desktop layout, category count, search, goal filters, detail tabs and book list OK');ws.close();
+if(folder==='docs'){
+  for(const width of [390,1280]){
+    await cmd('Emulation.setDeviceMetricsOverride',{width,height:844,deviceScaleFactor:1,mobile:width===390});
+    for(const route of ['index.html','about.html','themes/n010-01/index.html','books/c-own-work/index.html']){
+      await cmd('Page.navigate',{url:'file://'+d+'/'+folder+'/'+route});await pause(400);
+      const info=await evaljs(`(()=>{
+        const footer=document.querySelector('.footer'),grid=footer.querySelector('.footer-grid'),legal=footer.querySelector('.footer-disclosure'),sisters=footer.querySelector('.footer-sisters');
+        const style=getComputedStyle(grid);
+        return {overflow:document.documentElement.scrollWidth,viewport:document.documentElement.clientWidth,
+          columns:style.gridTemplateColumns.split(' ').length,pad:getComputedStyle(footer).paddingTop,
+          label:sisters.getAttribute('aria-label'),
+          links:[...sisters.querySelectorAll('a')].map(a=>[a.href,a.target,a.textContent]),
+          home:footer.querySelector('.footer-brand').href,
+          about:footer.querySelector('.footer-about').href,
+          legal:legal.textContent}
+      })()`);
+      assert.equal(info.overflow,info.viewport);
+      assert.ok(info.viewport<=width);
+      assert.equal(info.columns,width===390?1:2);
+      assert.equal(info.pad,width===390?'24px':'32px');
+      assert.equal(info.label,'姉妹サイト');
+      assert.deepEqual(info.links,[['https://3satsu.com/','','その問いに、3冊。'],['https://ehon.3satsu.com/','','その子に、3冊。']]);
+      assert.equal(info.home,'file://'+d+'/'+folder+'/index.html');
+      assert.equal(info.about,'file://'+d+'/'+folder+'/about.html');
+      assert.ok(info.legal.includes('専門的な相談や治療を代替するものではありません。'));
+      assert.ok(info.legal.includes('Amazonのアソシエイトとして'));
+      assert.equal(await evaljs('getComputedStyle(document.querySelector(".mast")).position'),'sticky');
+      if(route==='index.html'){
+        await evaljs('window.scrollTo({top:0,behavior:"instant"})');await pause(250);
+        const mast=await evaljs('({height:document.querySelector(".mast").offsetHeight,top:document.querySelector(".mast").getBoundingClientRect().top,padding:parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop)})');
+        assert.equal(mast.top,0);assert.equal(mast.padding,mast.height);
+        await evaljs('window.scrollTo({top:300,behavior:"instant"})');await pause(350);
+        assert.ok(await evaljs('document.querySelector(".mast").classList.contains("is-tucked")'));
+        const hidden=await evaljs('({top:document.querySelector(".mast").getBoundingClientRect().top,y:scrollY,pointer:getComputedStyle(document.querySelector(".mast")).pointerEvents,main:document.querySelector("main").getBoundingClientRect().top+scrollY})');
+        assert.ok(hidden.top<=-mast.height+1);assert.equal(hidden.pointer,'none');
+        await evaljs('window.scrollTo({top:280,behavior:"instant"})');await pause(350);
+        const visible=await evaljs('({top:document.querySelector(".mast").getBoundingClientRect().top,y:scrollY,pointer:getComputedStyle(document.querySelector(".mast")).pointerEvents,main:document.querySelector("main").getBoundingClientRect().top+scrollY})');
+        assert.equal(visible.top,0);assert.equal(visible.pointer,'auto');assert.equal(hidden.main,visible.main);
+        await evaljs('window.scrollTo({top:0,behavior:"instant"})');await pause(250);
+        await evaljs('document.querySelector(".mast .nav a").click()');await pause(1000);
+        const anchorTop=await evaljs('document.querySelector("#find").getBoundingClientRect().top');
+        assert.ok(anchorTop>=mast.height-1&&anchorTop<=mast.height+2,anchorTop);
+      }
+      if(route==='about.html'){
+        assert.equal(await evaljs('document.querySelector(".about h1").textContent'),'このサイトについて');
+        assert.deepEqual(await evaljs('[...document.querySelectorAll(".about h2")].map(h=>h.textContent)'),['選書について','書誌・書影について','アフィリエイトについて','姉妹サイト']);
+        assert.equal(await evaljs('getComputedStyle(document.querySelector(".about")).paddingTop'),width===390?'28px':'40px');
+        fs.writeFileSync(d+'/about-'+width+'.png',Buffer.from((await cmd('Page.captureScreenshot',{format:'png'})).data,'base64'));
+        await evaljs('document.querySelector(".footer").scrollIntoView({block:"end",behavior:"instant"})');await pause(200);
+        fs.writeFileSync(d+'/footer-'+width+'.png',Buffer.from((await cmd('Page.captureScreenshot',{format:'png'})).data,'base64'));
+      }
+    }
+  }
+}
+console.log('mobile/desktop layout, category count, search, goal filters, detail tabs, book list, shared footer and About OK');ws.close();
