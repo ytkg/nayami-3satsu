@@ -1,0 +1,6002 @@
+[
+  {
+    "id": "n001-01",
+    "category": "仕事・キャリア",
+    "subcategory": "仕事の始め方",
+    "title": "入社したばかりで何を聞けばいいかわからない"
+  },
+  {
+    "id": "n001-02",
+    "category": "仕事・キャリア",
+    "subcategory": "仕事の始め方",
+    "title": "新人なのに放置されている"
+  },
+  {
+    "id": "n001-03",
+    "category": "仕事・キャリア",
+    "subcategory": "仕事の始め方",
+    "title": "同期より成長が遅い気がする"
+  },
+  {
+    "id": "n001-04",
+    "category": "仕事・キャリア",
+    "subcategory": "仕事の始め方",
+    "title": "仕事の全体像がつかめない"
+  },
+  {
+    "id": "n001-05",
+    "category": "仕事・キャリア",
+    "subcategory": "仕事の始め方",
+    "title": "仕事の優先順位を決められない"
+  },
+  {
+    "id": "n001-06",
+    "category": "仕事・キャリア",
+    "subcategory": "仕事の始め方",
+    "title": "指示が曖昧で動けない"
+  },
+  {
+    "id": "n001-07",
+    "category": "仕事・キャリア",
+    "subcategory": "仕事の始め方",
+    "title": "メモを取っても仕事を覚えられない"
+  },
+  {
+    "id": "n001-08",
+    "category": "仕事・キャリア",
+    "subcategory": "仕事の始め方",
+    "title": "同じ質問を繰り返すのが怖い"
+  },
+  {
+    "id": "n001-09",
+    "category": "仕事・キャリア",
+    "subcategory": "仕事の始め方",
+    "title": "雑用ばかりで成長できない"
+  },
+  {
+    "id": "n001-10",
+    "category": "仕事・キャリア",
+    "subcategory": "仕事の始め方",
+    "title": "仕事を任されると不安になる"
+  },
+  {
+    "id": "n002-01",
+    "category": "仕事・キャリア",
+    "subcategory": "職場での伝え方",
+    "title": "上司に意見を言えない"
+  },
+  {
+    "id": "n002-02",
+    "category": "仕事・キャリア",
+    "subcategory": "職場での伝え方",
+    "title": "会議で発言できない"
+  },
+  {
+    "id": "n002-03",
+    "category": "仕事・キャリア",
+    "subcategory": "職場での伝え方",
+    "title": "報告がうまくまとまらない"
+  },
+  {
+    "id": "n002-04",
+    "category": "仕事・キャリア",
+    "subcategory": "職場での伝え方",
+    "title": "結論から話せない"
+  },
+  {
+    "id": "n002-05",
+    "category": "仕事・キャリア",
+    "subcategory": "職場での伝え方",
+    "title": "説明が伝わらず落ち込む"
+  },
+  {
+    "id": "n002-06",
+    "category": "仕事・キャリア",
+    "subcategory": "職場での伝え方",
+    "title": "反対意見の伝え方がわからない"
+  },
+  {
+    "id": "n002-07",
+    "category": "仕事・キャリア",
+    "subcategory": "職場での伝え方",
+    "title": "質問の意図を取り違える"
+  },
+  {
+    "id": "n002-08",
+    "category": "仕事・キャリア",
+    "subcategory": "職場での伝え方",
+    "title": "メールの文章を考えすぎる"
+  },
+  {
+    "id": "n002-09",
+    "category": "仕事・キャリア",
+    "subcategory": "職場での伝え方",
+    "title": "チャットで冷たく見えないか心配"
+  },
+  {
+    "id": "n002-10",
+    "category": "仕事・キャリア",
+    "subcategory": "職場での伝え方",
+    "title": "仕事の断り方がわからない"
+  },
+  {
+    "id": "n003-01",
+    "category": "仕事・キャリア",
+    "subcategory": "職場の評価",
+    "title": "頑張っても評価されない"
+  },
+  {
+    "id": "n003-02",
+    "category": "仕事・キャリア",
+    "subcategory": "職場の評価",
+    "title": "成果をうまくアピールできない"
+  },
+  {
+    "id": "n003-03",
+    "category": "仕事・キャリア",
+    "subcategory": "職場の評価",
+    "title": "評価面談が怖い"
+  },
+  {
+    "id": "n003-04",
+    "category": "仕事・キャリア",
+    "subcategory": "職場の評価",
+    "title": "同僚の昇進に焦る"
+  },
+  {
+    "id": "n003-05",
+    "category": "仕事・キャリア",
+    "subcategory": "職場の評価",
+    "title": "期待に応え続けるのがつらい"
+  },
+  {
+    "id": "n003-06",
+    "category": "仕事・キャリア",
+    "subcategory": "職場の評価",
+    "title": "失敗ばかり覚えてしまう"
+  },
+  {
+    "id": "n003-07",
+    "category": "仕事・キャリア",
+    "subcategory": "職場の評価",
+    "title": "評価が上司次第に思える"
+  },
+  {
+    "id": "n003-08",
+    "category": "仕事・キャリア",
+    "subcategory": "職場の評価",
+    "title": "褒められても実力と思えない"
+  },
+  {
+    "id": "n003-09",
+    "category": "仕事・キャリア",
+    "subcategory": "職場の評価",
+    "title": "評価される仕事ばかり選んでしまう"
+  },
+  {
+    "id": "n003-10",
+    "category": "仕事・キャリア",
+    "subcategory": "職場の評価",
+    "title": "実績が数字にならない"
+  },
+  {
+    "id": "n004-01",
+    "category": "仕事・キャリア",
+    "subcategory": "上司との関係",
+    "title": "苦手な上司とどう付き合えばいいか"
+  },
+  {
+    "id": "n004-02",
+    "category": "仕事・キャリア",
+    "subcategory": "上司との関係",
+    "title": "途中で指示を変えられる"
+  },
+  {
+    "id": "n004-03",
+    "category": "仕事・キャリア",
+    "subcategory": "上司との関係",
+    "title": "上司の機嫌をうかがってしまう"
+  },
+  {
+    "id": "n004-04",
+    "category": "仕事・キャリア",
+    "subcategory": "上司との関係",
+    "title": "相談しても取り合ってもらえない"
+  },
+  {
+    "id": "n004-05",
+    "category": "仕事・キャリア",
+    "subcategory": "上司との関係",
+    "title": "細かく管理されて息苦しい"
+  },
+  {
+    "id": "n004-06",
+    "category": "仕事・キャリア",
+    "subcategory": "上司との関係",
+    "title": "任せると言いながら口出しされる"
+  },
+  {
+    "id": "n004-07",
+    "category": "仕事・キャリア",
+    "subcategory": "上司との関係",
+    "title": "上司の期待がわからない"
+  },
+  {
+    "id": "n004-08",
+    "category": "仕事・キャリア",
+    "subcategory": "上司との関係",
+    "title": "上司に責任を押し付けられる"
+  },
+  {
+    "id": "n004-09",
+    "category": "仕事・キャリア",
+    "subcategory": "上司との関係",
+    "title": "先輩と上司の指示が食い違う"
+  },
+  {
+    "id": "n004-10",
+    "category": "仕事・キャリア",
+    "subcategory": "上司との関係",
+    "title": "年下の上司に素直に従えない"
+  },
+  {
+    "id": "n005-01",
+    "category": "仕事・キャリア",
+    "subcategory": "同僚との関係",
+    "title": "職場の雑談に入れない"
+  },
+  {
+    "id": "n005-02",
+    "category": "仕事・キャリア",
+    "subcategory": "同僚との関係",
+    "title": "職場で孤立している"
+  },
+  {
+    "id": "n005-03",
+    "category": "仕事・キャリア",
+    "subcategory": "同僚との関係",
+    "title": "気が合わない同僚と組むのがつらい"
+  },
+  {
+    "id": "n005-04",
+    "category": "仕事・キャリア",
+    "subcategory": "同僚との関係",
+    "title": "チームの温度差に疲れる"
+  },
+  {
+    "id": "n005-05",
+    "category": "仕事・キャリア",
+    "subcategory": "同僚との関係",
+    "title": "同僚に頼みごとをしづらい"
+  },
+  {
+    "id": "n005-06",
+    "category": "仕事・キャリア",
+    "subcategory": "同僚との関係",
+    "title": "仕事を押し付けられてしまう"
+  },
+  {
+    "id": "n005-07",
+    "category": "仕事・キャリア",
+    "subcategory": "同僚との関係",
+    "title": "同僚のミスを指摘できない"
+  },
+  {
+    "id": "n005-08",
+    "category": "仕事・キャリア",
+    "subcategory": "同僚との関係",
+    "title": "同僚の悪口を聞くのが苦痛"
+  },
+  {
+    "id": "n005-09",
+    "category": "仕事・キャリア",
+    "subcategory": "同僚との関係",
+    "title": "人の仕事まで抱え込んでしまう"
+  },
+  {
+    "id": "n005-10",
+    "category": "仕事・キャリア",
+    "subcategory": "同僚との関係",
+    "title": "前任者と比べられる"
+  },
+  {
+    "id": "n006-01",
+    "category": "仕事・キャリア",
+    "subcategory": "働きすぎ",
+    "title": "休むことに罪悪感がある"
+  },
+  {
+    "id": "n006-02",
+    "category": "仕事・キャリア",
+    "subcategory": "働きすぎ",
+    "title": "休日も仕事のことが頭から離れない"
+  },
+  {
+    "id": "n006-03",
+    "category": "仕事・キャリア",
+    "subcategory": "働きすぎ",
+    "title": "定時で帰りづらい"
+  },
+  {
+    "id": "n006-04",
+    "category": "仕事・キャリア",
+    "subcategory": "働きすぎ",
+    "title": "頼まれた仕事を断れない"
+  },
+  {
+    "id": "n006-05",
+    "category": "仕事・キャリア",
+    "subcategory": "働きすぎ",
+    "title": "忙しいのに達成感がない"
+  },
+  {
+    "id": "n006-06",
+    "category": "仕事・キャリア",
+    "subcategory": "働きすぎ",
+    "title": "仕事のために生活を犠牲にしている"
+  },
+  {
+    "id": "n006-07",
+    "category": "仕事・キャリア",
+    "subcategory": "働きすぎ",
+    "title": "疲れているのに自分を追い込む"
+  },
+  {
+    "id": "n006-08",
+    "category": "仕事・キャリア",
+    "subcategory": "働きすぎ",
+    "title": "忙しくないと不安になる"
+  },
+  {
+    "id": "n006-09",
+    "category": "仕事・キャリア",
+    "subcategory": "働きすぎ",
+    "title": "家に帰っても切り替えられない"
+  },
+  {
+    "id": "n006-10",
+    "category": "仕事・キャリア",
+    "subcategory": "働きすぎ",
+    "title": "仕事の連絡が来るのを恐れている"
+  },
+  {
+    "id": "n007-01",
+    "category": "仕事・キャリア",
+    "subcategory": "ミスと失敗",
+    "title": "仕事のミスを引きずる"
+  },
+  {
+    "id": "n007-02",
+    "category": "仕事・キャリア",
+    "subcategory": "ミスと失敗",
+    "title": "失敗を隠したくなる"
+  },
+  {
+    "id": "n007-03",
+    "category": "仕事・キャリア",
+    "subcategory": "ミスと失敗",
+    "title": "同じミスを繰り返してしまう"
+  },
+  {
+    "id": "n007-04",
+    "category": "仕事・キャリア",
+    "subcategory": "ミスと失敗",
+    "title": "確認に時間をかけすぎる"
+  },
+  {
+    "id": "n007-05",
+    "category": "仕事・キャリア",
+    "subcategory": "ミスと失敗",
+    "title": "人前で失敗して恥ずかしい"
+  },
+  {
+    "id": "n007-06",
+    "category": "仕事・キャリア",
+    "subcategory": "ミスと失敗",
+    "title": "迷惑をかけた相手に謝れない"
+  },
+  {
+    "id": "n007-07",
+    "category": "仕事・キャリア",
+    "subcategory": "ミスと失敗",
+    "title": "失敗の原因を全部自分のせいにする"
+  },
+  {
+    "id": "n007-08",
+    "category": "仕事・キャリア",
+    "subcategory": "ミスと失敗",
+    "title": "ミスを恐れて挑戦できない"
+  },
+  {
+    "id": "n007-09",
+    "category": "仕事・キャリア",
+    "subcategory": "ミスと失敗",
+    "title": "人に指摘されると固まる"
+  },
+  {
+    "id": "n007-10",
+    "category": "仕事・キャリア",
+    "subcategory": "ミスと失敗",
+    "title": "大きな失敗から立ち直れない"
+  },
+  {
+    "id": "n008-01",
+    "category": "仕事・キャリア",
+    "subcategory": "教える立場",
+    "title": "部下にうまく教えられない"
+  },
+  {
+    "id": "n008-02",
+    "category": "仕事・キャリア",
+    "subcategory": "教える立場",
+    "title": "後輩が自分を追い越して焦る"
+  },
+  {
+    "id": "n008-03",
+    "category": "仕事・キャリア",
+    "subcategory": "教える立場",
+    "title": "指示が細かすぎると言われる"
+  },
+  {
+    "id": "n008-04",
+    "category": "仕事・キャリア",
+    "subcategory": "教える立場",
+    "title": "教えたことが定着しない"
+  },
+  {
+    "id": "n008-05",
+    "category": "仕事・キャリア",
+    "subcategory": "教える立場",
+    "title": "部下の相談にどう答えるか迷う"
+  },
+  {
+    "id": "n008-06",
+    "category": "仕事・キャリア",
+    "subcategory": "教える立場",
+    "title": "注意するのが苦手"
+  },
+  {
+    "id": "n008-07",
+    "category": "仕事・キャリア",
+    "subcategory": "教える立場",
+    "title": "できる人に仕事が偏ってしまう"
+  },
+  {
+    "id": "n008-08",
+    "category": "仕事・キャリア",
+    "subcategory": "教える立場",
+    "title": "仕事を任せるのが怖い"
+  },
+  {
+    "id": "n008-09",
+    "category": "仕事・キャリア",
+    "subcategory": "教える立場",
+    "title": "部下の長所を見つけられない"
+  },
+  {
+    "id": "n008-10",
+    "category": "仕事・キャリア",
+    "subcategory": "教える立場",
+    "title": "年上の部下への接し方が難しい"
+  },
+  {
+    "id": "n009-01",
+    "category": "仕事・キャリア",
+    "subcategory": "管理職",
+    "title": "管理職になりたくない"
+  },
+  {
+    "id": "n009-02",
+    "category": "仕事・キャリア",
+    "subcategory": "管理職",
+    "title": "プレイヤーと管理職の両立が難しい"
+  },
+  {
+    "id": "n009-03",
+    "category": "仕事・キャリア",
+    "subcategory": "管理職",
+    "title": "チームの方針を説明できない"
+  },
+  {
+    "id": "n009-04",
+    "category": "仕事・キャリア",
+    "subcategory": "管理職",
+    "title": "部下に嫌われるのが怖い"
+  },
+  {
+    "id": "n009-05",
+    "category": "仕事・キャリア",
+    "subcategory": "管理職",
+    "title": "部署間の板挟みで疲れた"
+  },
+  {
+    "id": "n009-06",
+    "category": "仕事・キャリア",
+    "subcategory": "管理職",
+    "title": "評価を公平にできる自信がない"
+  },
+  {
+    "id": "n009-07",
+    "category": "仕事・キャリア",
+    "subcategory": "管理職",
+    "title": "チームの意欲が上がらない"
+  },
+  {
+    "id": "n009-08",
+    "category": "仕事・キャリア",
+    "subcategory": "管理職",
+    "title": "意思決定を延ばしてしまう"
+  },
+  {
+    "id": "n009-09",
+    "category": "仕事・キャリア",
+    "subcategory": "管理職",
+    "title": "管理職になって孤独を感じる"
+  },
+  {
+    "id": "n009-10",
+    "category": "仕事・キャリア",
+    "subcategory": "管理職",
+    "title": "自分が休むとチームが回らない"
+  },
+  {
+    "id": "n010-01",
+    "category": "仕事・キャリア",
+    "subcategory": "転職",
+    "title": "今の仕事を辞めるべきか迷う"
+  },
+  {
+    "id": "n010-02",
+    "category": "仕事・キャリア",
+    "subcategory": "転職",
+    "title": "転職したいがやりたいことがない"
+  },
+  {
+    "id": "n010-03",
+    "category": "仕事・キャリア",
+    "subcategory": "転職",
+    "title": "転職回数が多いのが不安"
+  },
+  {
+    "id": "n010-04",
+    "category": "仕事・キャリア",
+    "subcategory": "転職",
+    "title": "未経験の職種に飛び込むのが怖い"
+  },
+  {
+    "id": "n010-05",
+    "category": "仕事・キャリア",
+    "subcategory": "転職",
+    "title": "転職先でも同じ悩みが起きそう"
+  },
+  {
+    "id": "n010-06",
+    "category": "仕事・キャリア",
+    "subcategory": "転職",
+    "title": "年齢を理由に転職を諦めそう"
+  },
+  {
+    "id": "n010-07",
+    "category": "仕事・キャリア",
+    "subcategory": "転職",
+    "title": "面接で退職理由を説明できない"
+  },
+  {
+    "id": "n010-08",
+    "category": "仕事・キャリア",
+    "subcategory": "転職",
+    "title": "内定を承諾するか迷う"
+  },
+  {
+    "id": "n010-09",
+    "category": "仕事・キャリア",
+    "subcategory": "転職",
+    "title": "条件のよい職場とやりたい仕事で迷う"
+  },
+  {
+    "id": "n010-10",
+    "category": "仕事・キャリア",
+    "subcategory": "転職",
+    "title": "転職して後悔している"
+  },
+  {
+    "id": "n011-01",
+    "category": "仕事・キャリア",
+    "subcategory": "仕事の意味",
+    "title": "仕事にやりがいを感じない"
+  },
+  {
+    "id": "n011-02",
+    "category": "仕事・キャリア",
+    "subcategory": "仕事の意味",
+    "title": "好きなことを仕事にするべきか"
+  },
+  {
+    "id": "n011-03",
+    "category": "仕事・キャリア",
+    "subcategory": "仕事の意味",
+    "title": "自分に向いている仕事がわからない"
+  },
+  {
+    "id": "n011-04",
+    "category": "仕事・キャリア",
+    "subcategory": "仕事の意味",
+    "title": "働く意味がわからなくなる"
+  },
+  {
+    "id": "n011-05",
+    "category": "仕事・キャリア",
+    "subcategory": "仕事の意味",
+    "title": "安定と自由のどちらを選ぶか"
+  },
+  {
+    "id": "n011-06",
+    "category": "仕事・キャリア",
+    "subcategory": "仕事の意味",
+    "title": "仕事で自分の価値を証明したい"
+  },
+  {
+    "id": "n011-07",
+    "category": "仕事・キャリア",
+    "subcategory": "仕事の意味",
+    "title": "誰の役に立っているのかわからない"
+  },
+  {
+    "id": "n011-08",
+    "category": "仕事・キャリア",
+    "subcategory": "仕事の意味",
+    "title": "得意なことが仕事につながらない"
+  },
+  {
+    "id": "n011-09",
+    "category": "仕事・キャリア",
+    "subcategory": "仕事の意味",
+    "title": "周りの期待で職業を選んだ"
+  },
+  {
+    "id": "n011-10",
+    "category": "仕事・キャリア",
+    "subcategory": "仕事の意味",
+    "title": "働くこと以外に自分の肩書きがない"
+  },
+  {
+    "id": "n012-01",
+    "category": "仕事・キャリア",
+    "subcategory": "キャリアの停滞",
+    "title": "仕事が単調で飽きた"
+  },
+  {
+    "id": "n012-02",
+    "category": "仕事・キャリア",
+    "subcategory": "キャリアの停滞",
+    "title": "毎年同じ仕事をしている気がする"
+  },
+  {
+    "id": "n012-03",
+    "category": "仕事・キャリア",
+    "subcategory": "キャリアの停滞",
+    "title": "専門性が身につかない"
+  },
+  {
+    "id": "n012-04",
+    "category": "仕事・キャリア",
+    "subcategory": "キャリアの停滞",
+    "title": "資格を取っても活かせない"
+  },
+  {
+    "id": "n012-05",
+    "category": "仕事・キャリア",
+    "subcategory": "キャリアの停滞",
+    "title": "評価されない分野に興味がある"
+  },
+  {
+    "id": "n012-06",
+    "category": "仕事・キャリア",
+    "subcategory": "キャリアの停滞",
+    "title": "新しい技術についていけない"
+  },
+  {
+    "id": "n012-07",
+    "category": "仕事・キャリア",
+    "subcategory": "キャリアの停滞",
+    "title": "自分の市場価値がわからない"
+  },
+  {
+    "id": "n012-08",
+    "category": "仕事・キャリア",
+    "subcategory": "キャリアの停滞",
+    "title": "異動の希望を言い出せない"
+  },
+  {
+    "id": "n012-09",
+    "category": "仕事・キャリア",
+    "subcategory": "キャリアの停滞",
+    "title": "年齢だけ上がって焦る"
+  },
+  {
+    "id": "n012-10",
+    "category": "仕事・キャリア",
+    "subcategory": "キャリアの停滞",
+    "title": "今から学び直して間に合うか不安"
+  },
+  {
+    "id": "n013-01",
+    "category": "仕事・キャリア",
+    "subcategory": "働き方の変化",
+    "title": "在宅勤務で孤独になる"
+  },
+  {
+    "id": "n013-02",
+    "category": "仕事・キャリア",
+    "subcategory": "働き方の変化",
+    "title": "出社が増えて生活が崩れた"
+  },
+  {
+    "id": "n013-03",
+    "category": "仕事・キャリア",
+    "subcategory": "働き方の変化",
+    "title": "フリーランスの不安定さが怖い"
+  },
+  {
+    "id": "n013-04",
+    "category": "仕事・キャリア",
+    "subcategory": "働き方の変化",
+    "title": "副業を始める勇気が出ない"
+  },
+  {
+    "id": "n013-05",
+    "category": "仕事・キャリア",
+    "subcategory": "働き方の変化",
+    "title": "独立したいが失敗が心配"
+  },
+  {
+    "id": "n013-06",
+    "category": "仕事・キャリア",
+    "subcategory": "働き方の変化",
+    "title": "仕事場と自宅を分けられない"
+  },
+  {
+    "id": "n013-07",
+    "category": "仕事・キャリア",
+    "subcategory": "働き方の変化",
+    "title": "人の目がないと集中できない"
+  },
+  {
+    "id": "n013-08",
+    "category": "仕事・キャリア",
+    "subcategory": "働き方の変化",
+    "title": "異動先の文化になじめない"
+  },
+  {
+    "id": "n013-09",
+    "category": "仕事・キャリア",
+    "subcategory": "働き方の変化",
+    "title": "時短勤務で肩身が狭い"
+  },
+  {
+    "id": "n013-10",
+    "category": "仕事・キャリア",
+    "subcategory": "働き方の変化",
+    "title": "働く場所を変えるか迷う"
+  },
+  {
+    "id": "n014-01",
+    "category": "仕事・キャリア",
+    "subcategory": "仕事と生活",
+    "title": "家事と仕事の両立がつらい"
+  },
+  {
+    "id": "n014-02",
+    "category": "仕事・キャリア",
+    "subcategory": "仕事と生活",
+    "title": "子どもの予定で仕事を調整しづらい"
+  },
+  {
+    "id": "n014-03",
+    "category": "仕事・キャリア",
+    "subcategory": "仕事と生活",
+    "title": "パートナーとの生活時間が合わない"
+  },
+  {
+    "id": "n014-04",
+    "category": "仕事・キャリア",
+    "subcategory": "仕事と生活",
+    "title": "介護と仕事をどう両立するか"
+  },
+  {
+    "id": "n014-05",
+    "category": "仕事・キャリア",
+    "subcategory": "仕事と生活",
+    "title": "通勤だけで疲れてしまう"
+  },
+  {
+    "id": "n014-06",
+    "category": "仕事・キャリア",
+    "subcategory": "仕事と生活",
+    "title": "趣味の時間がなくなった"
+  },
+  {
+    "id": "n014-07",
+    "category": "仕事・キャリア",
+    "subcategory": "仕事と生活",
+    "title": "転勤に家族を巻き込みたくない"
+  },
+  {
+    "id": "n014-08",
+    "category": "仕事・キャリア",
+    "subcategory": "仕事と生活",
+    "title": "収入を減らして働く時間を短くしたい"
+  },
+  {
+    "id": "n014-09",
+    "category": "仕事・キャリア",
+    "subcategory": "仕事と生活",
+    "title": "休職から戻ることが怖い"
+  },
+  {
+    "id": "n014-10",
+    "category": "仕事・キャリア",
+    "subcategory": "仕事と生活",
+    "title": "仕事が順調なのに暮らしが荒れている"
+  },
+  {
+    "id": "n015-01",
+    "category": "仕事・キャリア",
+    "subcategory": "創作と仕事",
+    "title": "アイデアが出てこない"
+  },
+  {
+    "id": "n015-02",
+    "category": "仕事・キャリア",
+    "subcategory": "創作と仕事",
+    "title": "自分の作品に自信が持てない"
+  },
+  {
+    "id": "n015-03",
+    "category": "仕事・キャリア",
+    "subcategory": "創作と仕事",
+    "title": "締め切り直前まで手をつけられない"
+  },
+  {
+    "id": "n015-04",
+    "category": "仕事・キャリア",
+    "subcategory": "創作と仕事",
+    "title": "批評されるのが怖い"
+  },
+  {
+    "id": "n015-05",
+    "category": "仕事・キャリア",
+    "subcategory": "創作と仕事",
+    "title": "作ることが義務になってしまった"
+  },
+  {
+    "id": "n015-06",
+    "category": "仕事・キャリア",
+    "subcategory": "創作と仕事",
+    "title": "創作と収入のバランスに悩む"
+  },
+  {
+    "id": "n015-07",
+    "category": "仕事・キャリア",
+    "subcategory": "創作と仕事",
+    "title": "他人の作品ばかり見て手が止まる"
+  },
+  {
+    "id": "n015-08",
+    "category": "仕事・キャリア",
+    "subcategory": "創作と仕事",
+    "title": "自分の得意な表現を見つけられない"
+  },
+  {
+    "id": "n015-09",
+    "category": "仕事・キャリア",
+    "subcategory": "創作と仕事",
+    "title": "仕事で自分らしさを出せない"
+  },
+  {
+    "id": "n015-10",
+    "category": "仕事・キャリア",
+    "subcategory": "創作と仕事",
+    "title": "途中の作品を完成させられない"
+  },
+  {
+    "id": "n016-01",
+    "category": "人間関係",
+    "subcategory": "友達のつくり方",
+    "title": "大人になって友達ができない"
+  },
+  {
+    "id": "n016-02",
+    "category": "人間関係",
+    "subcategory": "友達のつくり方",
+    "title": "初対面の人と何を話せばいいかわからない"
+  },
+  {
+    "id": "n016-03",
+    "category": "人間関係",
+    "subcategory": "友達のつくり方",
+    "title": "趣味の仲間に入りづらい"
+  },
+  {
+    "id": "n016-04",
+    "category": "人間関係",
+    "subcategory": "友達のつくり方",
+    "title": "引っ越し先で知り合いがいない"
+  },
+  {
+    "id": "n016-05",
+    "category": "人間関係",
+    "subcategory": "友達のつくり方",
+    "title": "誘うきっかけをつかめない"
+  },
+  {
+    "id": "n016-06",
+    "category": "人間関係",
+    "subcategory": "友達のつくり方",
+    "title": "知り合いは多いが親しい友達がいない"
+  },
+  {
+    "id": "n016-07",
+    "category": "人間関係",
+    "subcategory": "友達のつくり方",
+    "title": "自分から連絡するのが苦手"
+  },
+  {
+    "id": "n016-08",
+    "category": "人間関係",
+    "subcategory": "友達のつくり方",
+    "title": "友達の輪がすでにできている"
+  },
+  {
+    "id": "n016-09",
+    "category": "人間関係",
+    "subcategory": "友達のつくり方",
+    "title": "相手に興味を持っても近づけない"
+  },
+  {
+    "id": "n016-10",
+    "category": "人間関係",
+    "subcategory": "友達のつくり方",
+    "title": "浅い関係で終わってしまう"
+  },
+  {
+    "id": "n017-01",
+    "category": "人間関係",
+    "subcategory": "友達との距離",
+    "title": "友達と会う頻度が合わない"
+  },
+  {
+    "id": "n017-02",
+    "category": "人間関係",
+    "subcategory": "友達との距離",
+    "title": "長年の友達と話が合わなくなった"
+  },
+  {
+    "id": "n017-03",
+    "category": "人間関係",
+    "subcategory": "友達との距離",
+    "title": "親友に重いと思われたくない"
+  },
+  {
+    "id": "n017-04",
+    "category": "人間関係",
+    "subcategory": "友達との距離",
+    "title": "友達の誘いを断りづらい"
+  },
+  {
+    "id": "n017-05",
+    "category": "人間関係",
+    "subcategory": "友達との距離",
+    "title": "連絡が来ないと不安になる"
+  },
+  {
+    "id": "n017-06",
+    "category": "人間関係",
+    "subcategory": "友達との距離",
+    "title": "お互いの環境が変わって疎遠になった"
+  },
+  {
+    "id": "n017-07",
+    "category": "人間関係",
+    "subcategory": "友達との距離",
+    "title": "友達にひとりの時間を理解してほしい"
+  },
+  {
+    "id": "n017-08",
+    "category": "人間関係",
+    "subcategory": "友達との距離",
+    "title": "友達の愚痴を聞くのに疲れた"
+  },
+  {
+    "id": "n017-09",
+    "category": "人間関係",
+    "subcategory": "友達との距離",
+    "title": "会った後にどっと疲れる"
+  },
+  {
+    "id": "n017-10",
+    "category": "人間関係",
+    "subcategory": "友達との距離",
+    "title": "友達をあえて作らなくてもいいか迷う"
+  },
+  {
+    "id": "n018-01",
+    "category": "人間関係",
+    "subcategory": "気まずさ",
+    "title": "喧嘩した友達と仲直りしたい"
+  },
+  {
+    "id": "n018-02",
+    "category": "人間関係",
+    "subcategory": "気まずさ",
+    "title": "失言したことが忘れられない"
+  },
+  {
+    "id": "n018-03",
+    "category": "人間関係",
+    "subcategory": "気まずさ",
+    "title": "相手が怒っているか気になる"
+  },
+  {
+    "id": "n018-04",
+    "category": "人間関係",
+    "subcategory": "気まずさ",
+    "title": "昔の友達に今さら連絡できない"
+  },
+  {
+    "id": "n018-05",
+    "category": "人間関係",
+    "subcategory": "気まずさ",
+    "title": "場の空気を壊した気がする"
+  },
+  {
+    "id": "n018-06",
+    "category": "人間関係",
+    "subcategory": "気まずさ",
+    "title": "うまく謝れない"
+  },
+  {
+    "id": "n018-07",
+    "category": "人間関係",
+    "subcategory": "気まずさ",
+    "title": "人に会った後で反省会をしてしまう"
+  },
+  {
+    "id": "n018-08",
+    "category": "人間関係",
+    "subcategory": "気まずさ",
+    "title": "意見が違うだけで気まずくなる"
+  },
+  {
+    "id": "n018-09",
+    "category": "人間関係",
+    "subcategory": "気まずさ",
+    "title": "グループ内の争いに巻き込まれた"
+  },
+  {
+    "id": "n018-10",
+    "category": "人間関係",
+    "subcategory": "気まずさ",
+    "title": "謝っても許してもらえない"
+  },
+  {
+    "id": "n019-01",
+    "category": "人間関係",
+    "subcategory": "距離を置く",
+    "title": "嫌な人と縁を切れない"
+  },
+  {
+    "id": "n019-02",
+    "category": "人間関係",
+    "subcategory": "距離を置く",
+    "title": "苦手な人に好かれてしまう"
+  },
+  {
+    "id": "n019-03",
+    "category": "人間関係",
+    "subcategory": "距離を置く",
+    "title": "頼ってくる相手を突き放せない"
+  },
+  {
+    "id": "n019-04",
+    "category": "人間関係",
+    "subcategory": "距離を置く",
+    "title": "相手との関係を終わらせたい"
+  },
+  {
+    "id": "n019-05",
+    "category": "人間関係",
+    "subcategory": "距離を置く",
+    "title": "関わると自分らしくいられない"
+  },
+  {
+    "id": "n019-06",
+    "category": "人間関係",
+    "subcategory": "距離を置く",
+    "title": "人のことを嫌いになる自分が嫌"
+  },
+  {
+    "id": "n019-07",
+    "category": "人間関係",
+    "subcategory": "距離を置く",
+    "title": "グループを抜ける勇気が出ない"
+  },
+  {
+    "id": "n019-08",
+    "category": "人間関係",
+    "subcategory": "距離を置く",
+    "title": "相手に距離を置かれて傷ついた"
+  },
+  {
+    "id": "n019-09",
+    "category": "人間関係",
+    "subcategory": "距離を置く",
+    "title": "昔の約束に縛られている"
+  },
+  {
+    "id": "n019-10",
+    "category": "人間関係",
+    "subcategory": "距離を置く",
+    "title": "疎遠になることに罪悪感がある"
+  },
+  {
+    "id": "n020-01",
+    "category": "人間関係",
+    "subcategory": "会話",
+    "title": "会話が途切れるのが怖い"
+  },
+  {
+    "id": "n020-02",
+    "category": "人間関係",
+    "subcategory": "会話",
+    "title": "雑談で話題が思い浮かばない"
+  },
+  {
+    "id": "n020-03",
+    "category": "人間関係",
+    "subcategory": "会話",
+    "title": "自分の話ばかりしてしまう"
+  },
+  {
+    "id": "n020-04",
+    "category": "人間関係",
+    "subcategory": "会話",
+    "title": "人の話を最後まで聞けない"
+  },
+  {
+    "id": "n020-05",
+    "category": "人間関係",
+    "subcategory": "会話",
+    "title": "話の輪に入るタイミングがわからない"
+  },
+  {
+    "id": "n020-06",
+    "category": "人間関係",
+    "subcategory": "会話",
+    "title": "言いたいことが後から浮かぶ"
+  },
+  {
+    "id": "n020-07",
+    "category": "人間関係",
+    "subcategory": "会話",
+    "title": "冗談を真に受けてしまう"
+  },
+  {
+    "id": "n020-08",
+    "category": "人間関係",
+    "subcategory": "会話",
+    "title": "相づちがわざとらしくなる"
+  },
+  {
+    "id": "n020-09",
+    "category": "人間関係",
+    "subcategory": "会話",
+    "title": "話が長いと言われる"
+  },
+  {
+    "id": "n020-10",
+    "category": "人間関係",
+    "subcategory": "会話",
+    "title": "相手によって話し方を変えすぎる"
+  },
+  {
+    "id": "n021-01",
+    "category": "人間関係",
+    "subcategory": "頼る・頼られる",
+    "title": "人に助けを求められない"
+  },
+  {
+    "id": "n021-02",
+    "category": "人間関係",
+    "subcategory": "頼る・頼られる",
+    "title": "頼みごとをすると迷惑だと思う"
+  },
+  {
+    "id": "n021-03",
+    "category": "人間関係",
+    "subcategory": "頼る・頼られる",
+    "title": "相手の問題を自分が解決したくなる"
+  },
+  {
+    "id": "n021-04",
+    "category": "人間関係",
+    "subcategory": "頼る・頼られる",
+    "title": "頼られることが負担になった"
+  },
+  {
+    "id": "n021-05",
+    "category": "人間関係",
+    "subcategory": "頼る・頼られる",
+    "title": "相談されたときどう答えればいいかわからない"
+  },
+  {
+    "id": "n021-06",
+    "category": "人間関係",
+    "subcategory": "頼る・頼られる",
+    "title": "親切を断れない"
+  },
+  {
+    "id": "n021-07",
+    "category": "人間関係",
+    "subcategory": "頼る・頼られる",
+    "title": "助けてもらった後のお返しが気になる"
+  },
+  {
+    "id": "n021-08",
+    "category": "人間関係",
+    "subcategory": "頼る・頼られる",
+    "title": "相談しても軽く扱われる"
+  },
+  {
+    "id": "n021-09",
+    "category": "人間関係",
+    "subcategory": "頼る・頼られる",
+    "title": "弱音を吐ける相手がいない"
+  },
+  {
+    "id": "n021-10",
+    "category": "人間関係",
+    "subcategory": "頼る・頼られる",
+    "title": "自分だけで抱え込んでしまう"
+  },
+  {
+    "id": "n022-01",
+    "category": "人間関係",
+    "subcategory": "断る・境界線",
+    "title": "嫌と言えない"
+  },
+  {
+    "id": "n022-02",
+    "category": "人間関係",
+    "subcategory": "断る・境界線",
+    "title": "予定を勝手に決められる"
+  },
+  {
+    "id": "n022-03",
+    "category": "人間関係",
+    "subcategory": "断る・境界線",
+    "title": "秘密を聞き出されるのが嫌"
+  },
+  {
+    "id": "n022-04",
+    "category": "人間関係",
+    "subcategory": "断る・境界線",
+    "title": "人のペースに合わせすぎる"
+  },
+  {
+    "id": "n022-05",
+    "category": "人間関係",
+    "subcategory": "断る・境界線",
+    "title": "相手の要求がどんどん増える"
+  },
+  {
+    "id": "n022-06",
+    "category": "人間関係",
+    "subcategory": "断る・境界線",
+    "title": "誰にも悪く思われず断りたい"
+  },
+  {
+    "id": "n022-07",
+    "category": "人間関係",
+    "subcategory": "断る・境界線",
+    "title": "プライベートに踏み込まれる"
+  },
+  {
+    "id": "n022-08",
+    "category": "人間関係",
+    "subcategory": "断る・境界線",
+    "title": "自分の都合より相手を優先する"
+  },
+  {
+    "id": "n022-09",
+    "category": "人間関係",
+    "subcategory": "断る・境界線",
+    "title": "親切を利用されている気がする"
+  },
+  {
+    "id": "n022-10",
+    "category": "人間関係",
+    "subcategory": "断る・境界線",
+    "title": "誘いを断る理由を作ってしまう"
+  },
+  {
+    "id": "n023-01",
+    "category": "人間関係",
+    "subcategory": "集団",
+    "title": "大人数で過ごすのが苦手"
+  },
+  {
+    "id": "n023-02",
+    "category": "人間関係",
+    "subcategory": "集団",
+    "title": "グループチャットが負担"
+  },
+  {
+    "id": "n023-03",
+    "category": "人間関係",
+    "subcategory": "集団",
+    "title": "派閥のどちらにも入りたくない"
+  },
+  {
+    "id": "n023-04",
+    "category": "人間関係",
+    "subcategory": "集団",
+    "title": "多数派に反対できない"
+  },
+  {
+    "id": "n023-05",
+    "category": "人間関係",
+    "subcategory": "集団",
+    "title": "仲間外れにされるのが怖い"
+  },
+  {
+    "id": "n023-06",
+    "category": "人間関係",
+    "subcategory": "集団",
+    "title": "集まりに参加しても居場所がない"
+  },
+  {
+    "id": "n023-07",
+    "category": "人間関係",
+    "subcategory": "集団",
+    "title": "連帯責任に納得できない"
+  },
+  {
+    "id": "n023-08",
+    "category": "人間関係",
+    "subcategory": "集団",
+    "title": "集団のルールが自分に合わない"
+  },
+  {
+    "id": "n023-09",
+    "category": "人間関係",
+    "subcategory": "集団",
+    "title": "幹事役ばかり引き受けている"
+  },
+  {
+    "id": "n023-10",
+    "category": "人間関係",
+    "subcategory": "集団",
+    "title": "表面的な付き合いに飽きた"
+  },
+  {
+    "id": "n024-01",
+    "category": "人間関係",
+    "subcategory": "信頼",
+    "title": "人を信用するのが怖い"
+  },
+  {
+    "id": "n024-02",
+    "category": "人間関係",
+    "subcategory": "信頼",
+    "title": "約束を破られて人間不信になった"
+  },
+  {
+    "id": "n024-03",
+    "category": "人間関係",
+    "subcategory": "信頼",
+    "title": "相手の言葉の裏を読んでしまう"
+  },
+  {
+    "id": "n024-04",
+    "category": "人間関係",
+    "subcategory": "信頼",
+    "title": "秘密を話して後悔した"
+  },
+  {
+    "id": "n024-05",
+    "category": "人間関係",
+    "subcategory": "信頼",
+    "title": "親しい人の嘘に気づいた"
+  },
+  {
+    "id": "n024-06",
+    "category": "人間関係",
+    "subcategory": "信頼",
+    "title": "裏切られた相手と再び関わるか迷う"
+  },
+  {
+    "id": "n024-07",
+    "category": "人間関係",
+    "subcategory": "信頼",
+    "title": "人に本音を見せられない"
+  },
+  {
+    "id": "n024-08",
+    "category": "人間関係",
+    "subcategory": "信頼",
+    "title": "信頼関係を急いで築こうとしてしまう"
+  },
+  {
+    "id": "n024-09",
+    "category": "人間関係",
+    "subcategory": "信頼",
+    "title": "好意を素直に受け取れない"
+  },
+  {
+    "id": "n024-10",
+    "category": "人間関係",
+    "subcategory": "信頼",
+    "title": "相手の誠意を試したくなる"
+  },
+  {
+    "id": "n025-01",
+    "category": "人間関係",
+    "subcategory": "比較と嫉妬",
+    "title": "友達の成功を素直に喜べない"
+  },
+  {
+    "id": "n025-02",
+    "category": "人間関係",
+    "subcategory": "比較と嫉妬",
+    "title": "自分だけ誘われなかったことがつらい"
+  },
+  {
+    "id": "n025-03",
+    "category": "人間関係",
+    "subcategory": "比較と嫉妬",
+    "title": "人気者に嫉妬してしまう"
+  },
+  {
+    "id": "n025-04",
+    "category": "人間関係",
+    "subcategory": "比較と嫉妬",
+    "title": "新しい仲間ができた友達に寂しさを感じる"
+  },
+  {
+    "id": "n025-05",
+    "category": "人間関係",
+    "subcategory": "比較と嫉妬",
+    "title": "相手の暮らしぶりを羨んでしまう"
+  },
+  {
+    "id": "n025-06",
+    "category": "人間関係",
+    "subcategory": "比較と嫉妬",
+    "title": "人の失敗に安心する自分が嫌"
+  },
+  {
+    "id": "n025-07",
+    "category": "人間関係",
+    "subcategory": "比較と嫉妬",
+    "title": "親しい人ほど競争してしまう"
+  },
+  {
+    "id": "n025-08",
+    "category": "人間関係",
+    "subcategory": "比較と嫉妬",
+    "title": "自慢話を聞くとイライラする"
+  },
+  {
+    "id": "n025-09",
+    "category": "人間関係",
+    "subcategory": "比較と嫉妬",
+    "title": "周りに合わせて見栄を張ってしまう"
+  },
+  {
+    "id": "n025-10",
+    "category": "人間関係",
+    "subcategory": "比較と嫉妬",
+    "title": "他人の人間関係まで気にしてしまう"
+  },
+  {
+    "id": "n026-01",
+    "category": "人間関係",
+    "subcategory": "批判・噂",
+    "title": "悪口を言われている気がする"
+  },
+  {
+    "id": "n026-02",
+    "category": "人間関係",
+    "subcategory": "批判・噂",
+    "title": "噂話に参加したくない"
+  },
+  {
+    "id": "n026-03",
+    "category": "人間関係",
+    "subcategory": "批判・噂",
+    "title": "他人の評価を気にして行動できない"
+  },
+  {
+    "id": "n026-04",
+    "category": "人間関係",
+    "subcategory": "批判・噂",
+    "title": "批判されると反論してしまう"
+  },
+  {
+    "id": "n026-05",
+    "category": "人間関係",
+    "subcategory": "批判・噂",
+    "title": "陰で何を言われても気にしないようにしたい"
+  },
+  {
+    "id": "n026-06",
+    "category": "人間関係",
+    "subcategory": "批判・噂",
+    "title": "根拠のない噂を流された"
+  },
+  {
+    "id": "n026-07",
+    "category": "人間関係",
+    "subcategory": "批判・噂",
+    "title": "人の短所ばかり目につく"
+  },
+  {
+    "id": "n026-08",
+    "category": "人間関係",
+    "subcategory": "批判・噂",
+    "title": "正論で相手を追い詰めてしまう"
+  },
+  {
+    "id": "n026-09",
+    "category": "人間関係",
+    "subcategory": "批判・噂",
+    "title": "相手を見下す癖をやめたい"
+  },
+  {
+    "id": "n026-10",
+    "category": "人間関係",
+    "subcategory": "批判・噂",
+    "title": "嫌われた理由を探し続ける"
+  },
+  {
+    "id": "n027-01",
+    "category": "人間関係",
+    "subcategory": "SNS",
+    "title": "SNSで人と比べて落ち込む"
+  },
+  {
+    "id": "n027-02",
+    "category": "人間関係",
+    "subcategory": "SNS",
+    "title": "返信が遅いだけで不安になる"
+  },
+  {
+    "id": "n027-03",
+    "category": "人間関係",
+    "subcategory": "SNS",
+    "title": "既読無視を気にしてしまう"
+  },
+  {
+    "id": "n027-04",
+    "category": "人間関係",
+    "subcategory": "SNS",
+    "title": "SNSの人間関係を整理したい"
+  },
+  {
+    "id": "n027-05",
+    "category": "人間関係",
+    "subcategory": "SNS",
+    "title": "投稿した後の反応が怖い"
+  },
+  {
+    "id": "n027-06",
+    "category": "人間関係",
+    "subcategory": "SNS",
+    "title": "SNSをやめたいがつながりを失いたくない"
+  },
+  {
+    "id": "n027-07",
+    "category": "人間関係",
+    "subcategory": "SNS",
+    "title": "人の投稿に疲れる"
+  },
+  {
+    "id": "n027-08",
+    "category": "人間関係",
+    "subcategory": "SNS",
+    "title": "オンラインでだけ本音を話せる"
+  },
+  {
+    "id": "n027-09",
+    "category": "人間関係",
+    "subcategory": "SNS",
+    "title": "グループ通話に参加しづらい"
+  },
+  {
+    "id": "n027-10",
+    "category": "人間関係",
+    "subcategory": "SNS",
+    "title": "ネット上の言い争いを引きずる"
+  },
+  {
+    "id": "n028-01",
+    "category": "人間関係",
+    "subcategory": "近所・地域",
+    "title": "近所付き合いが苦手"
+  },
+  {
+    "id": "n028-02",
+    "category": "人間関係",
+    "subcategory": "近所・地域",
+    "title": "町内会の役を断れない"
+  },
+  {
+    "id": "n028-03",
+    "category": "人間関係",
+    "subcategory": "近所・地域",
+    "title": "挨拶するのが気まずい"
+  },
+  {
+    "id": "n028-04",
+    "category": "人間関係",
+    "subcategory": "近所・地域",
+    "title": "近所の生活音にイライラする"
+  },
+  {
+    "id": "n028-05",
+    "category": "人間関係",
+    "subcategory": "近所・地域",
+    "title": "地域の集まりで浮いている"
+  },
+  {
+    "id": "n028-06",
+    "category": "人間関係",
+    "subcategory": "近所・地域",
+    "title": "ママ友以外の地域の友達がほしい"
+  },
+  {
+    "id": "n028-07",
+    "category": "人間関係",
+    "subcategory": "近所・地域",
+    "title": "引っ越すほどではない近所のトラブル"
+  },
+  {
+    "id": "n028-08",
+    "category": "人間関係",
+    "subcategory": "近所・地域",
+    "title": "自宅に人を招くのが苦手"
+  },
+  {
+    "id": "n028-09",
+    "category": "人間関係",
+    "subcategory": "近所・地域",
+    "title": "お土産や贈り物のやり取りが負担"
+  },
+  {
+    "id": "n028-10",
+    "category": "人間関係",
+    "subcategory": "近所・地域",
+    "title": "地元に戻っても居場所がない"
+  },
+  {
+    "id": "n029-01",
+    "category": "人間関係",
+    "subcategory": "世代・価値観",
+    "title": "年代が違う人と会話が合わない"
+  },
+  {
+    "id": "n029-02",
+    "category": "人間関係",
+    "subcategory": "世代・価値観",
+    "title": "価値観の違う人を受け入れられない"
+  },
+  {
+    "id": "n029-03",
+    "category": "人間関係",
+    "subcategory": "世代・価値観",
+    "title": "自分の常識が通じないことに戸惑う"
+  },
+  {
+    "id": "n029-04",
+    "category": "人間関係",
+    "subcategory": "世代・価値観",
+    "title": "年齢で決めつけられるのが嫌"
+  },
+  {
+    "id": "n029-05",
+    "category": "人間関係",
+    "subcategory": "世代・価値観",
+    "title": "異なる文化の人と付き合うのが難しい"
+  },
+  {
+    "id": "n029-06",
+    "category": "人間関係",
+    "subcategory": "世代・価値観",
+    "title": "善意の押し付けに疲れる"
+  },
+  {
+    "id": "n029-07",
+    "category": "人間関係",
+    "subcategory": "世代・価値観",
+    "title": "政治的意見が違う友達と付き合いたい"
+  },
+  {
+    "id": "n029-08",
+    "category": "人間関係",
+    "subcategory": "世代・価値観",
+    "title": "何でも自己責任と言う人が苦手"
+  },
+  {
+    "id": "n029-09",
+    "category": "人間関係",
+    "subcategory": "世代・価値観",
+    "title": "正しさを争う会話に疲れる"
+  },
+  {
+    "id": "n029-10",
+    "category": "人間関係",
+    "subcategory": "世代・価値観",
+    "title": "昔の自分と違う価値観になった"
+  },
+  {
+    "id": "n030-01",
+    "category": "人間関係",
+    "subcategory": "ひとりで過ごす",
+    "title": "ひとりの休日が寂しい"
+  },
+  {
+    "id": "n030-02",
+    "category": "人間関係",
+    "subcategory": "ひとりで過ごす",
+    "title": "人と会いたいのに会うと疲れる"
+  },
+  {
+    "id": "n030-03",
+    "category": "人間関係",
+    "subcategory": "ひとりで過ごす",
+    "title": "ひとりで旅行する勇気がない"
+  },
+  {
+    "id": "n030-04",
+    "category": "人間関係",
+    "subcategory": "ひとりで過ごす",
+    "title": "友達が少ないことを恥ずかしく思う"
+  },
+  {
+    "id": "n030-05",
+    "category": "人間関係",
+    "subcategory": "ひとりで過ごす",
+    "title": "周りが楽しそうな日に孤独を感じる"
+  },
+  {
+    "id": "n030-06",
+    "category": "人間関係",
+    "subcategory": "ひとりで過ごす",
+    "title": "ひとりで食事するのが苦手"
+  },
+  {
+    "id": "n030-07",
+    "category": "人間関係",
+    "subcategory": "ひとりで過ごす",
+    "title": "休日の予定がないと焦る"
+  },
+  {
+    "id": "n030-08",
+    "category": "人間関係",
+    "subcategory": "ひとりで過ごす",
+    "title": "自分の時間が好きなのに理解されない"
+  },
+  {
+    "id": "n030-09",
+    "category": "人間関係",
+    "subcategory": "ひとりで過ごす",
+    "title": "寂しさを紛らわせるために予定を入れる"
+  },
+  {
+    "id": "n030-10",
+    "category": "人間関係",
+    "subcategory": "ひとりで過ごす",
+    "title": "孤独と自由の違いがわからない"
+  },
+  {
+    "id": "n031-01",
+    "category": "恋愛・結婚",
+    "subcategory": "出会い",
+    "title": "好きな人に出会えない"
+  },
+  {
+    "id": "n031-02",
+    "category": "恋愛・結婚",
+    "subcategory": "出会い",
+    "title": "恋愛の始め方を忘れた"
+  },
+  {
+    "id": "n031-03",
+    "category": "恋愛・結婚",
+    "subcategory": "出会い",
+    "title": "初デートで何を話すか迷う"
+  },
+  {
+    "id": "n031-04",
+    "category": "恋愛・結婚",
+    "subcategory": "出会い",
+    "title": "マッチングアプリに疲れた"
+  },
+  {
+    "id": "n031-05",
+    "category": "恋愛・結婚",
+    "subcategory": "出会い",
+    "title": "相手にどうアプローチすればいいかわからない"
+  },
+  {
+    "id": "n031-06",
+    "category": "恋愛・結婚",
+    "subcategory": "出会い",
+    "title": "恋愛経験が少ないことが不安"
+  },
+  {
+    "id": "n031-07",
+    "category": "恋愛・結婚",
+    "subcategory": "出会い",
+    "title": "友達から恋人に変わるのが怖い"
+  },
+  {
+    "id": "n031-08",
+    "category": "恋愛・結婚",
+    "subcategory": "出会い",
+    "title": "理想の条件が多すぎる"
+  },
+  {
+    "id": "n031-09",
+    "category": "恋愛・結婚",
+    "subcategory": "出会い",
+    "title": "好意と親しさの区別がつかない"
+  },
+  {
+    "id": "n031-10",
+    "category": "恋愛・結婚",
+    "subcategory": "出会い",
+    "title": "出会いのために無理をしている"
+  },
+  {
+    "id": "n032-01",
+    "category": "恋愛・結婚",
+    "subcategory": "片思い",
+    "title": "片思いが長く続いて苦しい"
+  },
+  {
+    "id": "n032-02",
+    "category": "恋愛・結婚",
+    "subcategory": "片思い",
+    "title": "告白して関係が壊れるのが怖い"
+  },
+  {
+    "id": "n032-03",
+    "category": "恋愛・結婚",
+    "subcategory": "片思い",
+    "title": "相手の気持ちがわからない"
+  },
+  {
+    "id": "n032-04",
+    "category": "恋愛・結婚",
+    "subcategory": "片思い",
+    "title": "好きな人の返信ばかり待ってしまう"
+  },
+  {
+    "id": "n032-05",
+    "category": "恋愛・結婚",
+    "subcategory": "片思い",
+    "title": "友達と同じ人を好きになった"
+  },
+  {
+    "id": "n032-06",
+    "category": "恋愛・結婚",
+    "subcategory": "片思い",
+    "title": "叶わない恋を諦められない"
+  },
+  {
+    "id": "n032-07",
+    "category": "恋愛・結婚",
+    "subcategory": "片思い",
+    "title": "相手に恋人がいると知った"
+  },
+  {
+    "id": "n032-08",
+    "category": "恋愛・結婚",
+    "subcategory": "片思い",
+    "title": "好きな人の前で自分らしくいられない"
+  },
+  {
+    "id": "n032-09",
+    "category": "恋愛・結婚",
+    "subcategory": "片思い",
+    "title": "会えない時間が不安"
+  },
+  {
+    "id": "n032-10",
+    "category": "恋愛・結婚",
+    "subcategory": "片思い",
+    "title": "相手を理想化しすぎる"
+  },
+  {
+    "id": "n033-01",
+    "category": "恋愛・結婚",
+    "subcategory": "交際初期",
+    "title": "付き合ってから何をすればいいかわからない"
+  },
+  {
+    "id": "n033-02",
+    "category": "恋愛・結婚",
+    "subcategory": "交際初期",
+    "title": "相手との連絡頻度が合わない"
+  },
+  {
+    "id": "n033-03",
+    "category": "恋愛・結婚",
+    "subcategory": "交際初期",
+    "title": "好きを言葉にできない"
+  },
+  {
+    "id": "n033-04",
+    "category": "恋愛・結婚",
+    "subcategory": "交際初期",
+    "title": "デートの予定を自分ばかり立てる"
+  },
+  {
+    "id": "n033-05",
+    "category": "恋愛・結婚",
+    "subcategory": "交際初期",
+    "title": "恋人の友達に会うのが怖い"
+  },
+  {
+    "id": "n033-06",
+    "category": "恋愛・結婚",
+    "subcategory": "交際初期",
+    "title": "相手の過去の恋愛が気になる"
+  },
+  {
+    "id": "n033-07",
+    "category": "恋愛・結婚",
+    "subcategory": "交際初期",
+    "title": "交際を周囲に伝えるか迷う"
+  },
+  {
+    "id": "n033-08",
+    "category": "恋愛・結婚",
+    "subcategory": "交際初期",
+    "title": "相手の好意を確かめたくなる"
+  },
+  {
+    "id": "n033-09",
+    "category": "恋愛・結婚",
+    "subcategory": "交際初期",
+    "title": "付き合う前より緊張する"
+  },
+  {
+    "id": "n033-10",
+    "category": "恋愛・結婚",
+    "subcategory": "交際初期",
+    "title": "自分の趣味を恋人に隠してしまう"
+  },
+  {
+    "id": "n034-01",
+    "category": "恋愛・結婚",
+    "subcategory": "交際のすれ違い",
+    "title": "恋人と話し合いができない"
+  },
+  {
+    "id": "n034-02",
+    "category": "恋愛・結婚",
+    "subcategory": "交際のすれ違い",
+    "title": "会う頻度で揉めてしまう"
+  },
+  {
+    "id": "n034-03",
+    "category": "恋愛・結婚",
+    "subcategory": "交際のすれ違い",
+    "title": "遠距離恋愛がつらい"
+  },
+  {
+    "id": "n034-04",
+    "category": "恋愛・結婚",
+    "subcategory": "交際のすれ違い",
+    "title": "一緒にいても寂しい"
+  },
+  {
+    "id": "n034-05",
+    "category": "恋愛・結婚",
+    "subcategory": "交際のすれ違い",
+    "title": "予定を尊重してもらえない"
+  },
+  {
+    "id": "n034-06",
+    "category": "恋愛・結婚",
+    "subcategory": "交際のすれ違い",
+    "title": "恋人と金銭感覚が合わない"
+  },
+  {
+    "id": "n034-07",
+    "category": "恋愛・結婚",
+    "subcategory": "交際のすれ違い",
+    "title": "相手の趣味を理解できない"
+  },
+  {
+    "id": "n034-08",
+    "category": "恋愛・結婚",
+    "subcategory": "交際のすれ違い",
+    "title": "恋人に気を使いすぎる"
+  },
+  {
+    "id": "n034-09",
+    "category": "恋愛・結婚",
+    "subcategory": "交際のすれ違い",
+    "title": "謝罪の仕方が合わない"
+  },
+  {
+    "id": "n034-10",
+    "category": "恋愛・結婚",
+    "subcategory": "交際のすれ違い",
+    "title": "恋人に変わってほしいことが言えない"
+  },
+  {
+    "id": "n035-01",
+    "category": "恋愛・結婚",
+    "subcategory": "依存と不安",
+    "title": "恋人中心の生活をやめたい"
+  },
+  {
+    "id": "n035-02",
+    "category": "恋愛・結婚",
+    "subcategory": "依存と不安",
+    "title": "相手の行動が気になりすぎる"
+  },
+  {
+    "id": "n035-03",
+    "category": "恋愛・結婚",
+    "subcategory": "依存と不安",
+    "title": "別れを想像して不安になる"
+  },
+  {
+    "id": "n035-04",
+    "category": "恋愛・結婚",
+    "subcategory": "依存と不安",
+    "title": "恋人からの連絡で気分が左右される"
+  },
+  {
+    "id": "n035-05",
+    "category": "恋愛・結婚",
+    "subcategory": "依存と不安",
+    "title": "恋愛していないと自分に価値がない気がする"
+  },
+  {
+    "id": "n035-06",
+    "category": "恋愛・結婚",
+    "subcategory": "依存と不安",
+    "title": "ひとりになるのが怖くて別れられない"
+  },
+  {
+    "id": "n035-07",
+    "category": "恋愛・結婚",
+    "subcategory": "依存と不安",
+    "title": "嫉妬で相手を束縛してしまう"
+  },
+  {
+    "id": "n035-08",
+    "category": "恋愛・結婚",
+    "subcategory": "依存と不安",
+    "title": "愛されるために自分を変えてしまう"
+  },
+  {
+    "id": "n035-09",
+    "category": "恋愛・結婚",
+    "subcategory": "依存と不安",
+    "title": "恋人の機嫌を取ることが習慣になった"
+  },
+  {
+    "id": "n035-10",
+    "category": "恋愛・結婚",
+    "subcategory": "依存と不安",
+    "title": "自分の幸せを相手任せにしてしまう"
+  },
+  {
+    "id": "n036-01",
+    "category": "恋愛・結婚",
+    "subcategory": "別れ",
+    "title": "別れを決められない"
+  },
+  {
+    "id": "n036-02",
+    "category": "恋愛・結婚",
+    "subcategory": "別れ",
+    "title": "振られて立ち直れない"
+  },
+  {
+    "id": "n036-03",
+    "category": "恋愛・結婚",
+    "subcategory": "別れ",
+    "title": "元恋人のSNSを見てしまう"
+  },
+  {
+    "id": "n036-04",
+    "category": "恋愛・結婚",
+    "subcategory": "別れ",
+    "title": "別れた後も連絡を取りたい"
+  },
+  {
+    "id": "n036-05",
+    "category": "恋愛・結婚",
+    "subcategory": "別れ",
+    "title": "別れる理由をうまく伝えられない"
+  },
+  {
+    "id": "n036-06",
+    "category": "恋愛・結婚",
+    "subcategory": "別れ",
+    "title": "恋人との思い出の品を手放せない"
+  },
+  {
+    "id": "n036-07",
+    "category": "恋愛・結婚",
+    "subcategory": "別れ",
+    "title": "失恋を友達に話せない"
+  },
+  {
+    "id": "n036-08",
+    "category": "恋愛・結婚",
+    "subcategory": "別れ",
+    "title": "過去の恋愛を繰り返し思い出す"
+  },
+  {
+    "id": "n036-09",
+    "category": "恋愛・結婚",
+    "subcategory": "別れ",
+    "title": "新しい恋をすることに罪悪感がある"
+  },
+  {
+    "id": "n036-10",
+    "category": "恋愛・結婚",
+    "subcategory": "別れ",
+    "title": "別れてから自分の時間の使い方がわからない"
+  },
+  {
+    "id": "n037-01",
+    "category": "恋愛・結婚",
+    "subcategory": "結婚を考える",
+    "title": "結婚したいかどうかわからない"
+  },
+  {
+    "id": "n037-02",
+    "category": "恋愛・結婚",
+    "subcategory": "結婚を考える",
+    "title": "周囲の結婚ラッシュに焦る"
+  },
+  {
+    "id": "n037-03",
+    "category": "恋愛・結婚",
+    "subcategory": "結婚を考える",
+    "title": "結婚を切り出せない"
+  },
+  {
+    "id": "n037-04",
+    "category": "恋愛・結婚",
+    "subcategory": "結婚を考える",
+    "title": "結婚相手の条件で迷う"
+  },
+  {
+    "id": "n037-05",
+    "category": "恋愛・結婚",
+    "subcategory": "結婚を考える",
+    "title": "家族から結婚を急かされる"
+  },
+  {
+    "id": "n037-06",
+    "category": "恋愛・結婚",
+    "subcategory": "結婚を考える",
+    "title": "結婚にメリットを感じられない"
+  },
+  {
+    "id": "n037-07",
+    "category": "恋愛・結婚",
+    "subcategory": "結婚を考える",
+    "title": "パートナーと結婚観が違う"
+  },
+  {
+    "id": "n037-08",
+    "category": "恋愛・結婚",
+    "subcategory": "結婚を考える",
+    "title": "式を挙げるか迷う"
+  },
+  {
+    "id": "n037-09",
+    "category": "恋愛・結婚",
+    "subcategory": "結婚を考える",
+    "title": "姓を変えることに抵抗がある"
+  },
+  {
+    "id": "n037-10",
+    "category": "恋愛・結婚",
+    "subcategory": "結婚を考える",
+    "title": "結婚と仕事の選択に悩む"
+  },
+  {
+    "id": "n038-01",
+    "category": "恋愛・結婚",
+    "subcategory": "共同生活",
+    "title": "同棲を始めるか迷う"
+  },
+  {
+    "id": "n038-02",
+    "category": "恋愛・結婚",
+    "subcategory": "共同生活",
+    "title": "生活リズムが合わない"
+  },
+  {
+    "id": "n038-03",
+    "category": "恋愛・結婚",
+    "subcategory": "共同生活",
+    "title": "家事の分担が偏る"
+  },
+  {
+    "id": "n038-04",
+    "category": "恋愛・結婚",
+    "subcategory": "共同生活",
+    "title": "掃除の基準が違う"
+  },
+  {
+    "id": "n038-05",
+    "category": "恋愛・結婚",
+    "subcategory": "共同生活",
+    "title": "一人の空間を確保できない"
+  },
+  {
+    "id": "n038-06",
+    "category": "恋愛・結婚",
+    "subcategory": "共同生活",
+    "title": "食事の好みが合わない"
+  },
+  {
+    "id": "n038-07",
+    "category": "恋愛・結婚",
+    "subcategory": "共同生活",
+    "title": "家具や家を選ぶときに衝突する"
+  },
+  {
+    "id": "n038-08",
+    "category": "恋愛・結婚",
+    "subcategory": "共同生活",
+    "title": "家計の管理方法が合わない"
+  },
+  {
+    "id": "n038-09",
+    "category": "恋愛・結婚",
+    "subcategory": "共同生活",
+    "title": "一緒にいる時間が長すぎる"
+  },
+  {
+    "id": "n038-10",
+    "category": "恋愛・結婚",
+    "subcategory": "共同生活",
+    "title": "相手の小さな生活習慣にイライラする"
+  },
+  {
+    "id": "n039-01",
+    "category": "恋愛・結婚",
+    "subcategory": "夫婦の関係",
+    "title": "夫婦の会話が減った"
+  },
+  {
+    "id": "n039-02",
+    "category": "恋愛・結婚",
+    "subcategory": "夫婦の関係",
+    "title": "パートナーに感謝を伝えられない"
+  },
+  {
+    "id": "n039-03",
+    "category": "恋愛・結婚",
+    "subcategory": "夫婦の関係",
+    "title": "結婚前と関係が変わってしまった"
+  },
+  {
+    "id": "n039-04",
+    "category": "恋愛・結婚",
+    "subcategory": "夫婦の関係",
+    "title": "夫婦で意見が合わない"
+  },
+  {
+    "id": "n039-05",
+    "category": "恋愛・結婚",
+    "subcategory": "夫婦の関係",
+    "title": "相手の仕事の愚痴を聞くのに疲れた"
+  },
+  {
+    "id": "n039-06",
+    "category": "恋愛・結婚",
+    "subcategory": "夫婦の関係",
+    "title": "相手に期待しなくなった"
+  },
+  {
+    "id": "n039-07",
+    "category": "恋愛・結婚",
+    "subcategory": "夫婦の関係",
+    "title": "夫婦で休日を別々に過ごしたい"
+  },
+  {
+    "id": "n039-08",
+    "category": "恋愛・結婚",
+    "subcategory": "夫婦の関係",
+    "title": "子どもがいる生活で二人の時間がない"
+  },
+  {
+    "id": "n039-09",
+    "category": "恋愛・結婚",
+    "subcategory": "夫婦の関係",
+    "title": "老後の暮らし方が合わない"
+  },
+  {
+    "id": "n039-10",
+    "category": "恋愛・結婚",
+    "subcategory": "夫婦の関係",
+    "title": "夫婦の間で秘密が増えている"
+  },
+  {
+    "id": "n040-01",
+    "category": "恋愛・結婚",
+    "subcategory": "親密さ",
+    "title": "スキンシップの頻度が合わない"
+  },
+  {
+    "id": "n040-02",
+    "category": "恋愛・結婚",
+    "subcategory": "親密さ",
+    "title": "愛情表現が苦手"
+  },
+  {
+    "id": "n040-03",
+    "category": "恋愛・結婚",
+    "subcategory": "親密さ",
+    "title": "相手の愛情表現を重く感じる"
+  },
+  {
+    "id": "n040-04",
+    "category": "恋愛・結婚",
+    "subcategory": "親密さ",
+    "title": "恋人に弱いところを見せられない"
+  },
+  {
+    "id": "n040-05",
+    "category": "恋愛・結婚",
+    "subcategory": "親密さ",
+    "title": "親密になるほど怖くなる"
+  },
+  {
+    "id": "n040-06",
+    "category": "恋愛・結婚",
+    "subcategory": "親密さ",
+    "title": "相手の気持ちを決めつけてしまう"
+  },
+  {
+    "id": "n040-07",
+    "category": "恋愛・結婚",
+    "subcategory": "親密さ",
+    "title": "本音を話すと喧嘩になる"
+  },
+  {
+    "id": "n040-08",
+    "category": "恋愛・結婚",
+    "subcategory": "親密さ",
+    "title": "外で見せる顔と家での顔が違う"
+  },
+  {
+    "id": "n040-09",
+    "category": "恋愛・結婚",
+    "subcategory": "親密さ",
+    "title": "一緒にいて無言でも平気になりたい"
+  },
+  {
+    "id": "n040-10",
+    "category": "恋愛・結婚",
+    "subcategory": "親密さ",
+    "title": "長い関係のときめきが薄れた"
+  },
+  {
+    "id": "n041-01",
+    "category": "恋愛・結婚",
+    "subcategory": "別居・離婚を考える",
+    "title": "離れて暮らす選択に迷う"
+  },
+  {
+    "id": "n041-02",
+    "category": "恋愛・結婚",
+    "subcategory": "別居・離婚を考える",
+    "title": "関係を続けるか終えるか判断できない"
+  },
+  {
+    "id": "n041-03",
+    "category": "恋愛・結婚",
+    "subcategory": "別居・離婚を考える",
+    "title": "離婚後の生活が不安"
+  },
+  {
+    "id": "n041-04",
+    "category": "恋愛・結婚",
+    "subcategory": "別居・離婚を考える",
+    "title": "子どもへの影響を考えて踏み切れない"
+  },
+  {
+    "id": "n041-05",
+    "category": "恋愛・結婚",
+    "subcategory": "別居・離婚を考える",
+    "title": "親に離婚を伝えるのが怖い"
+  },
+  {
+    "id": "n041-06",
+    "category": "恋愛・結婚",
+    "subcategory": "別居・離婚を考える",
+    "title": "家族としての関係と恋愛感情が違う"
+  },
+  {
+    "id": "n041-07",
+    "category": "恋愛・結婚",
+    "subcategory": "別居・離婚を考える",
+    "title": "相手への信頼を取り戻せない"
+  },
+  {
+    "id": "n041-08",
+    "category": "恋愛・結婚",
+    "subcategory": "別居・離婚を考える",
+    "title": "別居中にどこまで連絡するか迷う"
+  },
+  {
+    "id": "n041-09",
+    "category": "恋愛・結婚",
+    "subcategory": "別居・離婚を考える",
+    "title": "再婚することに不安がある"
+  },
+  {
+    "id": "n041-10",
+    "category": "恋愛・結婚",
+    "subcategory": "別居・離婚を考える",
+    "title": "離婚を失敗と考えてしまう"
+  },
+  {
+    "id": "n042-01",
+    "category": "恋愛・結婚",
+    "subcategory": "恋愛と自分",
+    "title": "恋愛しない生き方に自信が持てない"
+  },
+  {
+    "id": "n042-02",
+    "category": "恋愛・結婚",
+    "subcategory": "恋愛と自分",
+    "title": "恋愛経験の有無で人を判断されたくない"
+  },
+  {
+    "id": "n042-03",
+    "category": "恋愛・結婚",
+    "subcategory": "恋愛と自分",
+    "title": "好きになる相手の傾向が偏っている"
+  },
+  {
+    "id": "n042-04",
+    "category": "恋愛・結婚",
+    "subcategory": "恋愛と自分",
+    "title": "恋愛に自分のすべてをかけてしまう"
+  },
+  {
+    "id": "n042-05",
+    "category": "恋愛・結婚",
+    "subcategory": "恋愛と自分",
+    "title": "相手に合わせて夢を諦めてしまう"
+  },
+  {
+    "id": "n042-06",
+    "category": "恋愛・結婚",
+    "subcategory": "恋愛と自分",
+    "title": "独身の休暇を楽しめない"
+  },
+  {
+    "id": "n042-07",
+    "category": "恋愛・結婚",
+    "subcategory": "恋愛と自分",
+    "title": "恋愛について家族に話せない"
+  },
+  {
+    "id": "n042-08",
+    "category": "恋愛・結婚",
+    "subcategory": "恋愛と自分",
+    "title": "結婚していないことを説明するのが面倒"
+  },
+  {
+    "id": "n042-09",
+    "category": "恋愛・結婚",
+    "subcategory": "恋愛と自分",
+    "title": "ひとりでも幸せでいたい"
+  },
+  {
+    "id": "n042-10",
+    "category": "恋愛・結婚",
+    "subcategory": "恋愛と自分",
+    "title": "恋愛をしなければならないと思ってしまう"
+  },
+  {
+    "id": "n043-01",
+    "category": "自分・感情",
+    "subcategory": "自信",
+    "title": "自分に自信がない"
+  },
+  {
+    "id": "n043-02",
+    "category": "自分・感情",
+    "subcategory": "自信",
+    "title": "褒められても受け入れられない"
+  },
+  {
+    "id": "n043-03",
+    "category": "自分・感情",
+    "subcategory": "自信",
+    "title": "できないことばかり数えてしまう"
+  },
+  {
+    "id": "n043-04",
+    "category": "自分・感情",
+    "subcategory": "自信",
+    "title": "人に意見を求められると答えられない"
+  },
+  {
+    "id": "n043-05",
+    "category": "自分・感情",
+    "subcategory": "自信",
+    "title": "堂々としている人が羨ましい"
+  },
+  {
+    "id": "n043-06",
+    "category": "自分・感情",
+    "subcategory": "自信",
+    "title": "自分の長所を書けない"
+  },
+  {
+    "id": "n043-07",
+    "category": "自分・感情",
+    "subcategory": "自信",
+    "title": "人の前で自分を卑下してしまう"
+  },
+  {
+    "id": "n043-08",
+    "category": "自分・感情",
+    "subcategory": "自信",
+    "title": "経験がないことを始める勇気がない"
+  },
+  {
+    "id": "n043-09",
+    "category": "自分・感情",
+    "subcategory": "自信",
+    "title": "自分の選んだ服に自信が持てない"
+  },
+  {
+    "id": "n043-10",
+    "category": "自分・感情",
+    "subcategory": "自信",
+    "title": "自分に対する期待が低すぎる"
+  },
+  {
+    "id": "n044-01",
+    "category": "自分・感情",
+    "subcategory": "完璧主義",
+    "title": "完璧にできないならやりたくない"
+  },
+  {
+    "id": "n044-02",
+    "category": "自分・感情",
+    "subcategory": "完璧主義",
+    "title": "やり直しばかりで終わらない"
+  },
+  {
+    "id": "n044-03",
+    "category": "自分・感情",
+    "subcategory": "完璧主義",
+    "title": "人に任せても気になって直してしまう"
+  },
+  {
+    "id": "n044-04",
+    "category": "自分・感情",
+    "subcategory": "完璧主義",
+    "title": "小さなミスも許せない"
+  },
+  {
+    "id": "n044-05",
+    "category": "自分・感情",
+    "subcategory": "完璧主義",
+    "title": "理想通りの休日にならないと落ち込む"
+  },
+  {
+    "id": "n044-06",
+    "category": "自分・感情",
+    "subcategory": "完璧主義",
+    "title": "すべて予定通りに進めたい"
+  },
+  {
+    "id": "n044-07",
+    "category": "自分・感情",
+    "subcategory": "完璧主義",
+    "title": "一度失敗すると全部やめたくなる"
+  },
+  {
+    "id": "n044-08",
+    "category": "自分・感情",
+    "subcategory": "完璧主義",
+    "title": "自分にだけ厳しい基準を課す"
+  },
+  {
+    "id": "n044-09",
+    "category": "自分・感情",
+    "subcategory": "完璧主義",
+    "title": "完成しても満足できない"
+  },
+  {
+    "id": "n044-10",
+    "category": "自分・感情",
+    "subcategory": "完璧主義",
+    "title": "努力が足りないといつも感じる"
+  },
+  {
+    "id": "n045-01",
+    "category": "自分・感情",
+    "subcategory": "不安",
+    "title": "先のことを考えすぎてしまう"
+  },
+  {
+    "id": "n045-02",
+    "category": "自分・感情",
+    "subcategory": "不安",
+    "title": "何も起きていないのに落ち着かない"
+  },
+  {
+    "id": "n045-03",
+    "category": "自分・感情",
+    "subcategory": "不安",
+    "title": "予定変更が苦手"
+  },
+  {
+    "id": "n045-04",
+    "category": "自分・感情",
+    "subcategory": "不安",
+    "title": "最悪の結果ばかり想像する"
+  },
+  {
+    "id": "n045-05",
+    "category": "自分・感情",
+    "subcategory": "不安",
+    "title": "初めての場所に行くのが不安"
+  },
+  {
+    "id": "n045-06",
+    "category": "自分・感情",
+    "subcategory": "不安",
+    "title": "人前で緊張しすぎる"
+  },
+  {
+    "id": "n045-07",
+    "category": "自分・感情",
+    "subcategory": "不安",
+    "title": "慣れた環境を離れるのが怖い"
+  },
+  {
+    "id": "n045-08",
+    "category": "自分・感情",
+    "subcategory": "不安",
+    "title": "不確かなことを決められない"
+  },
+  {
+    "id": "n045-09",
+    "category": "自分・感情",
+    "subcategory": "不安",
+    "title": "心配事を何度も確認してしまう"
+  },
+  {
+    "id": "n045-10",
+    "category": "自分・感情",
+    "subcategory": "不安",
+    "title": "心配しても仕方ないことを考え続ける"
+  },
+  {
+    "id": "n046-01",
+    "category": "自分・感情",
+    "subcategory": "怒り",
+    "title": "些細なことでイライラする"
+  },
+  {
+    "id": "n046-02",
+    "category": "自分・感情",
+    "subcategory": "怒り",
+    "title": "怒った後にいつも後悔する"
+  },
+  {
+    "id": "n046-03",
+    "category": "自分・感情",
+    "subcategory": "怒り",
+    "title": "理不尽なことを忘れられない"
+  },
+  {
+    "id": "n046-04",
+    "category": "自分・感情",
+    "subcategory": "怒り",
+    "title": "怒りをうまく言葉にできない"
+  },
+  {
+    "id": "n046-05",
+    "category": "自分・感情",
+    "subcategory": "怒り",
+    "title": "人に強く言いすぎてしまう"
+  },
+  {
+    "id": "n046-06",
+    "category": "自分・感情",
+    "subcategory": "怒り",
+    "title": "我慢して突然爆発する"
+  },
+  {
+    "id": "n046-07",
+    "category": "自分・感情",
+    "subcategory": "怒り",
+    "title": "何も言わずに怒りを伝えようとする"
+  },
+  {
+    "id": "n046-08",
+    "category": "自分・感情",
+    "subcategory": "怒り",
+    "title": "自分の怒りが正しいのかわからない"
+  },
+  {
+    "id": "n046-09",
+    "category": "自分・感情",
+    "subcategory": "怒り",
+    "title": "怒っている人に必要以上に怖がる"
+  },
+  {
+    "id": "n046-10",
+    "category": "自分・感情",
+    "subcategory": "怒り",
+    "title": "怒らない人になりたいと思いすぎる"
+  },
+  {
+    "id": "n047-01",
+    "category": "自分・感情",
+    "subcategory": "落ち込み",
+    "title": "何をしても気分が晴れない日がある"
+  },
+  {
+    "id": "n047-02",
+    "category": "自分・感情",
+    "subcategory": "落ち込み",
+    "title": "嫌なことがあると他のことも嫌になる"
+  },
+  {
+    "id": "n047-03",
+    "category": "自分・感情",
+    "subcategory": "落ち込み",
+    "title": "雨の日に気持ちが沈む"
+  },
+  {
+    "id": "n047-04",
+    "category": "自分・感情",
+    "subcategory": "落ち込み",
+    "title": "理由がわからない涙が出ることがある"
+  },
+  {
+    "id": "n047-05",
+    "category": "自分・感情",
+    "subcategory": "落ち込み",
+    "title": "気分の浮き沈みに振り回される"
+  },
+  {
+    "id": "n047-06",
+    "category": "自分・感情",
+    "subcategory": "落ち込み",
+    "title": "何もできなかった日を責める"
+  },
+  {
+    "id": "n047-07",
+    "category": "自分・感情",
+    "subcategory": "落ち込み",
+    "title": "落ち込んだことを人に知られたくない"
+  },
+  {
+    "id": "n047-08",
+    "category": "自分・感情",
+    "subcategory": "落ち込み",
+    "title": "楽しい予定が終わると寂しくなる"
+  },
+  {
+    "id": "n047-09",
+    "category": "自分・感情",
+    "subcategory": "落ち込み",
+    "title": "元気なふりをするのが疲れる"
+  },
+  {
+    "id": "n047-10",
+    "category": "自分・感情",
+    "subcategory": "落ち込み",
+    "title": "気持ちが晴れるまで待つのが苦手"
+  },
+  {
+    "id": "n048-01",
+    "category": "自分・感情",
+    "subcategory": "自己理解",
+    "title": "自分が何を感じているかわからない"
+  },
+  {
+    "id": "n048-02",
+    "category": "自分・感情",
+    "subcategory": "自己理解",
+    "title": "本当は何が好きかわからない"
+  },
+  {
+    "id": "n048-03",
+    "category": "自分・感情",
+    "subcategory": "自己理解",
+    "title": "自分の性格を変えるべきかわからない"
+  },
+  {
+    "id": "n048-04",
+    "category": "自分・感情",
+    "subcategory": "自己理解",
+    "title": "昔と今の自分が違いすぎる"
+  },
+  {
+    "id": "n048-05",
+    "category": "自分・感情",
+    "subcategory": "自己理解",
+    "title": "自分の望みと親の望みが混ざる"
+  },
+  {
+    "id": "n048-06",
+    "category": "自分・感情",
+    "subcategory": "自己理解",
+    "title": "周りに合わせて自分の意見を忘れる"
+  },
+  {
+    "id": "n048-07",
+    "category": "自分・感情",
+    "subcategory": "自己理解",
+    "title": "自分を説明する言葉が見つからない"
+  },
+  {
+    "id": "n048-08",
+    "category": "自分・感情",
+    "subcategory": "自己理解",
+    "title": "好き嫌いの理由をうまく話せない"
+  },
+  {
+    "id": "n048-09",
+    "category": "自分・感情",
+    "subcategory": "自己理解",
+    "title": "自分の価値観が頻繁に変わる"
+  },
+  {
+    "id": "n048-10",
+    "category": "自分・感情",
+    "subcategory": "自己理解",
+    "title": "何に疲れているのかわからない"
+  },
+  {
+    "id": "n049-01",
+    "category": "自分・感情",
+    "subcategory": "考えすぎ",
+    "title": "考えが止まらず眠る前に反省する"
+  },
+  {
+    "id": "n049-02",
+    "category": "自分・感情",
+    "subcategory": "考えすぎ",
+    "title": "選択肢が多いと決められない"
+  },
+  {
+    "id": "n049-03",
+    "category": "自分・感情",
+    "subcategory": "考えすぎ",
+    "title": "他の可能性を考えすぎて行動できない"
+  },
+  {
+    "id": "n049-04",
+    "category": "自分・感情",
+    "subcategory": "考えすぎ",
+    "title": "昔の出来事を何度も思い返す"
+  },
+  {
+    "id": "n049-05",
+    "category": "自分・感情",
+    "subcategory": "考えすぎ",
+    "title": "相手の何気ない言葉を深読みする"
+  },
+  {
+    "id": "n049-06",
+    "category": "自分・感情",
+    "subcategory": "考えすぎ",
+    "title": "自分の決断を繰り返し疑う"
+  },
+  {
+    "id": "n049-07",
+    "category": "自分・感情",
+    "subcategory": "考えすぎ",
+    "title": "話す前に答えを用意しすぎる"
+  },
+  {
+    "id": "n049-08",
+    "category": "自分・感情",
+    "subcategory": "考えすぎ",
+    "title": "ネットで調べ続けて余計に迷う"
+  },
+  {
+    "id": "n049-09",
+    "category": "自分・感情",
+    "subcategory": "考えすぎ",
+    "title": "悩みを言葉にすると別の悩みが出る"
+  },
+  {
+    "id": "n049-10",
+    "category": "自分・感情",
+    "subcategory": "考えすぎ",
+    "title": "考えることで安心しようとしている"
+  },
+  {
+    "id": "n050-01",
+    "category": "自分・感情",
+    "subcategory": "罪悪感",
+    "title": "何もしない時間を楽しめない"
+  },
+  {
+    "id": "n050-02",
+    "category": "自分・感情",
+    "subcategory": "罪悪感",
+    "title": "自分だけ楽しいことをすると申し訳ない"
+  },
+  {
+    "id": "n050-03",
+    "category": "自分・感情",
+    "subcategory": "罪悪感",
+    "title": "自分のためにお金を使うのが苦手"
+  },
+  {
+    "id": "n050-04",
+    "category": "自分・感情",
+    "subcategory": "罪悪感",
+    "title": "幸せになる資格がないと思ってしまう"
+  },
+  {
+    "id": "n050-05",
+    "category": "自分・感情",
+    "subcategory": "罪悪感",
+    "title": "過去の選択に罪悪感が残る"
+  },
+  {
+    "id": "n050-06",
+    "category": "自分・感情",
+    "subcategory": "罪悪感",
+    "title": "人を手伝わないと悪い人に思える"
+  },
+  {
+    "id": "n050-07",
+    "category": "自分・感情",
+    "subcategory": "罪悪感",
+    "title": "予定をキャンセルすると自分を責める"
+  },
+  {
+    "id": "n050-08",
+    "category": "自分・感情",
+    "subcategory": "罪悪感",
+    "title": "親を喜ばせられなかったと感じる"
+  },
+  {
+    "id": "n050-09",
+    "category": "自分・感情",
+    "subcategory": "罪悪感",
+    "title": "頑張っている人の前で休めない"
+  },
+  {
+    "id": "n050-10",
+    "category": "自分・感情",
+    "subcategory": "罪悪感",
+    "title": "謝らなくていいことまで謝る"
+  },
+  {
+    "id": "n051-01",
+    "category": "自分・感情",
+    "subcategory": "比較",
+    "title": "同年代の人生が眩しく見える"
+  },
+  {
+    "id": "n051-02",
+    "category": "自分・感情",
+    "subcategory": "比較",
+    "title": "才能のある人を見るとやる気をなくす"
+  },
+  {
+    "id": "n051-03",
+    "category": "自分・感情",
+    "subcategory": "比較",
+    "title": "過去の自分と比べて落ち込む"
+  },
+  {
+    "id": "n051-04",
+    "category": "自分・感情",
+    "subcategory": "比較",
+    "title": "兄弟姉妹と比べられたことが残っている"
+  },
+  {
+    "id": "n051-05",
+    "category": "自分・感情",
+    "subcategory": "比較",
+    "title": "周りの収入が気になる"
+  },
+  {
+    "id": "n051-06",
+    "category": "自分・感情",
+    "subcategory": "比較",
+    "title": "人の成果を基準に目標を決める"
+  },
+  {
+    "id": "n051-07",
+    "category": "自分・感情",
+    "subcategory": "比較",
+    "title": "他人より遅れていると思う"
+  },
+  {
+    "id": "n051-08",
+    "category": "自分・感情",
+    "subcategory": "比較",
+    "title": "成功談を読むとむなしくなる"
+  },
+  {
+    "id": "n051-09",
+    "category": "自分・感情",
+    "subcategory": "比較",
+    "title": "見た目を人と比べてしまう"
+  },
+  {
+    "id": "n051-10",
+    "category": "自分・感情",
+    "subcategory": "比較",
+    "title": "誰かに勝っても満足できない"
+  },
+  {
+    "id": "n052-01",
+    "category": "自分・感情",
+    "subcategory": "承認欲求",
+    "title": "人に認められることばかり考える"
+  },
+  {
+    "id": "n052-02",
+    "category": "自分・感情",
+    "subcategory": "承認欲求",
+    "title": "褒められないと頑張れない"
+  },
+  {
+    "id": "n052-03",
+    "category": "自分・感情",
+    "subcategory": "承認欲求",
+    "title": "役に立たない自分には価値がないと思う"
+  },
+  {
+    "id": "n052-04",
+    "category": "自分・感情",
+    "subcategory": "承認欲求",
+    "title": "いい人と思われたくて無理する"
+  },
+  {
+    "id": "n052-05",
+    "category": "自分・感情",
+    "subcategory": "承認欲求",
+    "title": "失敗した自分を見せたくない"
+  },
+  {
+    "id": "n052-06",
+    "category": "自分・感情",
+    "subcategory": "承認欲求",
+    "title": "他人の期待だけで選んでしまう"
+  },
+  {
+    "id": "n052-07",
+    "category": "自分・感情",
+    "subcategory": "承認欲求",
+    "title": "注目されないと寂しい"
+  },
+  {
+    "id": "n052-08",
+    "category": "自分・感情",
+    "subcategory": "承認欲求",
+    "title": "自分の成果を誰かに話したくなる"
+  },
+  {
+    "id": "n052-09",
+    "category": "自分・感情",
+    "subcategory": "承認欲求",
+    "title": "自分で自分を評価するのが難しい"
+  },
+  {
+    "id": "n052-10",
+    "category": "自分・感情",
+    "subcategory": "承認欲求",
+    "title": "嫌われないために発言を選ぶ"
+  },
+  {
+    "id": "n053-01",
+    "category": "自分・感情",
+    "subcategory": "やる気",
+    "title": "やりたいことがあっても動けない"
+  },
+  {
+    "id": "n053-02",
+    "category": "自分・感情",
+    "subcategory": "やる気",
+    "title": "始めるだけで疲れてしまう"
+  },
+  {
+    "id": "n053-03",
+    "category": "自分・感情",
+    "subcategory": "やる気",
+    "title": "途中で興味がなくなる"
+  },
+  {
+    "id": "n053-04",
+    "category": "自分・感情",
+    "subcategory": "やる気",
+    "title": "以前好きだった趣味を楽しめない"
+  },
+  {
+    "id": "n053-05",
+    "category": "自分・感情",
+    "subcategory": "やる気",
+    "title": "目標がないとやる気が出ない"
+  },
+  {
+    "id": "n053-06",
+    "category": "自分・感情",
+    "subcategory": "やる気",
+    "title": "やるべきことが多すぎて固まる"
+  },
+  {
+    "id": "n053-07",
+    "category": "自分・感情",
+    "subcategory": "やる気",
+    "title": "他人のためなら動けるのに自分のために動けない"
+  },
+  {
+    "id": "n053-08",
+    "category": "自分・感情",
+    "subcategory": "やる気",
+    "title": "先延ばしをして自己嫌悪になる"
+  },
+  {
+    "id": "n053-09",
+    "category": "自分・感情",
+    "subcategory": "やる気",
+    "title": "努力しても変化を感じられない"
+  },
+  {
+    "id": "n053-10",
+    "category": "自分・感情",
+    "subcategory": "やる気",
+    "title": "何をしてもすぐ飽きる"
+  },
+  {
+    "id": "n054-01",
+    "category": "自分・感情",
+    "subcategory": "自分の体・見た目",
+    "title": "鏡を見るのが苦手"
+  },
+  {
+    "id": "n054-02",
+    "category": "自分・感情",
+    "subcategory": "自分の体・見た目",
+    "title": "年齢による見た目の変化が気になる"
+  },
+  {
+    "id": "n054-03",
+    "category": "自分・感情",
+    "subcategory": "自分の体・見た目",
+    "title": "写真に写る自分が好きになれない"
+  },
+  {
+    "id": "n054-04",
+    "category": "自分・感情",
+    "subcategory": "自分の体・見た目",
+    "title": "服を選ぶのが苦痛"
+  },
+  {
+    "id": "n054-05",
+    "category": "自分・感情",
+    "subcategory": "自分の体・見た目",
+    "title": "見た目で判断されることが怖い"
+  },
+  {
+    "id": "n054-06",
+    "category": "自分・感情",
+    "subcategory": "自分の体・見た目",
+    "title": "人から体型に触れられて嫌だった"
+  },
+  {
+    "id": "n054-07",
+    "category": "自分・感情",
+    "subcategory": "自分の体・見た目",
+    "title": "流行の服が似合わない気がする"
+  },
+  {
+    "id": "n054-08",
+    "category": "自分・感情",
+    "subcategory": "自分の体・見た目",
+    "title": "いつも同じ髪型から変えられない"
+  },
+  {
+    "id": "n054-09",
+    "category": "自分・感情",
+    "subcategory": "自分の体・見た目",
+    "title": "外見のための努力に疲れた"
+  },
+  {
+    "id": "n054-10",
+    "category": "自分・感情",
+    "subcategory": "自分の体・見た目",
+    "title": "自分の体を大切にする感覚がわからない"
+  },
+  {
+    "id": "n055-01",
+    "category": "自分・感情",
+    "subcategory": "恥ずかしさ",
+    "title": "人前で間違えるのが怖い"
+  },
+  {
+    "id": "n055-02",
+    "category": "自分・感情",
+    "subcategory": "恥ずかしさ",
+    "title": "昔の恥ずかしい記憶が突然浮かぶ"
+  },
+  {
+    "id": "n055-03",
+    "category": "自分・感情",
+    "subcategory": "恥ずかしさ",
+    "title": "自分の趣味を人に言えない"
+  },
+  {
+    "id": "n055-04",
+    "category": "自分・感情",
+    "subcategory": "恥ずかしさ",
+    "title": "わからないことを知られるのが嫌"
+  },
+  {
+    "id": "n055-05",
+    "category": "自分・感情",
+    "subcategory": "恥ずかしさ",
+    "title": "誉められると恥ずかしくなる"
+  },
+  {
+    "id": "n055-06",
+    "category": "自分・感情",
+    "subcategory": "恥ずかしさ",
+    "title": "人に見られていると落ち着かない"
+  },
+  {
+    "id": "n055-07",
+    "category": "自分・感情",
+    "subcategory": "恥ずかしさ",
+    "title": "失敗談を笑い話にできない"
+  },
+  {
+    "id": "n055-08",
+    "category": "自分・感情",
+    "subcategory": "恥ずかしさ",
+    "title": "初歩的なことを今さら学べない"
+  },
+  {
+    "id": "n055-09",
+    "category": "自分・感情",
+    "subcategory": "恥ずかしさ",
+    "title": "人前で泣くことが恥ずかしい"
+  },
+  {
+    "id": "n055-10",
+    "category": "自分・感情",
+    "subcategory": "恥ずかしさ",
+    "title": "知らない人に助けを求めるのが苦手"
+  },
+  {
+    "id": "n056-01",
+    "category": "自分・感情",
+    "subcategory": "過去と後悔",
+    "title": "あのとき別の選択をしていればと思う"
+  },
+  {
+    "id": "n056-02",
+    "category": "自分・感情",
+    "subcategory": "過去と後悔",
+    "title": "過去の自分を許せない"
+  },
+  {
+    "id": "n056-03",
+    "category": "自分・感情",
+    "subcategory": "過去と後悔",
+    "title": "失った時間を取り戻したい"
+  },
+  {
+    "id": "n056-04",
+    "category": "自分・感情",
+    "subcategory": "過去と後悔",
+    "title": "元気だった頃と今を比べてしまう"
+  },
+  {
+    "id": "n056-05",
+    "category": "自分・感情",
+    "subcategory": "過去と後悔",
+    "title": "昔の友達のことが頭から離れない"
+  },
+  {
+    "id": "n056-06",
+    "category": "自分・感情",
+    "subcategory": "過去と後悔",
+    "title": "思い出の場所に戻るのが怖い"
+  },
+  {
+    "id": "n056-07",
+    "category": "自分・感情",
+    "subcategory": "過去と後悔",
+    "title": "決断を先延ばししたことを後悔する"
+  },
+  {
+    "id": "n056-08",
+    "category": "自分・感情",
+    "subcategory": "過去と後悔",
+    "title": "親に言えなかった言葉を思い出す"
+  },
+  {
+    "id": "n056-09",
+    "category": "自分・感情",
+    "subcategory": "過去と後悔",
+    "title": "失敗した経験を誰にも話せない"
+  },
+  {
+    "id": "n056-10",
+    "category": "自分・感情",
+    "subcategory": "過去と後悔",
+    "title": "新しいことを始めるたび過去の失敗を思い出す"
+  },
+  {
+    "id": "n057-01",
+    "category": "自分・感情",
+    "subcategory": "自分への優しさ",
+    "title": "自分を大切にするとは何かわからない"
+  },
+  {
+    "id": "n057-02",
+    "category": "自分・感情",
+    "subcategory": "自分への優しさ",
+    "title": "休むことと怠けることの違いがわからない"
+  },
+  {
+    "id": "n057-03",
+    "category": "自分・感情",
+    "subcategory": "自分への優しさ",
+    "title": "自分の気持ちを後回しにする"
+  },
+  {
+    "id": "n057-04",
+    "category": "自分・感情",
+    "subcategory": "自分への優しさ",
+    "title": "励まされても受け取れない"
+  },
+  {
+    "id": "n057-05",
+    "category": "自分・感情",
+    "subcategory": "自分への優しさ",
+    "title": "頑張らない自分を認められない"
+  },
+  {
+    "id": "n057-06",
+    "category": "自分・感情",
+    "subcategory": "自分への優しさ",
+    "title": "自分のための楽しみを持てない"
+  },
+  {
+    "id": "n057-07",
+    "category": "自分・感情",
+    "subcategory": "自分への優しさ",
+    "title": "体調が悪くても予定を優先する"
+  },
+  {
+    "id": "n057-08",
+    "category": "自分・感情",
+    "subcategory": "自分への優しさ",
+    "title": "人には優しくできるのに自分にはできない"
+  },
+  {
+    "id": "n057-09",
+    "category": "自分・感情",
+    "subcategory": "自分への優しさ",
+    "title": "小さな達成を認められない"
+  },
+  {
+    "id": "n057-10",
+    "category": "自分・感情",
+    "subcategory": "自分への優しさ",
+    "title": "ひとりの時間に自分を責めてしまう"
+  },
+  {
+    "id": "n058-01",
+    "category": "家族",
+    "subcategory": "親子の距離",
+    "title": "親の期待に応えられない"
+  },
+  {
+    "id": "n058-02",
+    "category": "家族",
+    "subcategory": "親子の距離",
+    "title": "親と話すと子どもに戻った気がする"
+  },
+  {
+    "id": "n058-03",
+    "category": "家族",
+    "subcategory": "親子の距離",
+    "title": "親に申し訳なくて自立できない"
+  },
+  {
+    "id": "n058-04",
+    "category": "家族",
+    "subcategory": "親子の距離",
+    "title": "親から頻繁に連絡が来て疲れる"
+  },
+  {
+    "id": "n058-05",
+    "category": "家族",
+    "subcategory": "親子の距離",
+    "title": "親の意見に反対できない"
+  },
+  {
+    "id": "n058-06",
+    "category": "家族",
+    "subcategory": "親子の距離",
+    "title": "親に恋人を紹介するのが不安"
+  },
+  {
+    "id": "n058-07",
+    "category": "家族",
+    "subcategory": "親子の距離",
+    "title": "家族の行事を断れない"
+  },
+  {
+    "id": "n058-08",
+    "category": "家族",
+    "subcategory": "親子の距離",
+    "title": "親の都合で予定を変えてしまう"
+  },
+  {
+    "id": "n058-09",
+    "category": "家族",
+    "subcategory": "親子の距離",
+    "title": "親を尊敬できない自分が嫌"
+  },
+  {
+    "id": "n058-10",
+    "category": "家族",
+    "subcategory": "親子の距離",
+    "title": "実家に帰ると落ち着かない"
+  },
+  {
+    "id": "n059-01",
+    "category": "家族",
+    "subcategory": "親との価値観",
+    "title": "親の世代の常識が苦しい"
+  },
+  {
+    "id": "n059-02",
+    "category": "家族",
+    "subcategory": "親との価値観",
+    "title": "親に趣味を否定される"
+  },
+  {
+    "id": "n059-03",
+    "category": "家族",
+    "subcategory": "親との価値観",
+    "title": "親から職業を決められそうになる"
+  },
+  {
+    "id": "n059-04",
+    "category": "家族",
+    "subcategory": "親との価値観",
+    "title": "親の金銭感覚が理解できない"
+  },
+  {
+    "id": "n059-05",
+    "category": "家族",
+    "subcategory": "親との価値観",
+    "title": "親が自分の選択を認めてくれない"
+  },
+  {
+    "id": "n059-06",
+    "category": "家族",
+    "subcategory": "親との価値観",
+    "title": "親との会話が説教になってしまう"
+  },
+  {
+    "id": "n059-07",
+    "category": "家族",
+    "subcategory": "親との価値観",
+    "title": "実家の宗教や慣習に違和感がある"
+  },
+  {
+    "id": "n059-08",
+    "category": "家族",
+    "subcategory": "親との価値観",
+    "title": "親が兄弟を差別していると感じる"
+  },
+  {
+    "id": "n059-09",
+    "category": "家族",
+    "subcategory": "親との価値観",
+    "title": "親の人生に自分が責任を感じる"
+  },
+  {
+    "id": "n059-10",
+    "category": "家族",
+    "subcategory": "親との価値観",
+    "title": "親に過去のことを尋ねるのが怖い"
+  },
+  {
+    "id": "n060-01",
+    "category": "家族",
+    "subcategory": "兄弟姉妹",
+    "title": "兄弟姉妹と仲良くなれない"
+  },
+  {
+    "id": "n060-02",
+    "category": "家族",
+    "subcategory": "兄弟姉妹",
+    "title": "兄弟の成功に焦る"
+  },
+  {
+    "id": "n060-03",
+    "category": "家族",
+    "subcategory": "兄弟姉妹",
+    "title": "兄弟ばかり親に頼られる"
+  },
+  {
+    "id": "n060-04",
+    "category": "家族",
+    "subcategory": "兄弟姉妹",
+    "title": "親の世話を自分だけがしている"
+  },
+  {
+    "id": "n060-05",
+    "category": "家族",
+    "subcategory": "兄弟姉妹",
+    "title": "兄弟と相続の話を切り出せない"
+  },
+  {
+    "id": "n060-06",
+    "category": "家族",
+    "subcategory": "兄弟姉妹",
+    "title": "兄弟の配偶者との関係が難しい"
+  },
+  {
+    "id": "n060-07",
+    "category": "家族",
+    "subcategory": "兄弟姉妹",
+    "title": "兄弟にお金を貸すか迷う"
+  },
+  {
+    "id": "n060-08",
+    "category": "家族",
+    "subcategory": "兄弟姉妹",
+    "title": "兄弟と幼い頃の記憶が違う"
+  },
+  {
+    "id": "n060-09",
+    "category": "家族",
+    "subcategory": "兄弟姉妹",
+    "title": "兄弟の人生に口出ししたくなる"
+  },
+  {
+    "id": "n060-10",
+    "category": "家族",
+    "subcategory": "兄弟姉妹",
+    "title": "疎遠な兄弟とどう関わるか"
+  },
+  {
+    "id": "n061-01",
+    "category": "家族",
+    "subcategory": "親の老い",
+    "title": "親が年を取る姿を見るのがつらい"
+  },
+  {
+    "id": "n061-02",
+    "category": "家族",
+    "subcategory": "親の老い",
+    "title": "親に生活の手助けを提案できない"
+  },
+  {
+    "id": "n061-03",
+    "category": "家族",
+    "subcategory": "親の老い",
+    "title": "遠くに住む親が心配"
+  },
+  {
+    "id": "n061-04",
+    "category": "家族",
+    "subcategory": "親の老い",
+    "title": "親が運転をやめる話を切り出せない"
+  },
+  {
+    "id": "n061-05",
+    "category": "家族",
+    "subcategory": "親の老い",
+    "title": "親の家の片づけが進まない"
+  },
+  {
+    "id": "n061-06",
+    "category": "家族",
+    "subcategory": "親の老い",
+    "title": "親がひとり暮らしを続けるか迷う"
+  },
+  {
+    "id": "n061-07",
+    "category": "家族",
+    "subcategory": "親の老い",
+    "title": "親の将来のお金の話ができない"
+  },
+  {
+    "id": "n061-08",
+    "category": "家族",
+    "subcategory": "親の老い",
+    "title": "老いた親の気持ちを理解したい"
+  },
+  {
+    "id": "n061-09",
+    "category": "家族",
+    "subcategory": "親の老い",
+    "title": "親に頼れるうちに何を聞けばいいか"
+  },
+  {
+    "id": "n061-10",
+    "category": "家族",
+    "subcategory": "親の老い",
+    "title": "親が元気なうちに思い出を残したい"
+  },
+  {
+    "id": "n062-01",
+    "category": "家族",
+    "subcategory": "介護",
+    "title": "介護が長く続いて先が見えない"
+  },
+  {
+    "id": "n062-02",
+    "category": "家族",
+    "subcategory": "介護",
+    "title": "家族の介護を人に頼れない"
+  },
+  {
+    "id": "n062-03",
+    "category": "家族",
+    "subcategory": "介護",
+    "title": "介護する人の気持ちを誰にも話せない"
+  },
+  {
+    "id": "n062-04",
+    "category": "家族",
+    "subcategory": "介護",
+    "title": "介護施設に預けることに罪悪感がある"
+  },
+  {
+    "id": "n062-05",
+    "category": "家族",
+    "subcategory": "介護",
+    "title": "介護で家族との関係が悪くなった"
+  },
+  {
+    "id": "n062-06",
+    "category": "家族",
+    "subcategory": "介護",
+    "title": "遠距離介護で何から準備するか迷う"
+  },
+  {
+    "id": "n062-07",
+    "category": "家族",
+    "subcategory": "介護",
+    "title": "介護を理由に自分の生活を我慢している"
+  },
+  {
+    "id": "n062-08",
+    "category": "家族",
+    "subcategory": "介護",
+    "title": "介護する家族に感謝を伝えたい"
+  },
+  {
+    "id": "n062-09",
+    "category": "家族",
+    "subcategory": "介護",
+    "title": "介護しながら自分の時間を持ちたい"
+  },
+  {
+    "id": "n062-10",
+    "category": "家族",
+    "subcategory": "介護",
+    "title": "介護が終わった後の暮らしが想像できない"
+  },
+  {
+    "id": "n063-01",
+    "category": "家族",
+    "subcategory": "家族のかたち",
+    "title": "血のつながりがあるだけで家族と思えない"
+  },
+  {
+    "id": "n063-02",
+    "category": "家族",
+    "subcategory": "家族のかたち",
+    "title": "家族の形を他人に説明しづらい"
+  },
+  {
+    "id": "n063-03",
+    "category": "家族",
+    "subcategory": "家族のかたち",
+    "title": "離れて暮らす家族との距離を保ちたい"
+  },
+  {
+    "id": "n063-04",
+    "category": "家族",
+    "subcategory": "家族のかたち",
+    "title": "家族の秘密を抱えている"
+  },
+  {
+    "id": "n063-05",
+    "category": "家族",
+    "subcategory": "家族のかたち",
+    "title": "家族の問題を友達に話せない"
+  },
+  {
+    "id": "n063-06",
+    "category": "家族",
+    "subcategory": "家族のかたち",
+    "title": "家族に対する愛情を言葉にできない"
+  },
+  {
+    "id": "n063-07",
+    "category": "家族",
+    "subcategory": "家族のかたち",
+    "title": "家族の集まりが億劫"
+  },
+  {
+    "id": "n063-08",
+    "category": "家族",
+    "subcategory": "家族のかたち",
+    "title": "帰る場所がないように感じる"
+  },
+  {
+    "id": "n063-09",
+    "category": "家族",
+    "subcategory": "家族のかたち",
+    "title": "家族と一緒なのに孤独"
+  },
+  {
+    "id": "n063-10",
+    "category": "家族",
+    "subcategory": "家族のかたち",
+    "title": "家族だから許すべきだと思ってしまう"
+  },
+  {
+    "id": "n064-01",
+    "category": "家族",
+    "subcategory": "親戚付き合い",
+    "title": "親戚の集まりで質問されるのが嫌"
+  },
+  {
+    "id": "n064-02",
+    "category": "家族",
+    "subcategory": "親戚付き合い",
+    "title": "冠婚葬祭で疎遠な親戚と会うのが気まずい"
+  },
+  {
+    "id": "n064-03",
+    "category": "家族",
+    "subcategory": "親戚付き合い",
+    "title": "親戚へのお祝いの金額で迷う"
+  },
+  {
+    "id": "n064-04",
+    "category": "家族",
+    "subcategory": "親戚付き合い",
+    "title": "毎年の帰省先を決められない"
+  },
+  {
+    "id": "n064-05",
+    "category": "家族",
+    "subcategory": "親戚付き合い",
+    "title": "義理の親と自然に付き合えない"
+  },
+  {
+    "id": "n064-06",
+    "category": "家族",
+    "subcategory": "親戚付き合い",
+    "title": "親戚の噂話に疲れる"
+  },
+  {
+    "id": "n064-07",
+    "category": "家族",
+    "subcategory": "親戚付き合い",
+    "title": "親族間の連絡役を任されている"
+  },
+  {
+    "id": "n064-08",
+    "category": "家族",
+    "subcategory": "親戚付き合い",
+    "title": "親戚の子どもとの接し方がわからない"
+  },
+  {
+    "id": "n064-09",
+    "category": "家族",
+    "subcategory": "親戚付き合い",
+    "title": "行事を減らす提案を言いづらい"
+  },
+  {
+    "id": "n064-10",
+    "category": "家族",
+    "subcategory": "親戚付き合い",
+    "title": "親戚からの価値観の押し付けがつらい"
+  },
+  {
+    "id": "n065-01",
+    "category": "家族",
+    "subcategory": "家族との別れ",
+    "title": "大切な家族を亡くして寂しい"
+  },
+  {
+    "id": "n065-02",
+    "category": "家族",
+    "subcategory": "家族との別れ",
+    "title": "亡くなった人の品を整理できない"
+  },
+  {
+    "id": "n065-03",
+    "category": "家族",
+    "subcategory": "家族との別れ",
+    "title": "悲しみ方が家族と違う"
+  },
+  {
+    "id": "n065-04",
+    "category": "家族",
+    "subcategory": "家族との別れ",
+    "title": "命日が近づくと気持ちが揺れる"
+  },
+  {
+    "id": "n065-05",
+    "category": "家族",
+    "subcategory": "家族との別れ",
+    "title": "家族の死について人と話せない"
+  },
+  {
+    "id": "n065-06",
+    "category": "家族",
+    "subcategory": "家族との別れ",
+    "title": "残された家族を支える余裕がない"
+  },
+  {
+    "id": "n065-07",
+    "category": "家族",
+    "subcategory": "家族との別れ",
+    "title": "亡くなった人の記憶が薄れるのが怖い"
+  },
+  {
+    "id": "n065-08",
+    "category": "家族",
+    "subcategory": "家族との別れ",
+    "title": "ペットを失って悲しい"
+  },
+  {
+    "id": "n065-09",
+    "category": "家族",
+    "subcategory": "家族との別れ",
+    "title": "亡くなった人との約束を思い出す"
+  },
+  {
+    "id": "n065-10",
+    "category": "家族",
+    "subcategory": "家族との別れ",
+    "title": "家族の写真を見るのがつらい"
+  },
+  {
+    "id": "n066-01",
+    "category": "家族",
+    "subcategory": "家の記憶",
+    "title": "実家がなくなるのが寂しい"
+  },
+  {
+    "id": "n066-02",
+    "category": "家族",
+    "subcategory": "家の記憶",
+    "title": "実家の家具を引き取るか迷う"
+  },
+  {
+    "id": "n066-03",
+    "category": "家族",
+    "subcategory": "家の記憶",
+    "title": "幼い頃の写真をどう残すか"
+  },
+  {
+    "id": "n066-04",
+    "category": "家族",
+    "subcategory": "家の記憶",
+    "title": "家族の歴史を聞いておきたい"
+  },
+  {
+    "id": "n066-05",
+    "category": "家族",
+    "subcategory": "家の記憶",
+    "title": "親の遺品を家族で分けられない"
+  },
+  {
+    "id": "n066-06",
+    "category": "家族",
+    "subcategory": "家の記憶",
+    "title": "思い出の家を手放すことが難しい"
+  },
+  {
+    "id": "n066-07",
+    "category": "家族",
+    "subcategory": "家の記憶",
+    "title": "家族の手料理を再現できない"
+  },
+  {
+    "id": "n066-08",
+    "category": "家族",
+    "subcategory": "家の記憶",
+    "title": "家族の昔話に興味を持てない"
+  },
+  {
+    "id": "n066-09",
+    "category": "家族",
+    "subcategory": "家の記憶",
+    "title": "昔の家族関係を振り返るのがつらい"
+  },
+  {
+    "id": "n066-10",
+    "category": "家族",
+    "subcategory": "家の記憶",
+    "title": "離れた家族の存在を身近に感じたい"
+  },
+  {
+    "id": "n067-01",
+    "category": "家族",
+    "subcategory": "家庭の役割",
+    "title": "家族の調整役ばかりしている"
+  },
+  {
+    "id": "n067-02",
+    "category": "家族",
+    "subcategory": "家庭の役割",
+    "title": "自分だけ家の責任を背負っている"
+  },
+  {
+    "id": "n067-03",
+    "category": "家族",
+    "subcategory": "家庭の役割",
+    "title": "家族の頼みごとを断れない"
+  },
+  {
+    "id": "n067-04",
+    "category": "家族",
+    "subcategory": "家庭の役割",
+    "title": "家族が自分の仕事を軽く見る"
+  },
+  {
+    "id": "n067-05",
+    "category": "家族",
+    "subcategory": "家庭の役割",
+    "title": "家族のための選択と自分の希望が違う"
+  },
+  {
+    "id": "n067-06",
+    "category": "家族",
+    "subcategory": "家庭の役割",
+    "title": "家族に家事を任せると落ち着かない"
+  },
+  {
+    "id": "n067-07",
+    "category": "家族",
+    "subcategory": "家庭の役割",
+    "title": "家族の空気をよくする責任を感じる"
+  },
+  {
+    "id": "n067-08",
+    "category": "家族",
+    "subcategory": "家庭の役割",
+    "title": "家庭内の役割分担を見直したい"
+  },
+  {
+    "id": "n067-09",
+    "category": "家族",
+    "subcategory": "家庭の役割",
+    "title": "家のルールを変えるのが大変"
+  },
+  {
+    "id": "n067-10",
+    "category": "家族",
+    "subcategory": "家庭の役割",
+    "title": "家族の機嫌に生活が左右される"
+  },
+  {
+    "id": "n068-01",
+    "category": "子育て",
+    "subcategory": "育児の始まり",
+    "title": "赤ちゃんのお世話に自信がない"
+  },
+  {
+    "id": "n068-02",
+    "category": "子育て",
+    "subcategory": "育児の始まり",
+    "title": "育児の情報が多すぎて迷う"
+  },
+  {
+    "id": "n068-03",
+    "category": "子育て",
+    "subcategory": "育児の始まり",
+    "title": "理想の親になれない気がする"
+  },
+  {
+    "id": "n068-04",
+    "category": "子育て",
+    "subcategory": "育児の始まり",
+    "title": "育児で自分の時間がなくなった"
+  },
+  {
+    "id": "n068-05",
+    "category": "子育て",
+    "subcategory": "育児の始まり",
+    "title": "初めての外出が不安"
+  },
+  {
+    "id": "n068-06",
+    "category": "子育て",
+    "subcategory": "育児の始まり",
+    "title": "赤ちゃんの泣き声に焦ってしまう"
+  },
+  {
+    "id": "n068-07",
+    "category": "子育て",
+    "subcategory": "育児の始まり",
+    "title": "育児の喜びを周りほど感じられない"
+  },
+  {
+    "id": "n068-08",
+    "category": "子育て",
+    "subcategory": "育児の始まり",
+    "title": "親になる前の生活が恋しい"
+  },
+  {
+    "id": "n068-09",
+    "category": "子育て",
+    "subcategory": "育児の始まり",
+    "title": "育児を相談できる相手がいない"
+  },
+  {
+    "id": "n068-10",
+    "category": "子育て",
+    "subcategory": "育児の始まり",
+    "title": "育児用品の選び方に迷う"
+  },
+  {
+    "id": "n069-01",
+    "category": "子育て",
+    "subcategory": "子どもの気持ち",
+    "title": "子どもが何を考えているかわからない"
+  },
+  {
+    "id": "n069-02",
+    "category": "子育て",
+    "subcategory": "子どもの気持ち",
+    "title": "子どもの泣き声にイライラする"
+  },
+  {
+    "id": "n069-03",
+    "category": "子育て",
+    "subcategory": "子どもの気持ち",
+    "title": "子どもの癇癪に振り回される"
+  },
+  {
+    "id": "n069-04",
+    "category": "子育て",
+    "subcategory": "子どもの気持ち",
+    "title": "子どもが話してくれなくなった"
+  },
+  {
+    "id": "n069-05",
+    "category": "子育て",
+    "subcategory": "子どもの気持ち",
+    "title": "子どもが嫌がることをどこまで勧めるか"
+  },
+  {
+    "id": "n069-06",
+    "category": "子育て",
+    "subcategory": "子どもの気持ち",
+    "title": "子どもの不安をどう聞くか"
+  },
+  {
+    "id": "n069-07",
+    "category": "子育て",
+    "subcategory": "子どもの気持ち",
+    "title": "子どもの失敗を見守れない"
+  },
+  {
+    "id": "n069-08",
+    "category": "子育て",
+    "subcategory": "子どもの気持ち",
+    "title": "子どもの悲しみに言葉が見つからない"
+  },
+  {
+    "id": "n069-09",
+    "category": "子育て",
+    "subcategory": "子どもの気持ち",
+    "title": "子どもが友達を羨ましがる"
+  },
+  {
+    "id": "n069-10",
+    "category": "子育て",
+    "subcategory": "子どもの気持ち",
+    "title": "子どもの怒りを否定せず聞きたい"
+  },
+  {
+    "id": "n070-01",
+    "category": "子育て",
+    "subcategory": "叱る・伝える",
+    "title": "すぐ子どもを叱ってしまう"
+  },
+  {
+    "id": "n070-02",
+    "category": "子育て",
+    "subcategory": "叱る・伝える",
+    "title": "叱った後のフォローがわからない"
+  },
+  {
+    "id": "n070-03",
+    "category": "子育て",
+    "subcategory": "叱る・伝える",
+    "title": "子どもに同じ注意を繰り返す"
+  },
+  {
+    "id": "n070-04",
+    "category": "子育て",
+    "subcategory": "叱る・伝える",
+    "title": "禁止ばかり言ってしまう"
+  },
+  {
+    "id": "n070-05",
+    "category": "子育て",
+    "subcategory": "叱る・伝える",
+    "title": "子どもに約束を守ってもらえない"
+  },
+  {
+    "id": "n070-06",
+    "category": "子育て",
+    "subcategory": "叱る・伝える",
+    "title": "他の子と比べて声をかけてしまう"
+  },
+  {
+    "id": "n070-07",
+    "category": "子育て",
+    "subcategory": "叱る・伝える",
+    "title": "子どもに理由を説明するのが難しい"
+  },
+  {
+    "id": "n070-08",
+    "category": "子育て",
+    "subcategory": "叱る・伝える",
+    "title": "自分の感情で叱ってしまう"
+  },
+  {
+    "id": "n070-09",
+    "category": "子育て",
+    "subcategory": "叱る・伝える",
+    "title": "子どもの努力をどう褒めるか迷う"
+  },
+  {
+    "id": "n070-10",
+    "category": "子育て",
+    "subcategory": "叱る・伝える",
+    "title": "子どもの質問にうまく答えられない"
+  },
+  {
+    "id": "n071-01",
+    "category": "子育て",
+    "subcategory": "日常生活",
+    "title": "寝る前の時間が毎日慌ただしい"
+  },
+  {
+    "id": "n071-02",
+    "category": "子育て",
+    "subcategory": "日常生活",
+    "title": "朝の登園準備で苛立つ"
+  },
+  {
+    "id": "n071-03",
+    "category": "子育て",
+    "subcategory": "日常生活",
+    "title": "子どもが片づけを嫌がる"
+  },
+  {
+    "id": "n071-04",
+    "category": "子育て",
+    "subcategory": "日常生活",
+    "title": "食卓の時間が楽しめない"
+  },
+  {
+    "id": "n071-05",
+    "category": "子育て",
+    "subcategory": "日常生活",
+    "title": "子どもの服選びで揉める"
+  },
+  {
+    "id": "n071-06",
+    "category": "子育て",
+    "subcategory": "日常生活",
+    "title": "子どもの遊びに付き合う余裕がない"
+  },
+  {
+    "id": "n071-07",
+    "category": "子育て",
+    "subcategory": "日常生活",
+    "title": "家族での外出がいつも大変"
+  },
+  {
+    "id": "n071-08",
+    "category": "子育て",
+    "subcategory": "日常生活",
+    "title": "子どもの持ち物を管理しきれない"
+  },
+  {
+    "id": "n071-09",
+    "category": "子育て",
+    "subcategory": "日常生活",
+    "title": "家事を子どもと楽しみたい"
+  },
+  {
+    "id": "n071-10",
+    "category": "子育て",
+    "subcategory": "日常生活",
+    "title": "子どもの生活リズムを整えたい"
+  },
+  {
+    "id": "n072-01",
+    "category": "子育て",
+    "subcategory": "園・学校",
+    "title": "入園を子どもが嫌がる"
+  },
+  {
+    "id": "n072-02",
+    "category": "子育て",
+    "subcategory": "園・学校",
+    "title": "先生に相談するのが苦手"
+  },
+  {
+    "id": "n072-03",
+    "category": "子育て",
+    "subcategory": "園・学校",
+    "title": "子どもの通知表に一喜一憂する"
+  },
+  {
+    "id": "n072-04",
+    "category": "子育て",
+    "subcategory": "園・学校",
+    "title": "学校の行事に参加する負担が大きい"
+  },
+  {
+    "id": "n072-05",
+    "category": "子育て",
+    "subcategory": "園・学校",
+    "title": "子どもの宿題をどこまで手伝うか"
+  },
+  {
+    "id": "n072-06",
+    "category": "子育て",
+    "subcategory": "園・学校",
+    "title": "学校に行きたくないと言われた"
+  },
+  {
+    "id": "n072-07",
+    "category": "子育て",
+    "subcategory": "園・学校",
+    "title": "子どもの忘れ物が多くて心配"
+  },
+  {
+    "id": "n072-08",
+    "category": "子育て",
+    "subcategory": "園・学校",
+    "title": "親同士の関係に緊張する"
+  },
+  {
+    "id": "n072-09",
+    "category": "子育て",
+    "subcategory": "園・学校",
+    "title": "授業参観で他の子と比べてしまう"
+  },
+  {
+    "id": "n072-10",
+    "category": "子育て",
+    "subcategory": "園・学校",
+    "title": "学校選びに迷っている"
+  },
+  {
+    "id": "n073-01",
+    "category": "子育て",
+    "subcategory": "友達関係",
+    "title": "子どもが友達と喧嘩した"
+  },
+  {
+    "id": "n073-02",
+    "category": "子育て",
+    "subcategory": "友達関係",
+    "title": "子どもが友達の輪に入れない"
+  },
+  {
+    "id": "n073-03",
+    "category": "子育て",
+    "subcategory": "友達関係",
+    "title": "子どもがひとりで遊んでいて心配"
+  },
+  {
+    "id": "n073-04",
+    "category": "子育て",
+    "subcategory": "友達関係",
+    "title": "子どもの友達を好きになれない"
+  },
+  {
+    "id": "n073-05",
+    "category": "子育て",
+    "subcategory": "友達関係",
+    "title": "子どもの友達付き合いに口を出しすぎる"
+  },
+  {
+    "id": "n073-06",
+    "category": "子育て",
+    "subcategory": "友達関係",
+    "title": "子どもが遊びに誘われなくて悲しむ"
+  },
+  {
+    "id": "n073-07",
+    "category": "子育て",
+    "subcategory": "友達関係",
+    "title": "親同士のトラブルに巻き込まれた"
+  },
+  {
+    "id": "n073-08",
+    "category": "子育て",
+    "subcategory": "友達関係",
+    "title": "子どもが相手に合わせすぎる"
+  },
+  {
+    "id": "n073-09",
+    "category": "子育て",
+    "subcategory": "友達関係",
+    "title": "子どもが人の気持ちを理解できないと感じる"
+  },
+  {
+    "id": "n073-10",
+    "category": "子育て",
+    "subcategory": "友達関係",
+    "title": "子どもが友達から言われた言葉を気にしている"
+  },
+  {
+    "id": "n074-01",
+    "category": "子育て",
+    "subcategory": "学び",
+    "title": "子どもが勉強を好きにならない"
+  },
+  {
+    "id": "n074-02",
+    "category": "子育て",
+    "subcategory": "学び",
+    "title": "習い事を始めるか迷う"
+  },
+  {
+    "id": "n074-03",
+    "category": "子育て",
+    "subcategory": "学び",
+    "title": "子どもの得意なことがわからない"
+  },
+  {
+    "id": "n074-04",
+    "category": "子育て",
+    "subcategory": "学び",
+    "title": "子どもが習い事をやめたいと言う"
+  },
+  {
+    "id": "n074-05",
+    "category": "子育て",
+    "subcategory": "学び",
+    "title": "読書好きになってほしい"
+  },
+  {
+    "id": "n074-06",
+    "category": "子育て",
+    "subcategory": "学び",
+    "title": "子どもの質問に調べて答える方法を知りたい"
+  },
+  {
+    "id": "n074-07",
+    "category": "子育て",
+    "subcategory": "学び",
+    "title": "成績より好奇心を大切にしたい"
+  },
+  {
+    "id": "n074-08",
+    "category": "子育て",
+    "subcategory": "学び",
+    "title": "勉強の成果がすぐ出なくて焦る"
+  },
+  {
+    "id": "n074-09",
+    "category": "子育て",
+    "subcategory": "学び",
+    "title": "子どもの進路を誘導してしまう"
+  },
+  {
+    "id": "n074-10",
+    "category": "子育て",
+    "subcategory": "学び",
+    "title": "子どもとスマホのルールを決めたい"
+  },
+  {
+    "id": "n075-01",
+    "category": "子育て",
+    "subcategory": "きょうだい",
+    "title": "きょうだい喧嘩をどう見守るか"
+  },
+  {
+    "id": "n075-02",
+    "category": "子育て",
+    "subcategory": "きょうだい",
+    "title": "上の子に我慢をさせてしまう"
+  },
+  {
+    "id": "n075-03",
+    "category": "子育て",
+    "subcategory": "きょうだい",
+    "title": "下の子に時間が偏る"
+  },
+  {
+    "id": "n075-04",
+    "category": "子育て",
+    "subcategory": "きょうだい",
+    "title": "きょうだいを不公平に扱っていないか心配"
+  },
+  {
+    "id": "n075-05",
+    "category": "子育て",
+    "subcategory": "きょうだい",
+    "title": "きょうだいの性格が違いすぎて困る"
+  },
+  {
+    "id": "n075-06",
+    "category": "子育て",
+    "subcategory": "きょうだい",
+    "title": "一人っ子でいいのか迷う"
+  },
+  {
+    "id": "n075-07",
+    "category": "子育て",
+    "subcategory": "きょうだい",
+    "title": "きょうだいの持ち物でもめる"
+  },
+  {
+    "id": "n075-08",
+    "category": "子育て",
+    "subcategory": "きょうだい",
+    "title": "年の離れたきょうだいが仲良くできるか"
+  },
+  {
+    "id": "n075-09",
+    "category": "子育て",
+    "subcategory": "きょうだい",
+    "title": "新しい赤ちゃんへの嫉妬にどう向き合うか"
+  },
+  {
+    "id": "n075-10",
+    "category": "子育て",
+    "subcategory": "きょうだい",
+    "title": "子どもそれぞれとの時間を作りたい"
+  },
+  {
+    "id": "n076-01",
+    "category": "子育て",
+    "subcategory": "親の心",
+    "title": "親として周りと比べてしまう"
+  },
+  {
+    "id": "n076-02",
+    "category": "子育て",
+    "subcategory": "親の心",
+    "title": "育児の失敗を引きずる"
+  },
+  {
+    "id": "n076-03",
+    "category": "子育て",
+    "subcategory": "親の心",
+    "title": "子どもをかわいく思えない瞬間がある"
+  },
+  {
+    "id": "n076-04",
+    "category": "子育て",
+    "subcategory": "親の心",
+    "title": "親になって自分らしさを失った気がする"
+  },
+  {
+    "id": "n076-05",
+    "category": "子育て",
+    "subcategory": "親の心",
+    "title": "育児の分担が不公平に感じる"
+  },
+  {
+    "id": "n076-06",
+    "category": "子育て",
+    "subcategory": "親の心",
+    "title": "子育てがいつも正しいか不安"
+  },
+  {
+    "id": "n076-07",
+    "category": "子育て",
+    "subcategory": "親の心",
+    "title": "子どもに自分の夢を託してしまう"
+  },
+  {
+    "id": "n076-08",
+    "category": "子育て",
+    "subcategory": "親の心",
+    "title": "親の前で育児を評価されるのが嫌"
+  },
+  {
+    "id": "n076-09",
+    "category": "子育て",
+    "subcategory": "親の心",
+    "title": "他人の育児アドバイスに疲れる"
+  },
+  {
+    "id": "n076-10",
+    "category": "子育て",
+    "subcategory": "親の心",
+    "title": "子ども以外の人と話す時間がほしい"
+  },
+  {
+    "id": "n077-01",
+    "category": "子育て",
+    "subcategory": "成長と自立",
+    "title": "子どもが大きくなるのが寂しい"
+  },
+  {
+    "id": "n077-02",
+    "category": "子育て",
+    "subcategory": "成長と自立",
+    "title": "思春期の子どもとの距離がわからない"
+  },
+  {
+    "id": "n077-03",
+    "category": "子育て",
+    "subcategory": "成長と自立",
+    "title": "子どもが家の外で過ごす時間が増えて不安"
+  },
+  {
+    "id": "n077-04",
+    "category": "子育て",
+    "subcategory": "成長と自立",
+    "title": "子どもの服装に口を出したくなる"
+  },
+  {
+    "id": "n077-05",
+    "category": "子育て",
+    "subcategory": "成長と自立",
+    "title": "子どもの恋愛をどこまで見守るか"
+  },
+  {
+    "id": "n077-06",
+    "category": "子育て",
+    "subcategory": "成長と自立",
+    "title": "子どもに進路を任せるのが怖い"
+  },
+  {
+    "id": "n077-07",
+    "category": "子育て",
+    "subcategory": "成長と自立",
+    "title": "子どもが家を出ることに寂しさを感じる"
+  },
+  {
+    "id": "n077-08",
+    "category": "子育て",
+    "subcategory": "成長と自立",
+    "title": "自立した子どもに頼られなくなった"
+  },
+  {
+    "id": "n077-09",
+    "category": "子育て",
+    "subcategory": "成長と自立",
+    "title": "子どもの失敗を親が背負ってしまう"
+  },
+  {
+    "id": "n077-10",
+    "category": "子育て",
+    "subcategory": "成長と自立",
+    "title": "子離れの仕方がわからない"
+  },
+  {
+    "id": "n078-01",
+    "category": "お金・暮らし",
+    "subcategory": "家計",
+    "title": "毎月何にお金を使ったか把握できない"
+  },
+  {
+    "id": "n078-02",
+    "category": "お金・暮らし",
+    "subcategory": "家計",
+    "title": "給料日前にいつもお金が足りない"
+  },
+  {
+    "id": "n078-03",
+    "category": "お金・暮らし",
+    "subcategory": "家計",
+    "title": "家計簿を続けられない"
+  },
+  {
+    "id": "n078-04",
+    "category": "お金・暮らし",
+    "subcategory": "家計",
+    "title": "固定費の見直しを後回しにしている"
+  },
+  {
+    "id": "n078-05",
+    "category": "お金・暮らし",
+    "subcategory": "家計",
+    "title": "お金の話を家族としづらい"
+  },
+  {
+    "id": "n078-06",
+    "category": "お金・暮らし",
+    "subcategory": "家計",
+    "title": "予算を決めても守れない"
+  },
+  {
+    "id": "n078-07",
+    "category": "お金・暮らし",
+    "subcategory": "家計",
+    "title": "毎月の貯金額をどう決めるか"
+  },
+  {
+    "id": "n078-08",
+    "category": "お金・暮らし",
+    "subcategory": "家計",
+    "title": "収入が変動して家計が不安"
+  },
+  {
+    "id": "n078-09",
+    "category": "お金・暮らし",
+    "subcategory": "家計",
+    "title": "現金払いとキャッシュレスの使い分けが難しい"
+  },
+  {
+    "id": "n078-10",
+    "category": "お金・暮らし",
+    "subcategory": "家計",
+    "title": "大きな出費の後に罪悪感がある"
+  },
+  {
+    "id": "n079-01",
+    "category": "お金・暮らし",
+    "subcategory": "買い物",
+    "title": "衝動買いをやめたい"
+  },
+  {
+    "id": "n079-02",
+    "category": "お金・暮らし",
+    "subcategory": "買い物",
+    "title": "セールを見ると買ってしまう"
+  },
+  {
+    "id": "n079-03",
+    "category": "お金・暮らし",
+    "subcategory": "買い物",
+    "title": "買い物でストレスを発散する癖がある"
+  },
+  {
+    "id": "n079-04",
+    "category": "お金・暮らし",
+    "subcategory": "買い物",
+    "title": "使わない物を買ってしまう"
+  },
+  {
+    "id": "n079-05",
+    "category": "お金・暮らし",
+    "subcategory": "買い物",
+    "title": "高い物と安い物の判断に迷う"
+  },
+  {
+    "id": "n079-06",
+    "category": "お金・暮らし",
+    "subcategory": "買い物",
+    "title": "お得に買うために時間を使いすぎる"
+  },
+  {
+    "id": "n079-07",
+    "category": "お金・暮らし",
+    "subcategory": "買い物",
+    "title": "欲しい物が何かわからない"
+  },
+  {
+    "id": "n079-08",
+    "category": "お金・暮らし",
+    "subcategory": "買い物",
+    "title": "買った物を使うのがもったいない"
+  },
+  {
+    "id": "n079-09",
+    "category": "お金・暮らし",
+    "subcategory": "買い物",
+    "title": "人と同じブランドを買いたくなる"
+  },
+  {
+    "id": "n079-10",
+    "category": "お金・暮らし",
+    "subcategory": "買い物",
+    "title": "サブスクを解約できない"
+  },
+  {
+    "id": "n080-01",
+    "category": "お金・暮らし",
+    "subcategory": "お金との心理的距離",
+    "title": "貯金が減るのが怖くて使えない"
+  },
+  {
+    "id": "n080-02",
+    "category": "お金・暮らし",
+    "subcategory": "お金との心理的距離",
+    "title": "お金のことを考えると落ち着かない"
+  },
+  {
+    "id": "n080-03",
+    "category": "お金・暮らし",
+    "subcategory": "お金との心理的距離",
+    "title": "収入で自分の価値を測ってしまう"
+  },
+  {
+    "id": "n080-04",
+    "category": "お金・暮らし",
+    "subcategory": "お金との心理的距離",
+    "title": "他人のお金の使い方が気になる"
+  },
+  {
+    "id": "n080-05",
+    "category": "お金・暮らし",
+    "subcategory": "お金との心理的距離",
+    "title": "自分の好きな物にお金をかけるのが苦手"
+  },
+  {
+    "id": "n080-06",
+    "category": "お金・暮らし",
+    "subcategory": "お金との心理的距離",
+    "title": "節約しても心が満たされない"
+  },
+  {
+    "id": "n080-07",
+    "category": "お金・暮らし",
+    "subcategory": "お金との心理的距離",
+    "title": "お金がある人への嫉妬を感じる"
+  },
+  {
+    "id": "n080-08",
+    "category": "お金・暮らし",
+    "subcategory": "お金との心理的距離",
+    "title": "価格ばかり見て楽しめない"
+  },
+  {
+    "id": "n080-09",
+    "category": "お金・暮らし",
+    "subcategory": "お金との心理的距離",
+    "title": "将来に備えすぎて今を楽しめない"
+  },
+  {
+    "id": "n080-10",
+    "category": "お金・暮らし",
+    "subcategory": "お金との心理的距離",
+    "title": "お金を使った経験に価値を感じられない"
+  },
+  {
+    "id": "n081-01",
+    "category": "お金・暮らし",
+    "subcategory": "物の整理",
+    "title": "物を捨てられない"
+  },
+  {
+    "id": "n081-02",
+    "category": "お金・暮らし",
+    "subcategory": "物の整理",
+    "title": "いつか使うと思って残してしまう"
+  },
+  {
+    "id": "n081-03",
+    "category": "お金・暮らし",
+    "subcategory": "物の整理",
+    "title": "思い出の品が増えすぎた"
+  },
+  {
+    "id": "n081-04",
+    "category": "お金・暮らし",
+    "subcategory": "物の整理",
+    "title": "片づける時間を作れない"
+  },
+  {
+    "id": "n081-05",
+    "category": "お金・暮らし",
+    "subcategory": "物の整理",
+    "title": "整理整頓の方法が続かない"
+  },
+  {
+    "id": "n081-06",
+    "category": "お金・暮らし",
+    "subcategory": "物の整理",
+    "title": "収納用品ばかり増える"
+  },
+  {
+    "id": "n081-07",
+    "category": "お金・暮らし",
+    "subcategory": "物の整理",
+    "title": "家族の物を勝手に片づけたくなる"
+  },
+  {
+    "id": "n081-08",
+    "category": "お金・暮らし",
+    "subcategory": "物の整理",
+    "title": "服が多いのに着たい服がない"
+  },
+  {
+    "id": "n081-09",
+    "category": "お金・暮らし",
+    "subcategory": "物の整理",
+    "title": "本を整理するのが苦手"
+  },
+  {
+    "id": "n081-10",
+    "category": "お金・暮らし",
+    "subcategory": "物の整理",
+    "title": "物を減らすことが目的になってしまう"
+  },
+  {
+    "id": "n082-01",
+    "category": "お金・暮らし",
+    "subcategory": "家事",
+    "title": "家事が終わらない気がする"
+  },
+  {
+    "id": "n082-02",
+    "category": "お金・暮らし",
+    "subcategory": "家事",
+    "title": "料理が億劫になった"
+  },
+  {
+    "id": "n082-03",
+    "category": "お金・暮らし",
+    "subcategory": "家事",
+    "title": "掃除を後回しにしてしまう"
+  },
+  {
+    "id": "n082-04",
+    "category": "お金・暮らし",
+    "subcategory": "家事",
+    "title": "洗濯物を畳むのが苦手"
+  },
+  {
+    "id": "n082-05",
+    "category": "お金・暮らし",
+    "subcategory": "家事",
+    "title": "家事を手抜きすることに罪悪感がある"
+  },
+  {
+    "id": "n082-06",
+    "category": "お金・暮らし",
+    "subcategory": "家事",
+    "title": "家事の優先順位が決められない"
+  },
+  {
+    "id": "n082-07",
+    "category": "お金・暮らし",
+    "subcategory": "家事",
+    "title": "家族の家事への不満が溜まる"
+  },
+  {
+    "id": "n082-08",
+    "category": "お金・暮らし",
+    "subcategory": "家事",
+    "title": "家事にかける時間を減らしたい"
+  },
+  {
+    "id": "n082-09",
+    "category": "お金・暮らし",
+    "subcategory": "家事",
+    "title": "一人分の料理が面倒"
+  },
+  {
+    "id": "n082-10",
+    "category": "お金・暮らし",
+    "subcategory": "家事",
+    "title": "家事を年齢や性別で決めつけられる"
+  },
+  {
+    "id": "n083-01",
+    "category": "お金・暮らし",
+    "subcategory": "住まい",
+    "title": "住む場所を決められない"
+  },
+  {
+    "id": "n083-02",
+    "category": "お金・暮らし",
+    "subcategory": "住まい",
+    "title": "賃貸か持ち家かで迷う"
+  },
+  {
+    "id": "n083-03",
+    "category": "お金・暮らし",
+    "subcategory": "住まい",
+    "title": "狭い部屋で落ち着けない"
+  },
+  {
+    "id": "n083-04",
+    "category": "お金・暮らし",
+    "subcategory": "住まい",
+    "title": "引っ越したいが決断できない"
+  },
+  {
+    "id": "n083-05",
+    "category": "お金・暮らし",
+    "subcategory": "住まい",
+    "title": "部屋が自分の好みに合わない"
+  },
+  {
+    "id": "n083-06",
+    "category": "お金・暮らし",
+    "subcategory": "住まい",
+    "title": "自宅でリラックスできない"
+  },
+  {
+    "id": "n083-07",
+    "category": "お金・暮らし",
+    "subcategory": "住まい",
+    "title": "家具選びが難しい"
+  },
+  {
+    "id": "n083-08",
+    "category": "お金・暮らし",
+    "subcategory": "住まい",
+    "title": "住まいに人を呼べないことが気になる"
+  },
+  {
+    "id": "n083-09",
+    "category": "お金・暮らし",
+    "subcategory": "住まい",
+    "title": "一人暮らしを始めるのが不安"
+  },
+  {
+    "id": "n083-10",
+    "category": "お金・暮らし",
+    "subcategory": "住まい",
+    "title": "家を持つことが人生の目標か迷う"
+  },
+  {
+    "id": "n084-01",
+    "category": "お金・暮らし",
+    "subcategory": "食事",
+    "title": "毎日献立を決めることに疲れた"
+  },
+  {
+    "id": "n084-02",
+    "category": "お金・暮らし",
+    "subcategory": "食事",
+    "title": "食事を作る喜びがなくなった"
+  },
+  {
+    "id": "n084-03",
+    "category": "お金・暮らし",
+    "subcategory": "食事",
+    "title": "外食ばかりになってしまう"
+  },
+  {
+    "id": "n084-04",
+    "category": "お金・暮らし",
+    "subcategory": "食事",
+    "title": "食材を買っても使い切れない"
+  },
+  {
+    "id": "n084-05",
+    "category": "お金・暮らし",
+    "subcategory": "食事",
+    "title": "忙しくて食事を適当に済ませる"
+  },
+  {
+    "id": "n084-06",
+    "category": "お金・暮らし",
+    "subcategory": "食事",
+    "title": "同じものばかり食べて飽きた"
+  },
+  {
+    "id": "n084-07",
+    "category": "お金・暮らし",
+    "subcategory": "食事",
+    "title": "食卓を家族と囲めない"
+  },
+  {
+    "id": "n084-08",
+    "category": "お金・暮らし",
+    "subcategory": "食事",
+    "title": "料理を人に評価されるのが怖い"
+  },
+  {
+    "id": "n084-09",
+    "category": "お金・暮らし",
+    "subcategory": "食事",
+    "title": "食べる楽しみが義務になった"
+  },
+  {
+    "id": "n084-10",
+    "category": "お金・暮らし",
+    "subcategory": "食事",
+    "title": "一緒に食べる相手がいないと食事が寂しい"
+  },
+  {
+    "id": "n085-01",
+    "category": "お金・暮らし",
+    "subcategory": "手続き・備え",
+    "title": "郵便や書類を溜めてしまう"
+  },
+  {
+    "id": "n085-02",
+    "category": "お金・暮らし",
+    "subcategory": "手続き・備え",
+    "title": "契約の説明を読むのが苦手"
+  },
+  {
+    "id": "n085-03",
+    "category": "お金・暮らし",
+    "subcategory": "手続き・備え",
+    "title": "保険を選ぶ情報が多すぎる"
+  },
+  {
+    "id": "n085-04",
+    "category": "お金・暮らし",
+    "subcategory": "手続き・備え",
+    "title": "災害への備えに何から手をつけるか"
+  },
+  {
+    "id": "n085-05",
+    "category": "お金・暮らし",
+    "subcategory": "手続き・備え",
+    "title": "大切な情報を家族と整理したい"
+  },
+  {
+    "id": "n085-06",
+    "category": "お金・暮らし",
+    "subcategory": "手続き・備え",
+    "title": "老後のお金を考えるのが怖い"
+  },
+  {
+    "id": "n085-07",
+    "category": "お金・暮らし",
+    "subcategory": "手続き・備え",
+    "title": "相続のことを話し合えない"
+  },
+  {
+    "id": "n085-08",
+    "category": "お金・暮らし",
+    "subcategory": "手続き・備え",
+    "title": "緊急時の連絡先が整理できない"
+  },
+  {
+    "id": "n085-09",
+    "category": "お金・暮らし",
+    "subcategory": "手続き・備え",
+    "title": "公共サービスを調べるのが苦手"
+  },
+  {
+    "id": "n085-10",
+    "category": "お金・暮らし",
+    "subcategory": "手続き・備え",
+    "title": "将来の住まいと資産をどう考えるか"
+  },
+  {
+    "id": "n086-01",
+    "category": "習慣・時間",
+    "subcategory": "朝と夜",
+    "title": "朝起きるのが億劫"
+  },
+  {
+    "id": "n086-02",
+    "category": "習慣・時間",
+    "subcategory": "朝と夜",
+    "title": "朝の支度がいつもギリギリ"
+  },
+  {
+    "id": "n086-03",
+    "category": "習慣・時間",
+    "subcategory": "朝と夜",
+    "title": "二度寝して自己嫌悪になる"
+  },
+  {
+    "id": "n086-04",
+    "category": "習慣・時間",
+    "subcategory": "朝と夜",
+    "title": "夜更かしをやめられない"
+  },
+  {
+    "id": "n086-05",
+    "category": "習慣・時間",
+    "subcategory": "朝と夜",
+    "title": "寝る前にスマホを見続ける"
+  },
+  {
+    "id": "n086-06",
+    "category": "習慣・時間",
+    "subcategory": "朝と夜",
+    "title": "朝の時間を有意義に使えない"
+  },
+  {
+    "id": "n086-07",
+    "category": "習慣・時間",
+    "subcategory": "朝と夜",
+    "title": "夜にやる気が出て生活がずれる"
+  },
+  {
+    "id": "n086-08",
+    "category": "習慣・時間",
+    "subcategory": "朝と夜",
+    "title": "帰宅後の時間を無駄にした気がする"
+  },
+  {
+    "id": "n086-09",
+    "category": "習慣・時間",
+    "subcategory": "朝と夜",
+    "title": "休日だけ生活リズムが崩れる"
+  },
+  {
+    "id": "n086-10",
+    "category": "習慣・時間",
+    "subcategory": "朝と夜",
+    "title": "一日の終わりに達成感がない"
+  },
+  {
+    "id": "n087-01",
+    "category": "習慣・時間",
+    "subcategory": "習慣づくり",
+    "title": "三日坊主を繰り返す"
+  },
+  {
+    "id": "n087-02",
+    "category": "習慣・時間",
+    "subcategory": "習慣づくり",
+    "title": "習慣を始めるタイミングを待ってしまう"
+  },
+  {
+    "id": "n087-03",
+    "category": "習慣・時間",
+    "subcategory": "習慣づくり",
+    "title": "目標を立てすぎて続かない"
+  },
+  {
+    "id": "n087-04",
+    "category": "習慣・時間",
+    "subcategory": "習慣づくり",
+    "title": "予定が崩れると習慣をやめてしまう"
+  },
+  {
+    "id": "n087-05",
+    "category": "習慣・時間",
+    "subcategory": "習慣づくり",
+    "title": "他人の習慣を真似して失敗する"
+  },
+  {
+    "id": "n087-06",
+    "category": "習慣・時間",
+    "subcategory": "習慣づくり",
+    "title": "小さな努力が意味ないと思ってしまう"
+  },
+  {
+    "id": "n087-07",
+    "category": "習慣・時間",
+    "subcategory": "習慣づくり",
+    "title": "毎日同じことをするのが苦手"
+  },
+  {
+    "id": "n087-08",
+    "category": "習慣・時間",
+    "subcategory": "習慣づくり",
+    "title": "一度途切れると再開できない"
+  },
+  {
+    "id": "n087-09",
+    "category": "習慣・時間",
+    "subcategory": "習慣づくり",
+    "title": "記録が負担になってしまう"
+  },
+  {
+    "id": "n087-10",
+    "category": "習慣・時間",
+    "subcategory": "習慣づくり",
+    "title": "習慣が生活の自由を奪う気がする"
+  },
+  {
+    "id": "n088-01",
+    "category": "習慣・時間",
+    "subcategory": "時間の使い方",
+    "title": "忙しいのに何も進んでいない"
+  },
+  {
+    "id": "n088-02",
+    "category": "習慣・時間",
+    "subcategory": "時間の使い方",
+    "title": "予定を詰め込んで疲れる"
+  },
+  {
+    "id": "n088-03",
+    "category": "習慣・時間",
+    "subcategory": "時間の使い方",
+    "title": "時間があると何をするか迷う"
+  },
+  {
+    "id": "n088-04",
+    "category": "習慣・時間",
+    "subcategory": "時間の使い方",
+    "title": "人を待つ時間が苦手"
+  },
+  {
+    "id": "n088-05",
+    "category": "習慣・時間",
+    "subcategory": "時間の使い方",
+    "title": "締め切りのないことが進まない"
+  },
+  {
+    "id": "n088-06",
+    "category": "習慣・時間",
+    "subcategory": "時間の使い方",
+    "title": "休日を無駄にしたと感じる"
+  },
+  {
+    "id": "n088-07",
+    "category": "習慣・時間",
+    "subcategory": "時間の使い方",
+    "title": "予定の空白を埋めたくなる"
+  },
+  {
+    "id": "n088-08",
+    "category": "習慣・時間",
+    "subcategory": "時間の使い方",
+    "title": "効率化ばかり考えて疲れる"
+  },
+  {
+    "id": "n088-09",
+    "category": "習慣・時間",
+    "subcategory": "時間の使い方",
+    "title": "家族に時間を合わせすぎる"
+  },
+  {
+    "id": "n088-10",
+    "category": "習慣・時間",
+    "subcategory": "時間の使い方",
+    "title": "時間管理アプリを増やしすぎた"
+  },
+  {
+    "id": "n089-01",
+    "category": "習慣・時間",
+    "subcategory": "集中",
+    "title": "何かを始めてもすぐ気が散る"
+  },
+  {
+    "id": "n089-02",
+    "category": "習慣・時間",
+    "subcategory": "集中",
+    "title": "通知が気になって作業できない"
+  },
+  {
+    "id": "n089-03",
+    "category": "習慣・時間",
+    "subcategory": "集中",
+    "title": "同時にいくつも進めて疲れる"
+  },
+  {
+    "id": "n089-04",
+    "category": "習慣・時間",
+    "subcategory": "集中",
+    "title": "家だと作業に集中できない"
+  },
+  {
+    "id": "n089-05",
+    "category": "習慣・時間",
+    "subcategory": "集中",
+    "title": "声や音が気になってしまう"
+  },
+  {
+    "id": "n089-06",
+    "category": "習慣・時間",
+    "subcategory": "集中",
+    "title": "短い作業時間を活用できない"
+  },
+  {
+    "id": "n089-07",
+    "category": "習慣・時間",
+    "subcategory": "集中",
+    "title": "途中で別のことを思いつく"
+  },
+  {
+    "id": "n089-08",
+    "category": "習慣・時間",
+    "subcategory": "集中",
+    "title": "難しい課題を見ただけで手が止まる"
+  },
+  {
+    "id": "n089-09",
+    "category": "習慣・時間",
+    "subcategory": "集中",
+    "title": "集中しているつもりで時間が過ぎる"
+  },
+  {
+    "id": "n089-10",
+    "category": "習慣・時間",
+    "subcategory": "集中",
+    "title": "休憩から戻るのが苦手"
+  },
+  {
+    "id": "n090-01",
+    "category": "習慣・時間",
+    "subcategory": "スマホと情報",
+    "title": "スマホを手放すと不安になる"
+  },
+  {
+    "id": "n090-02",
+    "category": "習慣・時間",
+    "subcategory": "スマホと情報",
+    "title": "ニュースを読み続けてしまう"
+  },
+  {
+    "id": "n090-03",
+    "category": "習慣・時間",
+    "subcategory": "スマホと情報",
+    "title": "動画を次々見て時間がなくなる"
+  },
+  {
+    "id": "n090-04",
+    "category": "習慣・時間",
+    "subcategory": "スマホと情報",
+    "title": "調べ物が目的からそれる"
+  },
+  {
+    "id": "n090-05",
+    "category": "習慣・時間",
+    "subcategory": "スマホと情報",
+    "title": "ニュースを読むほど疲れる"
+  },
+  {
+    "id": "n090-06",
+    "category": "習慣・時間",
+    "subcategory": "スマホと情報",
+    "title": "アプリを開く習慣が止められない"
+  },
+  {
+    "id": "n090-07",
+    "category": "習慣・時間",
+    "subcategory": "スマホと情報",
+    "title": "連絡をすぐ返さないと落ち着かない"
+  },
+  {
+    "id": "n090-08",
+    "category": "習慣・時間",
+    "subcategory": "スマホと情報",
+    "title": "積読の代わりに記事を保存し続ける"
+  },
+  {
+    "id": "n090-09",
+    "category": "習慣・時間",
+    "subcategory": "スマホと情報",
+    "title": "写真撮影ばかりで体験を味わえない"
+  },
+  {
+    "id": "n090-10",
+    "category": "習慣・時間",
+    "subcategory": "スマホと情報",
+    "title": "情報を取捨選択する基準がない"
+  },
+  {
+    "id": "n091-01",
+    "category": "習慣・時間",
+    "subcategory": "読書と学習",
+    "title": "本を買うだけで読まない"
+  },
+  {
+    "id": "n091-02",
+    "category": "習慣・時間",
+    "subcategory": "読書と学習",
+    "title": "読書を始めても最後まで続かない"
+  },
+  {
+    "id": "n091-03",
+    "category": "習慣・時間",
+    "subcategory": "読書と学習",
+    "title": "難しい本が理解できない"
+  },
+  {
+    "id": "n091-04",
+    "category": "習慣・時間",
+    "subcategory": "読書と学習",
+    "title": "読んだ内容を忘れてしまう"
+  },
+  {
+    "id": "n091-05",
+    "category": "習慣・時間",
+    "subcategory": "読書と学習",
+    "title": "本を読む時間が取れない"
+  },
+  {
+    "id": "n091-06",
+    "category": "習慣・時間",
+    "subcategory": "読書と学習",
+    "title": "学習計画を立てても進まない"
+  },
+  {
+    "id": "n091-07",
+    "category": "習慣・時間",
+    "subcategory": "読書と学習",
+    "title": "学生時代の苦手意識が残っている"
+  },
+  {
+    "id": "n091-08",
+    "category": "習慣・時間",
+    "subcategory": "読書と学習",
+    "title": "学んだことを生活で活かせない"
+  },
+  {
+    "id": "n091-09",
+    "category": "習慣・時間",
+    "subcategory": "読書と学習",
+    "title": "積読に罪悪感がある"
+  },
+  {
+    "id": "n091-10",
+    "category": "習慣・時間",
+    "subcategory": "読書と学習",
+    "title": "何を学ぶべきか決められない"
+  },
+  {
+    "id": "n092-01",
+    "category": "習慣・時間",
+    "subcategory": "運動と趣味",
+    "title": "運動を始めても続かない"
+  },
+  {
+    "id": "n092-02",
+    "category": "習慣・時間",
+    "subcategory": "運動と趣味",
+    "title": "趣味を始める道具ばかり買う"
+  },
+  {
+    "id": "n092-03",
+    "category": "習慣・時間",
+    "subcategory": "運動と趣味",
+    "title": "趣味の上達が遅くて焦る"
+  },
+  {
+    "id": "n092-04",
+    "category": "習慣・時間",
+    "subcategory": "運動と趣味",
+    "title": "好きなことでも比較してしまう"
+  },
+  {
+    "id": "n092-05",
+    "category": "習慣・時間",
+    "subcategory": "運動と趣味",
+    "title": "運動が苦手で参加しづらい"
+  },
+  {
+    "id": "n092-06",
+    "category": "習慣・時間",
+    "subcategory": "運動と趣味",
+    "title": "趣味を仕事のように管理してしまう"
+  },
+  {
+    "id": "n092-07",
+    "category": "習慣・時間",
+    "subcategory": "運動と趣味",
+    "title": "体を動かす時間がない"
+  },
+  {
+    "id": "n092-08",
+    "category": "習慣・時間",
+    "subcategory": "運動と趣味",
+    "title": "昔の趣味を再開したいが気が進まない"
+  },
+  {
+    "id": "n092-09",
+    "category": "習慣・時間",
+    "subcategory": "運動と趣味",
+    "title": "趣味を人に教えるのが苦手"
+  },
+  {
+    "id": "n092-10",
+    "category": "習慣・時間",
+    "subcategory": "運動と趣味",
+    "title": "趣味を持つこと自体が義務になった"
+  },
+  {
+    "id": "n093-01",
+    "category": "習慣・時間",
+    "subcategory": "休息と余暇",
+    "title": "何もしない休日が過ごせない"
+  },
+  {
+    "id": "n093-02",
+    "category": "習慣・時間",
+    "subcategory": "休息と余暇",
+    "title": "休憩中も用事を片づけてしまう"
+  },
+  {
+    "id": "n093-03",
+    "category": "習慣・時間",
+    "subcategory": "休息と余暇",
+    "title": "旅行の計画を立てるだけで疲れる"
+  },
+  {
+    "id": "n093-04",
+    "category": "習慣・時間",
+    "subcategory": "休息と余暇",
+    "title": "休んでも疲れが残る気がする"
+  },
+  {
+    "id": "n093-05",
+    "category": "習慣・時間",
+    "subcategory": "休息と余暇",
+    "title": "気軽な散歩の習慣を持ちたい"
+  },
+  {
+    "id": "n093-06",
+    "category": "習慣・時間",
+    "subcategory": "休息と余暇",
+    "title": "休日に人と会うか迷う"
+  },
+  {
+    "id": "n093-07",
+    "category": "習慣・時間",
+    "subcategory": "休息と余暇",
+    "title": "休みの日に早起きできないと後悔する"
+  },
+  {
+    "id": "n093-08",
+    "category": "習慣・時間",
+    "subcategory": "休息と余暇",
+    "title": "ひとりでカフェに行くのが苦手"
+  },
+  {
+    "id": "n093-09",
+    "category": "習慣・時間",
+    "subcategory": "休息と余暇",
+    "title": "予定のない日の過ごし方がわからない"
+  },
+  {
+    "id": "n093-10",
+    "category": "習慣・時間",
+    "subcategory": "休息と余暇",
+    "title": "自分に合う息抜きがわからない"
+  },
+  {
+    "id": "n094-01",
+    "category": "将来・生き方",
+    "subcategory": "人生の方向",
+    "title": "何を目指せばいいかわからない"
+  },
+  {
+    "id": "n094-02",
+    "category": "将来・生き方",
+    "subcategory": "人生の方向",
+    "title": "人生の目標がなくなった"
+  },
+  {
+    "id": "n094-03",
+    "category": "将来・生き方",
+    "subcategory": "人生の方向",
+    "title": "自分の人生を自分で選んでいない気がする"
+  },
+  {
+    "id": "n094-04",
+    "category": "将来・生き方",
+    "subcategory": "人生の方向",
+    "title": "今から方向転換するのが怖い"
+  },
+  {
+    "id": "n094-05",
+    "category": "将来・生き方",
+    "subcategory": "人生の方向",
+    "title": "何かを始めるには遅いと感じる"
+  },
+  {
+    "id": "n094-06",
+    "category": "将来・生き方",
+    "subcategory": "人生の方向",
+    "title": "人生で大切にしたいものがわからない"
+  },
+  {
+    "id": "n094-07",
+    "category": "将来・生き方",
+    "subcategory": "人生の方向",
+    "title": "選ばなかった人生が気になる"
+  },
+  {
+    "id": "n094-08",
+    "category": "将来・生き方",
+    "subcategory": "人生の方向",
+    "title": "成功の基準が他人と違う"
+  },
+  {
+    "id": "n094-09",
+    "category": "将来・生き方",
+    "subcategory": "人生の方向",
+    "title": "毎日が同じで人生が進んでいない気がする"
+  },
+  {
+    "id": "n094-10",
+    "category": "将来・生き方",
+    "subcategory": "人生の方向",
+    "title": "人生を計画するのが苦手"
+  },
+  {
+    "id": "n095-01",
+    "category": "将来・生き方",
+    "subcategory": "年齢の節目",
+    "title": "30代になって焦りを感じる"
+  },
+  {
+    "id": "n095-02",
+    "category": "将来・生き方",
+    "subcategory": "年齢の節目",
+    "title": "40代で新しいことを始めるか迷う"
+  },
+  {
+    "id": "n095-03",
+    "category": "将来・生き方",
+    "subcategory": "年齢の節目",
+    "title": "50代以降の働き方を考えたい"
+  },
+  {
+    "id": "n095-04",
+    "category": "将来・生き方",
+    "subcategory": "年齢の節目",
+    "title": "若さを失うのが怖い"
+  },
+  {
+    "id": "n095-05",
+    "category": "将来・生き方",
+    "subcategory": "年齢の節目",
+    "title": "誕生日を素直に喜べない"
+  },
+  {
+    "id": "n095-06",
+    "category": "将来・生き方",
+    "subcategory": "年齢の節目",
+    "title": "人生の折り返しを意識する"
+  },
+  {
+    "id": "n095-07",
+    "category": "将来・生き方",
+    "subcategory": "年齢の節目",
+    "title": "同年代と話が合わなくなった"
+  },
+  {
+    "id": "n095-08",
+    "category": "将来・生き方",
+    "subcategory": "年齢の節目",
+    "title": "定年後の暮らしを想像できない"
+  },
+  {
+    "id": "n095-09",
+    "category": "将来・生き方",
+    "subcategory": "年齢の節目",
+    "title": "年齢にふさわしい生き方を求められる"
+  },
+  {
+    "id": "n095-10",
+    "category": "将来・生き方",
+    "subcategory": "年齢の節目",
+    "title": "年齢のせいでやりたいことを諦めたくない"
+  },
+  {
+    "id": "n096-01",
+    "category": "将来・生き方",
+    "subcategory": "変化",
+    "title": "新生活にワクワクできない"
+  },
+  {
+    "id": "n096-02",
+    "category": "将来・生き方",
+    "subcategory": "変化",
+    "title": "住む街を変えるのが不安"
+  },
+  {
+    "id": "n096-03",
+    "category": "将来・生き方",
+    "subcategory": "変化",
+    "title": "環境が変わっても自分は変わらないと感じる"
+  },
+  {
+    "id": "n096-04",
+    "category": "将来・生き方",
+    "subcategory": "変化",
+    "title": "長く続けたことをやめる決断ができない"
+  },
+  {
+    "id": "n096-05",
+    "category": "将来・生き方",
+    "subcategory": "変化",
+    "title": "大切な居場所を失った"
+  },
+  {
+    "id": "n096-06",
+    "category": "将来・生き方",
+    "subcategory": "変化",
+    "title": "変化する友人についていけない"
+  },
+  {
+    "id": "n096-07",
+    "category": "将来・生き方",
+    "subcategory": "変化",
+    "title": "変わりたいのに現状維持を選ぶ"
+  },
+  {
+    "id": "n096-08",
+    "category": "将来・生き方",
+    "subcategory": "変化",
+    "title": "思いがけない変化で計画が崩れた"
+  },
+  {
+    "id": "n096-09",
+    "category": "将来・生き方",
+    "subcategory": "変化",
+    "title": "環境に馴染むまでいつも落ち込む"
+  },
+  {
+    "id": "n096-10",
+    "category": "将来・生き方",
+    "subcategory": "変化",
+    "title": "新しい生活に昔の習慣を持ち込んでしまう"
+  },
+  {
+    "id": "n097-01",
+    "category": "将来・生き方",
+    "subcategory": "幸福",
+    "title": "何が幸せなのかわからない"
+  },
+  {
+    "id": "n097-02",
+    "category": "将来・生き方",
+    "subcategory": "幸福",
+    "title": "幸せなはずなのに満たされない"
+  },
+  {
+    "id": "n097-03",
+    "category": "将来・生き方",
+    "subcategory": "幸福",
+    "title": "楽しみを先送りしてしまう"
+  },
+  {
+    "id": "n097-04",
+    "category": "将来・生き方",
+    "subcategory": "幸福",
+    "title": "他人の幸せを基準に暮らす"
+  },
+  {
+    "id": "n097-05",
+    "category": "将来・生き方",
+    "subcategory": "幸福",
+    "title": "大きな目標を達成しても空虚"
+  },
+  {
+    "id": "n097-06",
+    "category": "将来・生き方",
+    "subcategory": "幸福",
+    "title": "平凡な人生を受け入れられない"
+  },
+  {
+    "id": "n097-07",
+    "category": "将来・生き方",
+    "subcategory": "幸福",
+    "title": "小さな喜びに気づけない"
+  },
+  {
+    "id": "n097-08",
+    "category": "将来・生き方",
+    "subcategory": "幸福",
+    "title": "周囲の人が幸せそうに見える"
+  },
+  {
+    "id": "n097-09",
+    "category": "将来・生き方",
+    "subcategory": "幸福",
+    "title": "幸せを人に話すと自慢になりそう"
+  },
+  {
+    "id": "n097-10",
+    "category": "将来・生き方",
+    "subcategory": "幸福",
+    "title": "もっと何かを持たないと幸せになれないと思う"
+  },
+  {
+    "id": "n098-01",
+    "category": "将来・生き方",
+    "subcategory": "選択",
+    "title": "大事な選択を他人に委ねてしまう"
+  },
+  {
+    "id": "n098-02",
+    "category": "将来・生き方",
+    "subcategory": "選択",
+    "title": "何を選んでも後悔しそう"
+  },
+  {
+    "id": "n098-03",
+    "category": "将来・生き方",
+    "subcategory": "選択",
+    "title": "決められないうちに選択肢がなくなる"
+  },
+  {
+    "id": "n098-04",
+    "category": "将来・生き方",
+    "subcategory": "選択",
+    "title": "選択した後も他の道を考えてしまう"
+  },
+  {
+    "id": "n098-05",
+    "category": "将来・生き方",
+    "subcategory": "選択",
+    "title": "周りと違う選択をする勇気がない"
+  },
+  {
+    "id": "n098-06",
+    "category": "将来・生き方",
+    "subcategory": "選択",
+    "title": "選択肢を減らすことが苦手"
+  },
+  {
+    "id": "n098-07",
+    "category": "将来・生き方",
+    "subcategory": "選択",
+    "title": "小さな決断をするだけで疲れる"
+  },
+  {
+    "id": "n098-08",
+    "category": "将来・生き方",
+    "subcategory": "選択",
+    "title": "直感を信じるか情報を集めるか迷う"
+  },
+  {
+    "id": "n098-09",
+    "category": "将来・生き方",
+    "subcategory": "選択",
+    "title": "将来のために今の希望を諦めるべきか"
+  },
+  {
+    "id": "n098-10",
+    "category": "将来・生き方",
+    "subcategory": "選択",
+    "title": "決めたことを途中で変えるのが怖い"
+  },
+  {
+    "id": "n099-01",
+    "category": "将来・生き方",
+    "subcategory": "社会との関わり",
+    "title": "社会の役に立てていない気がする"
+  },
+  {
+    "id": "n099-02",
+    "category": "将来・生き方",
+    "subcategory": "社会との関わり",
+    "title": "ニュースから世の中が悪くなることばかり考える"
+  },
+  {
+    "id": "n099-03",
+    "category": "将来・生き方",
+    "subcategory": "社会との関わり",
+    "title": "誰かの苦しみを知っても何もできない"
+  },
+  {
+    "id": "n099-04",
+    "category": "将来・生き方",
+    "subcategory": "社会との関わり",
+    "title": "ボランティアを始めたいが迷う"
+  },
+  {
+    "id": "n099-05",
+    "category": "将来・生き方",
+    "subcategory": "社会との関わり",
+    "title": "世の中の理不尽に無力感がある"
+  },
+  {
+    "id": "n099-06",
+    "category": "将来・生き方",
+    "subcategory": "社会との関わり",
+    "title": "人と違う考えを持つことが怖い"
+  },
+  {
+    "id": "n099-07",
+    "category": "将来・生き方",
+    "subcategory": "社会との関わり",
+    "title": "環境のための行動に負担を感じる"
+  },
+  {
+    "id": "n099-08",
+    "category": "将来・生き方",
+    "subcategory": "社会との関わり",
+    "title": "社会問題を身近な人と話すのが難しい"
+  },
+  {
+    "id": "n099-09",
+    "category": "将来・生き方",
+    "subcategory": "社会との関わり",
+    "title": "自分らしさと集団への所属を両立したい"
+  },
+  {
+    "id": "n099-10",
+    "category": "将来・生き方",
+    "subcategory": "社会との関わり",
+    "title": "少数派として生きることに疲れる"
+  },
+  {
+    "id": "n100-01",
+    "category": "将来・生き方",
+    "subcategory": "老いと時間",
+    "title": "残された時間を意識するようになった"
+  },
+  {
+    "id": "n100-02",
+    "category": "将来・生き方",
+    "subcategory": "老いと時間",
+    "title": "老後にひとりになることが心配"
+  },
+  {
+    "id": "n100-03",
+    "category": "将来・生き方",
+    "subcategory": "老いと時間",
+    "title": "昔できたことができなくなるのが怖い"
+  },
+  {
+    "id": "n100-04",
+    "category": "将来・生き方",
+    "subcategory": "老いと時間",
+    "title": "老いることに前向きになれない"
+  },
+  {
+    "id": "n100-05",
+    "category": "将来・生き方",
+    "subcategory": "老いと時間",
+    "title": "大切な人より長く生きることが怖い"
+  },
+  {
+    "id": "n100-06",
+    "category": "将来・生き方",
+    "subcategory": "老いと時間",
+    "title": "自分の思い出を誰かに残したい"
+  },
+  {
+    "id": "n100-07",
+    "category": "将来・生き方",
+    "subcategory": "老いと時間",
+    "title": "自分の最期について考えるのが苦手"
+  },
+  {
+    "id": "n100-08",
+    "category": "将来・生き方",
+    "subcategory": "老いと時間",
+    "title": "年を重ねても学びを続けたい"
+  },
+  {
+    "id": "n100-09",
+    "category": "将来・生き方",
+    "subcategory": "老いと時間",
+    "title": "人生を振り返る機会を持ちたい"
+  },
+  {
+    "id": "n100-10",
+    "category": "将来・生き方",
+    "subcategory": "老いと時間",
+    "title": "先の長さより今日を大切にしたい"
+  }
+]
