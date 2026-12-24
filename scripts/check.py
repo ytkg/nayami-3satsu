@@ -41,6 +41,10 @@ if (p/'docs').exists():
  ids={x['id'] for x in pub};assert len(ids)==len(pub)
  used={x['book'] for r in pub for g in r['goals'] for x in mapping[r['id']]['goals'][g]}
  docs=p/'docs'
+ favicon=(p/'assets/favicon.png').read_bytes()
+ assert favicon[:8]==b'\x89PNG\r\n\x1a\n' and favicon[12:16]==b'IHDR'
+ assert int.from_bytes(favicon[16:20],'big')==int.from_bytes(favicon[20:24],'big')==64
+ assert favicon==(docs/'assets/favicon.png').read_bytes()
  base="https://nayami.3satsu.com/"
  assert (docs/"robots.txt").read_text()=="User-agent: *\nDisallow:\n\nSitemap: "+base+"sitemap.xml\n"
  assert len(list((docs/'themes').glob('*/index.html')))==len(ids)
@@ -107,6 +111,8 @@ if (p/'docs').exists():
   assert '<nav class="footer-sisters" aria-label="姉妹サイト">' in footer,rel
   assert re.findall(r'<a href="([^"]+)">その(?:問い|子)に、3冊。</a>',footer)==['https://3satsu.com/','https://ehon.3satsu.com/'],rel
   prefix='../'*(len(parts)-1)
+  assert f'<link rel="icon" type="image/png" sizes="64x64" href="{prefix}assets/favicon.png">' in content,rel
+  assert len(re.findall(r'<link rel="icon"[^>]*>',content))==1,rel
   assert f'<script src="{prefix}assets/mast-scroll.js"></script>' in content,rel
   assert f'href="{prefix}index.html">その悩みに、3冊。</a>' in footer,rel
   assert f'href="{prefix}about.html">このサイトについて</a>' in footer,rel
