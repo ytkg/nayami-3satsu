@@ -1,6 +1,6 @@
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
-const d=process.argv[2], port=Number(fs.readFileSync(d+'/cdp/DevToolsActivePort','utf8').split('\n')[0]);
+const d=process.argv[2], folder=process.argv[3]||'preview', profile=process.argv[4]||d+'/cdp', port=Number(fs.readFileSync(profile+'/DevToolsActivePort','utf8').split('\n')[0]);
 const targets=await (await fetch('http://127.0.0.1:'+port+'/json/list')).json();
 const ws=new WebSocket(targets.find(t=>t.type==='page').webSocketDebuggerUrl);
 await new Promise((res,rej)=>{ws.onopen=res;ws.onerror=rej;});
@@ -11,18 +11,19 @@ const evaljs=async expression=>(await cmd('Runtime.evaluate',{expression,returnB
 const pause=ms=>new Promise(r=>setTimeout(r,ms));
 await cmd('Page.enable');await cmd('Runtime.enable');
 await cmd('Emulation.setDeviceMetricsOverride',{width:390,height:844,deviceScaleFactor:2,mobile:true});
-await cmd('Page.navigate',{url:'file://'+d+'/preview/index.html'});await pause(900);
+await cmd('Page.navigate',{url:'file://'+d+'/'+folder+'/index.html'});await pause(900);
 assert.deepEqual(await evaljs('({w:innerWidth,d:document.documentElement.scrollWidth,n:document.querySelector("#result-count").textContent})'),{w:390,d:390,n:'15テーマ'});
 fs.writeFileSync(d+'/mobile.png',Buffer.from((await cmd('Page.captureScreenshot',{format:'png'})).data,'base64'));
 assert.equal(await evaljs('document.querySelector("[data-category-filter=\\\"仕事・キャリア\\\"]").click();document.querySelector("#result-count").textContent'),'3テーマ');
 assert.equal(await evaljs('document.querySelector("#keyword").value="辞める";document.querySelector("#keyword").dispatchEvent(new Event("input"));document.querySelector("#result-count").textContent'),'1テーマ');
 assert.equal(await evaljs('document.querySelector("[data-goal-filter=rest]").click();document.querySelector(".theme-card:not([hidden])").href.endsWith("?goal=rest")'),true);
-await cmd('Page.navigate',{url:'file://'+d+'/preview/themes/n010-01/index.html?goal=rest'});await pause(700);
+await cmd('Page.navigate',{url:'file://'+d+'/'+folder+'/themes/n010-01/index.html?goal=rest'});await pause(700);
 assert.deepEqual(await evaljs('({w:innerWidth,d:document.documentElement.scrollWidth,num:document.querySelector(".goal-panel:not([hidden])").querySelectorAll(".book").length,goal:document.querySelector(".goal-panel:not([hidden])").dataset.goalPanel})'),{w:390,d:390,num:3,goal:'rest'});
 await evaljs('document.querySelector("[data-goal-tab=change]").click()');await pause(100);
 fs.writeFileSync(d+'/detail.png',Buffer.from((await cmd('Page.captureScreenshot',{format:'png'})).data,'base64'));
 await cmd('Emulation.setDeviceMetricsOverride',{width:1280,height:900,deviceScaleFactor:1,mobile:false});
-await cmd('Page.navigate',{url:'file://'+d+'/preview/index.html'});await pause(700);
+await cmd('Page.navigate',{url:'file://'+d+'/'+folder+'/index.html'});await pause(700);
 assert.ok(await evaljs('document.documentElement.scrollWidth<=1280'));
 fs.writeFileSync(d+'/desktop.png',Buffer.from((await cmd('Page.captureScreenshot',{format:'png'})).data,'base64'));
-console.log('mobile/desktop layout, category count, search, goal filters and detail tabs OK');ws.close();
+if(folder==='docs'){await cmd('Emulation.setDeviceMetricsOverride',{width:390,height:844,deviceScaleFactor:2,mobile:true});await cmd('Page.navigate',{url:'file://'+d+'/'+folder+'/themes/n037-02/index.html'});await pause(500);assert.deepEqual(await evaljs('[...document.querySelectorAll("[data-goal-tab]")].map(x=>x.dataset.goalTab)'),['understand','rest']);assert.equal(await evaljs('document.querySelector(".goal-panel:not([hidden])").querySelectorAll(".book").length'),3);await cmd('Page.navigate',{url:'file://'+d+'/'+folder+'/books/index.html'});await pause(500);assert.equal(await evaljs('document.querySelectorAll(".book-tile").length'),73);assert.equal(await evaljs('document.documentElement.scrollWidth'),390)}
+console.log('mobile/desktop layout, category count, search, goal filters, detail tabs and book list OK');ws.close();

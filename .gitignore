@@ -2,3 +2,8 @@ __pycache__/
 preview/
 assets/covers/
 .DS_Store
+cdp/
+cdp.log
+mobile.png
+desktop.png
+detail.png

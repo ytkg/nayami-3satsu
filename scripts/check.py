@@ -22,3 +22,36 @@ for x in s:
 assert used==set(b)
 assert all(x['cover']['credit'] and x['url'].startswith('https://') and x['cover']['review_status'] for x in b.values())
 print('OK',len(c),'候補',len(s),'選書案',len(b),'冊',sum(len(x['goals'])*3 for x in s),'延べ冊数')
+if (p/'docs').exists():
+ from html.parser import HTMLParser
+ import hashlib
+ from urllib.parse import urlparse,unquote
+ import xml.etree.ElementTree as ET
+ pub=json.loads((p/'data/publication.json').read_text())
+ mapping={t['id']:t for t in s}
+ ids={x['id'] for x in pub};assert len(ids)==len(pub)
+ used={x['book'] for r in pub for g in r['goals'] for x in mapping[r['id']]['goals'][g]}
+ docs=p/'docs'
+ assert len(list((docs/'themes').glob('*/index.html')))==len(ids)
+ assert len(list((docs/'books').glob('*/index.html')))==len(used)
+ expected=set()
+ for k in used:
+  cover=b[k]['cover'];assert cover['review_status']=='allowed-book-introduction'
+  expected.add(cover['file']);f=docs/'assets/covers'/cover['file'];assert hashlib.sha256(f.read_bytes()).hexdigest()==cover['sha256']
+ assert {a.name for a in (docs/'assets/covers').iterdir()}==expected
+ class Parser(HTMLParser):
+  def __init__(self):super().__init__();self.links=[]
+  def handle_starttag(self,tag,attrs):
+   self.links.extend(v for k,v in attrs if k in ['href','src'] and v)
+ for f in docs.rglob('*.html'):
+  content=f.read_text();assert 'プレビュー' not in content and 'noindex' not in content
+  ps=Parser();ps.feed(content)
+  for url in ps.links:
+   u=urlparse(url)
+   if u.scheme or u.netloc or not u.path: continue
+   target=f.parent/unquote(u.path)
+   if target.is_dir():target/= 'index.html'
+   assert target.is_file(),(str(f),url)
+ urls=ET.parse(docs/'sitemap.xml').getroot()
+ assert len(urls)==len(list(docs.rglob('*.html')))
+ print('PRODUCTION OK',len(ids),'themes',len(used),'books',len(urls),'pages',sum(len(r['goals']) for r in pub),'goal sets')
