@@ -1,10 +1,27 @@
 from pathlib import Path
 import json,html,shutil,sys,hashlib
-from urllib.parse import urljoin
+from urllib.parse import urljoin,urlencode,urlsplit
 ROOT=Path(__file__).resolve().parents[1]; PUBLISH='--publish' in sys.argv; OUT=ROOT/('docs' if PUBLISH else 'preview'); BASE='https://nayami.3satsu.com/'
 books=json.loads((ROOT/'data/books.json').read_text()); themes=json.loads((ROOT/'data/selections.json').read_text())
 GOALS={'change':('状況を変えたい','行動のヒントを見つける'),'understand':('気持ちを整理したい','考え方や見方を広げる'),'rest':('少し休みたい','物語や日々の言葉にふれる')}
 e=html.escape
+AFFILIATE_TAG='ytkg04-22'
+AFFILIATE_NOTICE='Amazonリンク経由の購入により、紹介料を受け取る場合があります。'
+ASSOCIATE_DISCLOSURE='Amazonのアソシエイトとして、「その悩みに、3冊。」は適格販売により収入を得ています。'
+# These five publisher records offer their Amazon link only in the e-book shop.
+EBOOK_ISBNS={'9784781617787','9784781616797','9784781617282','9784781614441','9784781618371'}
+def amazon_link(b,cls):
+ isbn=b.get('metadata',{}).get('isbn','').replace('-','')
+ product=b.get('amazon')
+ if product:
+  url=urlsplit(product)
+  assert url.scheme=='https' and url.netloc=='www.amazon.co.jp' and url.path.startswith('/dp/') and not url.query,product
+  href=product+'?'+urlencode({'tag':AFFILIATE_TAG});label='Amazonで見る'
+ elif isbn in EBOOK_ISBNS:
+  href='https://www.amazon.co.jp/s?'+urlencode({'k':isbn,'i':'digital-text','tag':AFFILIATE_TAG});label='Amazonで電子書籍を探す'
+ else:return ''
+ return f'<a class="{cls}" href="{e(href)}" target="_blank" rel="sponsored noopener noreferrer">{label} ↗</a>'
+def affiliate_notice():return f'<p class="affiliate-notice">{AFFILIATE_NOTICE}</p>'
 if PUBLISH:
  publication={x['id']:x['goals'] for x in json.loads((ROOT/'data/publication.json').read_text())}
  themes=[{**t,'goals':{g:items for g,items in t['goals'].items() if g in publication[t['id']]}} for t in themes if t['id'] in publication]
@@ -19,7 +36,7 @@ def shell(title,body,prefix='',path='',description='日々の悩みから、今�
  seo=f'<meta name="description" content="{e(description)}"><link rel="canonical" href="{e(urljoin(BASE,path))}">' if PUBLISH else '<meta name="robots" content="noindex,nofollow">'
  notice='' if PUBLISH else '<p>開発中のプレビュー（選書・書影・掲載条件は確認中）</p>'
 
- return f'<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">{seo}<title>{e(title)} | その悩みに、3冊。</title><link rel="stylesheet" href="{prefix}assets/style.css"><link rel="icon" href="{prefix}assets/favicon.svg" type="image/svg+xml"></head><body><header class="mast"><div class="wrap"><a class="brand" href="{prefix}index.html">その悩みに、<b>3冊。</b></a><nav class="nav"><a href="{prefix}index.html#find">悩みを探す</a><a href="{prefix}books/index.html">本の一覧</a></nav></div></header>{body}<footer class="footer"><div class="wrap"><p>その悩みに、3冊。</p><p>読書の入口を提案する選書サイトです。専門的な相談や治療を代替するものではありません。</p>{notice}<p><a href="{prefix}about.html">サイトについて</a></p></div></footer><script src="{prefix}assets/filter.js"></script></body></html>'
+ return f'<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">{seo}<title>{e(title)} | その悩みに、3冊。</title><link rel="stylesheet" href="{prefix}assets/style.css"><link rel="icon" href="{prefix}assets/favicon.svg" type="image/svg+xml"></head><body><header class="mast"><div class="wrap"><a class="brand" href="{prefix}index.html">その悩みに、<b>3冊。</b></a><nav class="nav"><a href="{prefix}index.html#find">悩みを探す</a><a href="{prefix}books/index.html">本の一覧</a></nav></div></header>{body}<footer class="footer"><div class="wrap"><p>その悩みに、3冊。</p><p>読書の入口を提案する選書サイトです。専門的な相談や治療を代替するものではありません。</p>{notice}<p>{ASSOCIATE_DISCLOSURE}</p><p><a href="{prefix}about.html">サイトについて</a></p></div></footer><script src="{prefix}assets/filter.js"></script></body></html>'
 def save(p,text):
  f=OUT/p; f.parent.mkdir(parents=True,exist_ok=True);f.write_text(text)
 def goal_buttons(attr,selected='',available=None):
@@ -43,14 +60,14 @@ for t in themes:
   cards=[]
   for x in items:
    b=books[x["book"]]; c=b['cover'];file=c.get('file'); cover=f'<img src="../../assets/covers/{e(file)}" alt="{e(b["title"])}の書影">' if file and (ROOT/'assets/covers'/file).exists() else '<span class="noimg">書影確認中</span>'
-   cards.append(f'<article class="book"><div class="cover">{cover}</div><h3><a href="../../books/{e(x["book"])}/index.html">{e(b["title"])}</a></h3><p class="author">{e(b["author"])} / {e(c["publisher"])}</p><p>{e(x["reason"])}</p><div class="credit">{e(c["credit"])}</div><a class="source" href="{e(b["url"])}" target="_blank" rel="noopener noreferrer">出版社で詳細を見る ↗</a></article>')
+   cards.append(f'<article class="book"><div class="cover">{cover}</div><h3><a href="../../books/{e(x["book"])}/index.html">{e(b["title"])}</a></h3><p class="author">{e(b["author"])} / {e(c["publisher"])}</p><p>{e(x["reason"])}</p><div class="credit">{e(c["credit"])}</div><div class="purchase-links"><span>{amazon_link(b,"amazon-link")}</span><a class="publisher-link" href="{e(b["url"])}" target="_blank" rel="noopener noreferrer">出版社で詳細を見る ↗</a></div></article>')
   panels.append(f'<section class="goal-panel" data-goal-panel="{goal}"><h2>{GOALS[goal][0]}ときの3冊</h2><div class="book-grid">{"".join(cards)}</div></section>')
- body=f'<main class="detail"><a class="back" href="../../index.html#find">← 悩みを探す</a><p class="eyebrow">{e(t["category"])} / {e(t["subcategory"])}</p><h1>{e(t["title"])}</h1><p class="intro">今、この悩みとどう向き合いたいですか。</p>{goal_buttons("data-goal-tab",next(iter(t["goals"])),t["goals"])}{"".join(panels)}</main>'
+ body=f'<main class="detail"><a class="back" href="../../index.html#find">← 悩みを探す</a><p class="eyebrow">{e(t["category"])} / {e(t["subcategory"])}</p><h1>{e(t["title"])}</h1><p class="intro">今、この悩みとどう向き合いたいですか。</p>{goal_buttons("data-goal-tab",next(iter(t["goals"])),t["goals"])}{affiliate_notice()}{"".join(panels)}</main>'
  save(path,shell(t['title']+'ときに読む本',body,'../../',path, t['title']+'ときに。今の読書の目的に合う本を3冊ずつ紹介します。'))
 motif='<div class="motif" aria-hidden="true"><svg viewBox="0 0 280 235" fill="none"><path d="M10 213h260" stroke="#bcb9b4"/><g transform="rotate(-12 70 205)"><rect x="36" y="40" width="52" height="170" fill="#e4e1db" stroke="#383735" stroke-width="1.5"/><path d="M44 46v158M53 65h24M53 71h18" stroke="#686662"/></g><g><rect x="103" y="18" width="63" height="193" fill="#343333"/><path d="M111 26v178M119 47h30M119 53h23" stroke="#cdcbc5"/><circle cx="134" cy="119" r="14" stroke="#aaa6a0"/><path d="M125 119h18M134 110v18" stroke="#aaa6a0"/></g><g transform="rotate(11 190 205)"><rect x="174" y="54" width="58" height="157" fill="#f9f8f5" stroke="#383735" stroke-width="1.5"/><path d="M182 60v144M190 78h27M190 84h21M190 168h27" stroke="#8d8984"/></g></svg></div>'
 body=f'<main class="wrap"><section class="hero"><div><span class="eyebrow">A SMALL LIBRARY FOR YOURSELF</span><h1>答えのない日にも、<br>開ける本がある。</h1><p>今の悩みから、今の気持ちに合う3冊を。<br>ひとりで抱える日にも、本を選ぶ時間を。</p><a href="#find" class="cta">悩みから本を探す <span>↓</span></a></div>{motif}</section><section class="section" id="find"><span class="eyebrow">FIND YOUR THREE</span><h2>今、どんなことで悩んでいますか。</h2><p class="lead">具体的な悩みと、読書の目的から絞り込めます。</p><div class="finder"><p class="field-label">悩みを検索</p><input id="keyword" class="search" type="search" aria-label="悩みや本の名前" placeholder="例：自分に自信がない、仕事を辞めたい"><p class="field-label" style="margin-top:20px">カテゴリー</p>{cat_html}<div id="subcategories" hidden><p class="field-label">もっと絞り込む</p><div class="chips" id="subchips"></div></div><p class="field-label">どうしたいですか？</p>{goal_buttons("data-goal-filter")}</div><div class="results-head"><span id="result-count">{len(themes)}テーマ</span><span>{len(books)}冊を紹介</span></div><div class="list">{"".join(entries)}</div><p class="none" id="empty" hidden>条件に合うテーマはまだありません。</p><div class="pagination" hidden id="pagination"><button id="prev" class="chip">← 前へ</button><span id="page-label"></span><button id="next" class="chip">次へ →</button></div></section></main>'
 save('index.html',shell('今の悩みから本を探す',body,path=''))
-save('about.html',shell('このサイトについて','<main class="detail"><h1>その悩みに、3冊。</h1><p>同じ悩みでも、状況を変えたい日、自分の気持ちを整理したい日、少し休みたい日があります。その時々の目的に合わせ、3冊ずつ本を紹介するサイトです。</p><p>本は解決を約束するものではありません。紹介文は書誌と出版社の内容紹介をもとに選書の視点を記します。危険を感じたり、生活に支障があるときは、身近な人や専門家、公的な相談先に相談してください。</p><p>掲載テーマは、書誌・書影の条件を確認しながら順次増やします。書影は出版社の本紹介用途の条件に従い、加工せず掲載しています。</p></main>',path='about.html'))
+save('about.html',shell('このサイトについて','<main class="detail"><h1>その悩みに、3冊。</h1><p>同じ悩みでも、状況を変えたい日、自分の気持ちを整理したい日、少し休みたい日があります。その時々の目的に合わせ、3冊ずつ本を紹介するサイトです。</p><p>本は解決を約束するものではありません。紹介文は書誌と出版社の内容紹介をもとに選書の視点を記します。危険を感じたり、生活に支障があるときは、身近な人や専門家、公的な相談先に相談してください。</p><p>掲載テーマは、書誌・書影の条件を確認しながら順次増やします。書影は出版社の本紹介用途の条件に従い、加工せず掲載しています。</p><p>Amazonリンクはアソシエイトリンクです。選書は紹介料と切り離して行い、書影は本の紹介にのみ使用しています。</p></main>',path='about.html'))
 items=[]
 for k,b in books.items():
  c=b['cover'];f=c.get('file')
@@ -63,7 +80,7 @@ for k,b in books.items():
  cover=f'<img src="../../assets/covers/{e(f)}" alt="{e(b["title"])}の書影">' if f and (OUT/'assets/covers'/f).exists() else '<span class="noimg">書影確認中</span>'
  meta=b.get('metadata',{})
  data=' / '.join(str(meta[a])+('ページ' if a=='pages' else '') for a in ('format','pages','published') if meta.get(a))
- body=f'<main class="detail"><a class="back" href="../index.html">← 本の一覧</a><div class="book-focus"><div class="cover">{cover}</div><div><p class="eyebrow">{e(c["publisher"])}</p><h1>{e(b["title"])}</h1><p>{e(b["author"])}</p><p class="author">{e(data)}</p><p class="credit">{e(c["credit"])}</p><a class="cta" href="{e(b["url"])}" target="_blank" rel="noopener noreferrer">出版社で詳細を見る ↗</a></div></div><section class="section"><h2>この本を選んだ悩み</h2><div class="list">{"".join(related)}</div></section></main>'
+ body=f'<main class="detail"><a class="back" href="../index.html">← 本の一覧</a><div class="book-focus"><div class="cover">{cover}</div><div><p class="eyebrow">{e(c["publisher"])}</p><h1>{e(b["title"])}</h1><p>{e(b["author"])}</p><p class="author">{e(data)}</p><p class="credit">{e(c["credit"])}</p>{affiliate_notice()}<div class="purchase-links">{amazon_link(b,"amazon-link")}<a class="publisher-link" href="{e(b["url"])}" target="_blank" rel="noopener noreferrer">出版社で詳細を見る ↗</a></div></div></div><section class="section"><h2>この本を選んだ悩み</h2><div class="list">{"".join(related)}</div></section></main>'
  save(f'books/{k}/index.html',shell(b['title']+' | 本の詳細',body,'../../',f'books/{k}/',b['title']+'を紹介している悩みから、関連する選書を探せます。'))
  save_path='books/index.html'
 save(save_path,shell('本の一覧',f'<main class="wrap section"><span class="eyebrow">BOOKS</span><h2>本の一覧</h2><p class="lead">{len(books)}冊を掲載。気になった本からも悩みを探せます。</p><div class="book-index">{"".join(items)}</div></main>','../','books/'))

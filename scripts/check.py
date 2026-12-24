@@ -27,7 +27,7 @@ print('OK',len(c),'候補',len(s),'選書案',len(b),'冊',sum(len(x['goals'])*3
 if (p/'docs').exists():
  from html.parser import HTMLParser
  import hashlib
- from urllib.parse import urlparse,unquote
+ from urllib.parse import urlparse,unquote,parse_qs
  import xml.etree.ElementTree as ET
  pub=json.loads((p/'data/publication.json').read_text())
  mapping={t['id']:t for t in s}
@@ -42,12 +42,21 @@ if (p/'docs').exists():
   expected.add(cover['file']);f=docs/'assets/covers'/cover['file'];assert hashlib.sha256(f.read_bytes()).hexdigest()==cover['sha256']
  assert {a.name for a in (docs/'assets/covers').iterdir()}==expected
  class Parser(HTMLParser):
-  def __init__(self):super().__init__();self.links=[]
+  def __init__(self):super().__init__();self.links=[];self.amazon=[]
   def handle_starttag(self,tag,attrs):
    self.links.extend(v for k,v in attrs if k in ['href','src'] and v)
+   a=dict(attrs);u=urlparse(a.get('href',''))
+   if tag=='a' and u.netloc=='www.amazon.co.jp':
+    assert u.scheme=='https' and parse_qs(u.query).get('tag')==['ytkg04-22'],a
+    assert {'sponsored','noopener','noreferrer'}<=set(a.get('rel','').split()) and a.get('target')=='_blank',a
+    assert u.path.startswith('/dp/') or (u.path=='/s' and parse_qs(u.query).get('i')==['digital-text']),a
+    self.amazon.append(a)
+ affiliate_count=0
  for f in docs.rglob('*.html'):
   content=f.read_text();assert 'プレビュー' not in content and 'noindex' not in content
-  ps=Parser();ps.feed(content)
+  ps=Parser();ps.feed(content);affiliate_count+=len(ps.amazon)
+  assert 'Amazonのアソシエイトとして' in content
+  if ps.amazon:assert 'Amazonリンク経由の購入により、紹介料を受け取る場合があります。' in content
   for url in ps.links:
    u=urlparse(url)
    if u.scheme or u.netloc or not u.path: continue
@@ -56,4 +65,6 @@ if (p/'docs').exists():
    assert target.is_file(),(str(f),url)
  urls=ET.parse(docs/'sitemap.xml').getroot()
  assert len(urls)==len(list(docs.rglob('*.html')))
+ assert affiliate_count >= len(used),affiliate_count
+ print('AFFILIATE OK',affiliate_count,'links; disclosure and sponsorship verified')
  print('PRODUCTION OK',len(ids),'themes',len(used),'books',len(urls),'pages',sum(len(r['goals']) for r in pub),'goal sets')

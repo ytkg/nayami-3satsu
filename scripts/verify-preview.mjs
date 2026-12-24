@@ -36,4 +36,19 @@ await cmd('Page.navigate',{url:'file://'+d+'/'+folder+'/index.html'});await paus
 assert.ok(await evaljs('document.documentElement.scrollWidth<=1280'));
 fs.writeFileSync(d+'/desktop.png',Buffer.from((await cmd('Page.captureScreenshot',{format:'png'})).data,'base64'));
 if(folder==='docs'){await cmd('Emulation.setDeviceMetricsOverride',{width:390,height:844,deviceScaleFactor:2,mobile:true});await cmd('Page.navigate',{url:'file://'+d+'/'+folder+'/themes/n037-02/index.html'});await pause(500);assert.deepEqual(await evaljs('[...document.querySelectorAll("[data-goal-tab]")].map(x=>x.dataset.goalTab)'),['understand','rest']);assert.equal(await evaljs('document.querySelector(".goal-panel:not([hidden])").querySelectorAll(".book").length'),3);await cmd('Page.navigate',{url:'file://'+d+'/'+folder+'/books/index.html'});await pause(500);assert.equal(await evaljs('document.querySelectorAll(".book-tile").length'),bookCount);assert.equal(await evaljs('document.documentElement.scrollWidth'),390)}
+if(folder==='docs'){
+  for (const width of [390,1280]){
+    await cmd('Emulation.setDeviceMetricsOverride',{width,height:844,deviceScaleFactor:1,mobile:width===390});
+    await cmd('Page.navigate',{url:'file://'+d+'/'+folder+'/books/c-own-work/index.html'});await pause(600);
+    assert.ok(await evaljs('document.documentElement.scrollWidth')<=width);
+    assert.equal(await evaljs('document.querySelector(".amazon-link").href'),"https://www.amazon.co.jp/dp/4480425578?tag=ytkg04-22");
+    assert.ok(await evaljs('document.querySelector(".affiliate-notice").getBoundingClientRect().height>0'));
+    fs.writeFileSync(d+'/affiliate-book-'+width+'.png',Buffer.from((await cmd('Page.captureScreenshot',{format:'png'})).data,'base64'));
+    await cmd('Page.navigate',{url:'file://'+d+'/'+folder+'/themes/n010-01/index.html'});await pause(500);
+    assert.ok(await evaljs('document.documentElement.scrollWidth')<=width);
+    assert.equal(await evaljs('document.querySelector(".goal-panel:not([hidden])").querySelectorAll(".amazon-link").length'),3);
+    await evaljs('document.querySelector(".book").scrollIntoView({block:"start",behavior:"instant"})');await pause(300);
+    fs.writeFileSync(d+'/affiliate-theme-'+width+'.png',Buffer.from((await cmd('Page.captureScreenshot',{format:'png'})).data,'base64'));
+  }
+}
 console.log('mobile/desktop layout, category count, search, goal filters, detail tabs and book list OK');ws.close();
