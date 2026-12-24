@@ -36,8 +36,8 @@ cat_html='<div class="chips">'+''.join(f'<button class="chip" data-category-filt
 entries=[]
 for t in themes:
  path=f'themes/{t["id"]}/index.html'
- search=' '.join([t['title'],t['category'],t['subcategory']]+[books[x['book']]['title'] for items in t['goals'].values() for x in items])
- entries.append(f'<a class="theme-card" href="{path}" data-href="{path}" data-category="{e(t["category"])}" data-subcategory="{e(t["subcategory"])}" data-goals="{" ".join(t["goals"])}" data-search="{e(search)}"><small>{e(t["category"])} / {e(t["subcategory"])}</small><h3>{e(t["title"])}</h3><span class="arrow"><span>{len(t["goals"])}つの読書の目的から</span><span>読む →</span></span></a>')
+ search=' '.join([t['title'],t['category'],t['subcategory'],{'n010-01':'仕事を辞めたい 転職したい 退職','n007-01':'仕事の失敗 ミスを忘れたい','n015-02':'創作 自信','n045-01':'考えすぎ 不安','n078-03':'貯金 家計管理','n079-01':'買いすぎ 無駄遣い','n091-01':'積読 本を読めない'}.get(t['id'],'')]+[books[x['book']]['title']+' '+books[x['book']]['author'] for items in t['goals'].values() for x in items])
+ entries.append(f'<a class="theme-card" href="{path}" data-href="{path}" data-category="{e(t["category"])}" data-subcategory="{e(t["subcategory"])}" data-goals="{" ".join(t["goals"])}" data-search="{e(search)}"><small>{e(t["category"])} / {e(t["subcategory"])}</small><h3>{e(t["title"])}</h3><span class="arrow"><span>{e(GOALS[next(iter(t["goals"]))][0]) if len(t["goals"])==1 else str(len(t["goals"]))+"つの読書の目的から"}</span><span>読む →</span></span></a>')
  panels=[]
  for goal,items in t['goals'].items():
   cards=[]
