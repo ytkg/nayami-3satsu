@@ -3,6 +3,8 @@ p=pathlib.Path(__file__).resolve().parents[1]
 c=json.loads((p/'data/theme-candidates.json').read_text())
 s=json.loads((p/'data/selections.json').read_text())
 b=json.loads((p/'data/books.json').read_text())
+introductions=json.loads((p/'data/book-introductions.json').read_text())
+assert all(k in b and isinstance(v,str) and v.strip() and v.endswith('。') for k,v in introductions.items())
 assert len({x['id'] for x in c})==len(c)
 assert len({x['title'] for x in c})==len(c)
 lookup={x['id']:x for x in c}
@@ -90,6 +92,8 @@ if (p/'docs').exists():
    assert schema['name']==book['title'] and schema['creditText']==book['author'],rel
    assert schema['publisher']['name']==book['cover']['publisher'],rel
    assert schema['isbn']==meta['isbn'].replace('-','') and schema['numberOfPages']==meta['pages'],rel
+   if k in introductions:
+    assert schema['description']==introductions[k] and f'<p class="book-description">{html.escape(introductions[k])}</p>' in content,rel
    assert html.escape(meta['isbn']) in content and book['url'] in content,rel
   elif len(parts)==3 and parts[0]=='themes':
    k=parts[1];theme=mapping[k]
@@ -103,9 +107,10 @@ if (p/'docs').exists():
     assert group['@type']=='ItemList' and group['numberOfItems']==len(group['itemListElement'])==3,rel
     for i,(item,selection) in enumerate(zip(group['itemListElement'],theme['goals'][g]),1):
      bookid=selection['book']
-     assert item['position']==i and item['description']==selection['reason'],rel
+     text=introductions.get(bookid,'')+selection['reason']
+     assert item['position']==i and item['description']==text,rel
      assert item['item']['name']==b[bookid]['title'] and item['item']['url']==urljoin(base,f'books/{bookid}/'),rel
-     assert html.escape(selection['reason']) in content,rel
+     assert f'<p class="book-introduction">{html.escape(text)}</p>' in content,rel
   else:assert not ps.schemas,rel
   footer=content.split('<footer class="footer">',1)[1].split('</footer>',1)[0]
   assert '<nav class="footer-sisters" aria-label="姉妹サイト">' in footer,rel
@@ -137,4 +142,5 @@ if (p/'docs').exists():
  print('AIO OK: robots.txt, canonicals, sitemap, visible ISBNs and selection JSON-LD aligned')
  assert affiliate_count >= len(used),affiliate_count
  print('AFFILIATE OK',affiliate_count,'links; disclosure and sponsorship verified')
+ print('INTRODUCTIONS',len(set(introductions)&used),'/',len(used),'books',sum(x['book'] in introductions for r in pub for g in r['goals'] for x in mapping[r['id']]['goals'][g]),'/' ,sum(len(r['goals'])*3 for r in pub),'selections')
  print('PRODUCTION OK',len(ids),'themes',len(used),'books',len(urls),'pages',sum(len(r['goals']) for r in pub),'goal sets')

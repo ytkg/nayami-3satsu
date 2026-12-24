@@ -3,6 +3,10 @@ import json,html,shutil,sys,hashlib,re
 from urllib.parse import urljoin,urlencode,urlsplit
 ROOT=Path(__file__).resolve().parents[1]; PUBLISH='--publish' in sys.argv; OUT=ROOT/('docs' if PUBLISH else 'preview'); BASE='https://nayami.3satsu.com/'
 books=json.loads((ROOT/'data/books.json').read_text()); themes=json.loads((ROOT/'data/selections.json').read_text())
+introductions=json.loads((ROOT/'data/book-introductions.json').read_text())
+def selection_text(x):
+ intro=introductions.get(x['book'],'')
+ return intro+x['reason']
 GOALS={'change':('状況を変えたい','行動のヒントを見つける'),'understand':('気持ちを整理したい','考え方や見方を広げる'),'rest':('少し休みたい','物語や日々の言葉にふれる')}
 e=html.escape
 AFFILIATE_TAG='ytkg04-22'
@@ -39,10 +43,11 @@ def book_schema(k,b):
  author=b['author'].removesuffix(' 著')
  if not re.search(r'[／/・]|訳|編|監|原作|絵|編集|著',author):
   d['author']=author
+ if k in introductions:d['description']=introductions[k]
  if re.fullmatch(r'\d{4}-\d{2}-\d{2}',meta['published']):d['datePublished']=meta['published']
  return d
 def theme_schema(t,path):
- return {'@context':'https://schema.org','@type':'CollectionPage','name':t['title'],'url':urljoin(BASE,path.removesuffix('index.html')),'mainEntity':[{'@type':'ItemList','name':GOALS[g][0]+'ときの3冊','numberOfItems':len(items),'itemListElement':[{'@type':'ListItem','position':i,'description':x['reason'],'item':{'@type':'Book','@id':book_url(x['book'])+'#book','url':book_url(x['book']),'name':books[x['book']]['title']}} for i,x in enumerate(items,1)]} for g,items in t['goals'].items()]}
+ return {'@context':'https://schema.org','@type':'CollectionPage','name':t['title'],'url':urljoin(BASE,path.removesuffix('index.html')),'mainEntity':[{'@type':'ItemList','name':GOALS[g][0]+'ときの3冊','numberOfItems':len(items),'itemListElement':[{'@type':'ListItem','position':i,'description':selection_text(x),'item':{'@type':'Book','@id':book_url(x['book'])+'#book','url':book_url(x['book']),'name':books[x['book']]['title']}} for i,x in enumerate(items,1)]} for g,items in t['goals'].items()]}
 def shell(title,body,prefix='',path='',description='日々の悩みから、今の気持ちに合う3冊を探す選書サイト。',schema=None):
  path=path[:-10] if path.endswith('index.html') else path
  seo=f'<meta name="description" content="{e(description)}"><link rel="canonical" href="{e(urljoin(BASE,path))}">' if PUBLISH else '<meta name="robots" content="noindex,nofollow">'
@@ -73,7 +78,7 @@ for t in themes:
   cards=[]
   for x in items:
    b=books[x["book"]]; c=b['cover'];file=c.get('file'); cover=f'<img src="../../assets/covers/{e(file)}" alt="{e(b["title"])}の書影">' if file and (ROOT/'assets/covers'/file).exists() else '<span class="noimg">書影確認中</span>'
-   cards.append(f'<article class="book"><div class="cover">{cover}</div><h3><a href="../../books/{e(x["book"])}/index.html">{e(b["title"])}</a></h3><p class="author">{e(b["author"])} / {e(c["publisher"])}</p><p>{e(x["reason"])}</p><div class="credit">{e(c["credit"])}</div><div class="purchase-links"><span>{amazon_link(b,"amazon-link")}</span><a class="publisher-link" href="{e(b["url"])}" target="_blank" rel="noopener noreferrer">出版社で詳細を見る ↗</a></div></article>')
+   cards.append(f'<article class="book"><div class="cover">{cover}</div><h3><a href="../../books/{e(x["book"])}/index.html">{e(b["title"])}</a></h3><p class="author">{e(b["author"])} / {e(c["publisher"])}</p><p class="book-introduction">{e(selection_text(x))}</p><div class="credit">{e(c["credit"])}</div><div class="purchase-links"><span>{amazon_link(b,"amazon-link")}</span><a class="publisher-link" href="{e(b["url"])}" target="_blank" rel="noopener noreferrer">出版社で詳細を見る ↗</a></div></article>')
   panels.append(f'<section class="goal-panel" data-goal-panel="{goal}"><h2>{GOALS[goal][0]}ときの3冊</h2><div class="book-grid">{"".join(cards)}</div></section>')
  body=f'<main class="detail"><a class="back" href="../../index.html#find">← 悩みを探す</a><p class="eyebrow">{e(t["category"])} / {e(t["subcategory"])}</p><h1>{e(t["title"])}</h1><p class="intro">今、この悩みとどう向き合いたいですか。</p>{goal_buttons("data-goal-tab",next(iter(t["goals"])),t["goals"])}{affiliate_notice()}{"".join(panels)}</main>'
  first_goal, first_items=next(iter(t['goals'].items()))
@@ -96,7 +101,8 @@ for k,b in books.items():
  meta=b.get('metadata',{})
  data=' / '.join(str(meta[a])+('ページ' if a=='pages' else '') for a in ('format','pages','published') if meta.get(a))
  isbn=f'<p class="author">ISBN：{e(meta["isbn"])}</p>' if meta.get('isbn') else ''
- body=f'<main class="detail"><a class="back" href="../index.html">← 本の一覧</a><div class="book-focus"><div class="cover">{cover}</div><div><p class="eyebrow">{e(c["publisher"])}</p><h1>{e(b["title"])}</h1><p>{e(b["author"])}</p><p class="author">{e(data)}</p>{isbn}<p class="credit">{e(c["credit"])}</p>{affiliate_notice()}<div class="purchase-links">{amazon_link(b,"amazon-link")}<a class="publisher-link" href="{e(b["url"])}" target="_blank" rel="noopener noreferrer">出版社で詳細を見る ↗</a></div></div></div><section class="section"><h2>この本を選んだ悩み</h2><div class="list">{"".join(related)}</div></section></main>'
+ book_intro=f'<p class="book-description">{e(introductions[k])}</p>' if k in introductions else ''
+ body=f'<main class="detail"><a class="back" href="../index.html">← 本の一覧</a><div class="book-focus"><div class="cover">{cover}</div><div><p class="eyebrow">{e(c["publisher"])}</p><h1>{e(b["title"])}</h1><p>{e(b["author"])}</p><p class="author">{e(data)}</p>{isbn}<p class="credit">{e(c["credit"])}</p>{affiliate_notice()}<div class="purchase-links">{amazon_link(b,"amazon-link")}<a class="publisher-link" href="{e(b["url"])}" target="_blank" rel="noopener noreferrer">出版社で詳細を見る ↗</a></div></div></div>{book_intro}<section class="section"><h2>この本を選んだ悩み</h2><div class="list">{"".join(related)}</div></section></main>'
  save(f'books/{k}/index.html',shell(b['title']+' | 本の詳細',body,'../../',f'books/{k}/',b['title']+'（'+b['author']+'、'+c['publisher']+'）。書誌情報と、この本を紹介している悩み・読書の目的を確認できます。',book_schema(k,b)))
  save_path='books/index.html'
 save(save_path,shell('本の一覧',f'<main class="wrap section"><span class="eyebrow">BOOKS</span><h2>本の一覧</h2><p class="lead">{len(books)}冊を掲載。気になった本からも悩みを探せます。</p><div class="book-index">{"".join(items)}</div></main>','../','books/'))

@@ -17,3 +17,6 @@ html.mast-scroll{scroll-padding-top:var(--mast-height,4rem)}
 .mast-scroll .mast{position:sticky;top:0;z-index:1;background:var(--paper);transform:translate3d(0,0,0);transition:transform .18s ease-out}
 .mast-scroll .mast.is-tucked:not(:focus-within){transform:translate3d(0,-100%,0);pointer-events:none}
 @media(prefers-reduced-motion:reduce){.mast-scroll .mast{transition:none}}
+
+.book-description{font-size:15px;line-height:1.85;margin:24px 0 0;max-width:720px}.book .book-introduction{overflow-wrap:anywhere}@media(max-width:760px){.book .book-introduction{font-size:13px;line-height:1.75}.book-description{font-size:14px;margin-top:20px}}
+@media(max-width:760px){.book .cover{grid-row:1/span 2}.book h3{align-self:end}.book .author{align-self:start}.book .book-introduction,.book .credit,.book .purchase-links{grid-column:1/-1}.book .book-introduction{margin:3px 0}}
