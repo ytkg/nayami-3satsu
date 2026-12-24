@@ -17,6 +17,16 @@ fs.writeFileSync(d+'/mobile.png',Buffer.from((await cmd('Page.captureScreenshot'
 assert.equal(await evaljs('document.querySelector("[data-category-filter=\\\"仕事・キャリア\\\"]").click();document.querySelector("#result-count").textContent'),work+'テーマ');
 assert.equal(await evaljs('document.querySelector("#keyword").value="仕事を辞めたい";document.querySelector("#keyword").dispatchEvent(new Event("input"));document.querySelector("#result-count").textContent'),'1テーマ');
 assert.equal(await evaljs('document.querySelector("[data-goal-filter=rest]").click();document.querySelector(".theme-card:not([hidden])").href.endsWith("?goal=rest")'),true);
+// Alias and selected-purpose regression checks against the browser matcher.
+const setQuery=async value=>await evaljs(`document.querySelector("#keyword").value=${JSON.stringify(value)};document.querySelector("#keyword").dispatchEvent(new Event("input"));[...document.querySelectorAll(".theme-card:not([hidden])")].map(c=>c.dataset.href)`);
+await evaljs('document.querySelector("[data-goal-filter=rest]").click();document.querySelectorAll("[data-category-filter]")[0].click()');
+for(const [query,target] of [['会社を辞めたい','n010-01'],['会社 辞めたい','n010-01'],['退職するか迷う','n010-01'],['職場に馴染めない','n005-02'],['仕事で失敗した','n007-01'],['完璧にできないなら始められない','n044-01'],['本を買って満足','n091-01'],['読書が続かない','n091-02']]){
+ const matches=await setQuery(query);
+ assert.ok(matches.includes('themes/'+target+'/index.html'),query+': '+matches.join(','));
+}
+assert.equal((await setQuery('存在しない悩みxyz999999')).length,0);
+await setQuery('会社 辞めたい');
+assert.equal(await evaljs('document.querySelector("[data-goal-filter=rest]").click();document.querySelector(".theme-card:not([hidden])").href.endsWith("?goal=rest")'),true);
 await cmd('Page.navigate',{url:'file://'+d+'/'+folder+'/themes/n010-01/index.html?goal=rest'});await pause(700);
 assert.deepEqual(await evaljs('({w:innerWidth,d:document.documentElement.scrollWidth,num:document.querySelector(".goal-panel:not([hidden])").querySelectorAll(".book").length,goal:document.querySelector(".goal-panel:not([hidden])").dataset.goalPanel})'),{w:390,d:390,num:3,goal:'rest'});
 await evaljs('document.querySelector("[data-goal-tab=change]").click()');await pause(100);

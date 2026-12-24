@@ -12,6 +12,8 @@ for x in s:
  assert all(x[k]==lookup[x['id']][k] for k in ['title','category','subcategory'])
  assert set(x['goals'])<= {'change','understand','rest'}
  assert x['goals']
+ aliases=x.get('aliases',[])
+ assert isinstance(aliases,list) and all(isinstance(a,str) and a.strip() for a in aliases) and len(aliases)==len(set(aliases)),x['id']
  within=[]
  for items in x['goals'].values():
   assert len(items)==3
