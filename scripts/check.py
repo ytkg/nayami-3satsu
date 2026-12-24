@@ -1,4 +1,4 @@
-import json,pathlib,collections
+import json,pathlib,collections,re
 p=pathlib.Path(__file__).resolve().parents[1]
 c=json.loads((p/'data/theme-candidates.json').read_text())
 s=json.loads((p/'data/selections.json').read_text())
@@ -23,6 +23,13 @@ for x in s:
  assert len(within)==len(set(within)),x['id']
 assert used==set(b)
 assert all(x['cover']['credit'] and x['url'].startswith('https://') and x['cover']['review_status'] for x in b.values())
+for k,book in b.items():
+ cover=book['cover']
+ imprint=re.search(r'（([^（）]+)刊）$',cover['credit'])
+ if imprint:
+  publisher={'新潮新書':'新潮社','新潮文庫':'新潮社'}.get(imprint.group(1),imprint.group(1))
+  assert publisher==cover['publisher'],(k,publisher,cover['publisher'])
+
 print('OK',len(c),'候補',len(s),'選書案',len(b),'冊',sum(len(x['goals'])*3 for x in s),'延べ冊数')
 if (p/'docs').exists():
  from html.parser import HTMLParser
