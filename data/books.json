@@ -7890,5 +7890,464 @@
       "published": "2024-08-29",
       "pages": 160
     }
+  },
+  "isbn-9784480066947": {
+    "title": "１８分集中法 ——時間の「質」を高める",
+    "author": "菅野仁",
+    "url": "https://www.chikumashobo.co.jp/product/9784480066947/",
+    "amazon": "https://www.amazon.co.jp/dp/4480066942",
+    "cover": {
+      "credit": "菅野仁『１８分集中法 ——時間の「質」を高める』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480066947.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480066947.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480066947/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途",
+      "sha256": "a5d726bfc8adff10d1a869b34d415624f8c071c90f539e66130210c50370586e",
+      "width": 738,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "978-4-480-06694-7",
+      "format": "新書判",
+      "published": "2012-12-05",
+      "pages": 192
+    }
+  },
+  "isbn-9784480685230": {
+    "title": "もっと学びたい！と大人になって思ったら",
+    "author": "伊藤賀一",
+    "url": "https://www.chikumashobo.co.jp/product/9784480685230/",
+    "amazon": "https://www.amazon.co.jp/dp/4480685235",
+    "cover": {
+      "credit": "伊藤賀一『もっと学びたい！と大人になって思ったら』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480685230.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480685230.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480685230/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途",
+      "sha256": "ffca5227312398abc199ef23d67a2dbf04e98c4b3ed50139000f27b6cafaac56",
+      "width": 735,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "978-4-480-68523-0",
+      "format": "新書判",
+      "published": "2025-05-07",
+      "pages": 208
+    }
+  },
+  "isbn-9784480068361": {
+    "title": "４０代からのお金の教科書",
+    "author": "栗本大介",
+    "url": "https://www.chikumashobo.co.jp/product/9784480068361/",
+    "amazon": "https://www.amazon.co.jp/dp/4480068368",
+    "cover": {
+      "credit": "栗本大介『４０代からのお金の教科書』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480068361.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480068361.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480068361/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途",
+      "sha256": "af739af2bf09cf91455fa79c3ebf101b86aba6cf5314aef90d2673292d2ef929",
+      "width": 735,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "978-4-480-06836-1",
+      "format": "新書判",
+      "published": "2015-06-08",
+      "pages": 256
+    }
+  },
+  "isbn-9784480066336": {
+    "title": "高校生にもわかる「お金」の話",
+    "author": "内藤忍",
+    "url": "https://www.chikumashobo.co.jp/product/9784480066336/",
+    "amazon": "https://www.amazon.co.jp/dp/4480066330",
+    "cover": {
+      "credit": "内藤忍『高校生にもわかる「お金」の話』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480066336.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480066336.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480066336/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途",
+      "sha256": "f1265ac36b0114da157e4586e75c2466a567f45738e4a029d943ffa9cab6f171",
+      "width": 735,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "978-4-480-06633-6",
+      "format": "新書判",
+      "published": "2011-10-05",
+      "pages": 208
+    }
+  },
+  "isbn-9784480071606": {
+    "title": "思考を鍛えるメモ力",
+    "author": "齋藤孝",
+    "url": "https://www.chikumashobo.co.jp/product/9784480071606/",
+    "amazon": "https://www.amazon.co.jp/dp/4480071601",
+    "cover": {
+      "credit": "齋藤孝『思考を鍛えるメモ力』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480071606.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480071606.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480071606/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途",
+      "sha256": "1727b909660ea33a542538312b3bf3ac1fba7dcca9829d552f985c20a1058c64",
+      "width": 735,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "978-4-480-07160-6",
+      "format": "新書判",
+      "published": "2018-07-05",
+      "pages": 224
+    }
+  },
+  "isbn-9784480878854": {
+    "title": "中くらいの幸せはお金で買える",
+    "author": "藤原和博",
+    "url": "https://www.chikumashobo.co.jp/product/9784480878854/",
+    "amazon": "https://www.amazon.co.jp/dp/4480878858",
+    "cover": {
+      "credit": "藤原和博『中くらいの幸せはお金で買える』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480878854.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480878854.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480878854/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途",
+      "sha256": "482ba16b18f5011c8a32e75ac8309ac1e066db4cc4db9003cb11146228755d3e",
+      "width": 836,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "978-4-480-87885-4",
+      "format": "四六判",
+      "published": "2015-06-25",
+      "pages": 240
+    }
+  },
+  "isbn-9784480077790": {
+    "title": "ＡＩ狂騒時代の勝ち筋キャリア ——２０４０年までどう働くか",
+    "author": "海老原嗣生",
+    "url": "https://www.chikumashobo.co.jp/product/9784480077790/",
+    "amazon": "https://www.amazon.co.jp/dp/4480077790",
+    "cover": {
+      "credit": "海老原嗣生『ＡＩ狂騒時代の勝ち筋キャリア ——２０４０年までどう働くか』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480077790.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480077790.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480077790/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途",
+      "sha256": "c9c145c9409a86ce15dd70556717b2bf5e676e378b52424dfba5ff8e59c5ec7d",
+      "width": 735,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "978-4-480-07779-0",
+      "format": "新書判",
+      "published": "2026-12-08",
+      "pages": 208
+    }
+  },
+  "isbn-9784480689771": {
+    "title": "あなたのキャリアのつくり方 ——ＮＰＯを手がかりに",
+    "author": "浦坂純子",
+    "url": "https://www.chikumashobo.co.jp/product/9784480689771/",
+    "amazon": "https://www.amazon.co.jp/dp/448068977X",
+    "cover": {
+      "credit": "浦坂純子『あなたのキャリアのつくり方 ——ＮＰＯを手がかりに』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480689771.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480689771.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480689771/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途",
+      "sha256": "88f368b996b97dd6fd2d7478e662c9a314e48143ebc2f0636d689d688e764a4d",
+      "width": 735,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "978-4-480-68977-1",
+      "format": "新書判",
+      "published": "2017-02-06",
+      "pages": 208
+    }
+  },
+  "isbn-9784480069016": {
+    "title": "やってはいけない！ 職場の作法 ——コミュニケーション・マナーから考える",
+    "author": "高城幸司",
+    "url": "https://www.chikumashobo.co.jp/product/9784480069016/",
+    "amazon": "https://www.amazon.co.jp/dp/4480069011",
+    "cover": {
+      "credit": "高城幸司『やってはいけない！ 職場の作法 ——コミュニケーション・マナーから考える』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480069016.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480069016.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480069016/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途",
+      "sha256": "bc92dfb842555734d0f99809dba4b78d286491435b2cfd5144c7067aac1d0885",
+      "width": 735,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "978-4-480-06901-6",
+      "format": "新書判",
+      "published": "2016-07-05",
+      "pages": 192
+    }
+  },
+  "isbn-9784480018359": {
+    "title": "聞書 戦前の暮らし方 ——「９０歳」の証言集",
+    "author": "古川柳蔵／三橋正枝",
+    "url": "https://www.chikumashobo.co.jp/product/9784480018359/",
+    "amazon": "https://www.amazon.co.jp/dp/4480018352",
+    "cover": {
+      "credit": "古川柳蔵／三橋正枝『聞書 戦前の暮らし方 ——「９０歳」の証言集』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480018359.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480018359.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480018359/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途",
+      "sha256": "3ddc0514e5fe139ddf4a56b8a1db06faca122cd1debcf0bda01500b616bce85f",
+      "width": 830,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "978-4-480-01835-9",
+      "format": "四六判",
+      "published": "2026-01-15",
+      "pages": 400
+    }
+  },
+  "isbn-9784480432636": {
+    "title": "よみがえれ！老朽家屋",
+    "author": "井形慶子",
+    "url": "https://www.chikumashobo.co.jp/product/9784480432636/",
+    "amazon": "https://www.amazon.co.jp/dp/4480432639",
+    "cover": {
+      "credit": "井形慶子『よみがえれ！老朽家屋』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480432636.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480432636.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480432636/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途",
+      "sha256": "f3e76d121c036eb869676460a2d07fd70201abb4fbffb8db0b5beae2624a29df",
+      "width": 852,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "978-4-480-43263-6",
+      "format": "文庫判",
+      "published": "2015-05-08",
+      "pages": 296
+    }
+  },
+  "isbn-9784480069764": {
+    "title": "仕事人生のリセットボタン ——転機のレッスン",
+    "author": "為末大／中原淳",
+    "url": "https://www.chikumashobo.co.jp/product/9784480069764/",
+    "amazon": "https://www.amazon.co.jp/dp/4480069763",
+    "cover": {
+      "credit": "為末大／中原淳『仕事人生のリセットボタン ——転機のレッスン』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480069764.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480069764.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480069764/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途",
+      "sha256": "9c9dc2af0089f00777e1e79771c7758551cb4959ef3f4942a8f55ab826456a52",
+      "width": 735,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "978-4-480-06976-4",
+      "format": "新書判",
+      "published": "2017-07-05",
+      "pages": 256
+    }
+  },
+  "isbn-9784480878991": {
+    "title": "本日晴天 お片づけ",
+    "author": "伊藤まさこ",
+    "url": "https://www.chikumashobo.co.jp/product/9784480878991/",
+    "amazon": "https://www.amazon.co.jp/dp/4480878998",
+    "cover": {
+      "credit": "伊藤まさこ『本日晴天 お片づけ』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480878991.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480878991.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480878991/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途",
+      "sha256": "f94606394944c907409d76c7ab1f1534acbc5af160a6aa9b6b124082471b4b9d",
+      "width": 841,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "978-4-480-87899-1",
+      "format": "Ａ５判",
+      "published": "2018-04-19",
+      "pages": 160
+    }
+  },
+  "isbn-9784480437051": {
+    "title": "普段着の住宅術",
+    "author": "中村好文",
+    "url": "https://www.chikumashobo.co.jp/product/9784480437051/",
+    "amazon": "https://www.amazon.co.jp/dp/4480437053",
+    "cover": {
+      "credit": "中村好文『普段着の住宅術』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480437051.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480437051.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480437051/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途",
+      "sha256": "c841decb9bb6f40145fa2f10be9163cef17e25bddac98c40c063d9aaf0151020",
+      "width": 852,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "978-4-480-43705-1",
+      "format": "文庫判",
+      "published": "2020-12-10",
+      "pages": 304
+    }
+  },
+  "isbn-9784480077622": {
+    "title": "「組織が変わる」には何が必要か ——個人・職場・企業の学習の可能性",
+    "author": "安藤史江",
+    "url": "https://www.chikumashobo.co.jp/product/9784480077622/",
+    "amazon": "https://www.amazon.co.jp/dp/4480077626",
+    "cover": {
+      "credit": "安藤史江『「組織が変わる」には何が必要か ——個人・職場・企業の学習の可能性』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480077622.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480077622.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480077622/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途",
+      "sha256": "e8b39cb18527c2f461aae3238f97d31fb408305333e81cac515f5eed68746f9e",
+      "width": 735,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "978-4-480-07762-2",
+      "format": "新書判",
+      "published": "2026-09-08",
+      "pages": 320
+    }
+  },
+  "isbn-9784480688989": {
+    "title": "「働く」ために必要なこと ——就労不安定にならないために",
+    "author": "品川裕香",
+    "url": "https://www.chikumashobo.co.jp/product/9784480688989/",
+    "amazon": "https://www.amazon.co.jp/dp/4480688986",
+    "cover": {
+      "credit": "品川裕香『「働く」ために必要なこと ——就労不安定にならないために』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480688989.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480688989.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480688989/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途",
+      "sha256": "6daab559480a0d83bdd57409ec16cdff449c3a53ce0ad23835bbc260e13ce64d",
+      "width": 738,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "978-4-480-68898-9",
+      "format": "新書判",
+      "published": "2013-05-07",
+      "pages": 208
+    }
+  },
+  "isbn-9784480066251": {
+    "title": "お買い物の経済心理学 ——何が買い手を動かすのか",
+    "author": "徳田賢二",
+    "url": "https://www.chikumashobo.co.jp/product/9784480066251/",
+    "amazon": "https://www.amazon.co.jp/dp/448006625X",
+    "cover": {
+      "credit": "徳田賢二『お買い物の経済心理学 ——何が買い手を動かすのか』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480066251.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480066251.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480066251/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途",
+      "sha256": "eab6e53e4b4b94714e01b1e72700165217b017f933fabe1fed5ff2435e027bb4",
+      "width": 735,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "978-4-480-06625-1",
+      "format": "新書判",
+      "published": "2011-09-05",
+      "pages": 256
+    }
   }
 }
