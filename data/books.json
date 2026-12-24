@@ -8349,5 +8349,734 @@
       "published": "2011-09-05",
       "pages": 256
     }
+  },
+  "isbn-9784480067951": {
+    "title": "反論が苦手な人の議論トレーニング",
+    "author": "吉岡友治",
+    "url": "https://www.chikumashobo.co.jp/product/9784480067951/",
+    "amazon": "https://www.amazon.co.jp/dp/4480067957",
+    "cover": {
+      "credit": "吉岡友治『反論が苦手な人の議論トレーニング』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480067951.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480067951.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480067951/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途",
+      "sha256": "84b0f8d71e69d84cbeb0210886dbf8752d85a00dd039dac309919f4c3da8c503",
+      "width": 735,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "978-4-480-06795-1",
+      "format": "新書判",
+      "published": "2014-09-08",
+      "pages": 272
+    }
+  },
+  "isbn-9784480097422": {
+    "title": "議論入門 ——負けないための５つの技術",
+    "author": "香西秀信",
+    "url": "https://www.chikumashobo.co.jp/product/9784480097422/",
+    "amazon": "https://www.amazon.co.jp/dp/4480097422",
+    "cover": {
+      "credit": "香西秀信『議論入門 ——負けないための５つの技術』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480097422.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480097422.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480097422/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途",
+      "sha256": "c25637ce399ee65ad7b5c6db992bc8a1924973decd5d9aae3d10069a64549372",
+      "width": 852,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "978-4-480-09742-2",
+      "format": "文庫判",
+      "published": "2016-08-08",
+      "pages": 256
+    }
+  },
+  "isbn-9784480077066": {
+    "title": "倫理思考トレーニング",
+    "author": "伊勢田哲治",
+    "url": "https://www.chikumashobo.co.jp/product/9784480077066/",
+    "amazon": "https://www.amazon.co.jp/dp/4480077065",
+    "cover": {
+      "credit": "伊勢田哲治『倫理思考トレーニング』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480077066.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480077066.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480077066/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途",
+      "sha256": "625d295c49243a35b94e7dc7b14d4864e38edd12bd3dded250562a030ffa0286",
+      "width": 735,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "978-4-480-07706-6",
+      "format": "新書判",
+      "published": "2025-09-09",
+      "pages": 448
+    }
+  },
+  "isbn-9784480421951": {
+    "title": "質問力 ——話し上手はここがちがう",
+    "author": "齋藤孝",
+    "url": "https://www.chikumashobo.co.jp/product/9784480421951/",
+    "amazon": "https://www.amazon.co.jp/dp/4480421955",
+    "cover": {
+      "credit": "齋藤孝『質問力 ——話し上手はここがちがう』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480421951.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480421951.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480421951/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途",
+      "sha256": "07e8c11d26d3dfba45579854d3a9a1fbda48c06361660fb0c405e384da897ebc",
+      "width": 852,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "978-4-480-42195-1",
+      "format": "文庫判",
+      "published": "2006-03-08",
+      "pages": 240
+    }
+  },
+  "isbn-9784480063694": {
+    "title": "わかりあう対話１０のルール",
+    "author": "福澤一吉",
+    "url": "https://www.chikumashobo.co.jp/product/9784480063694/",
+    "amazon": "https://www.amazon.co.jp/dp/4480063692",
+    "cover": {
+      "credit": "福澤一吉『わかりあう対話１０のルール』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480063694.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/extra/9784480063694.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480063694/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途",
+      "sha256": "09059a8f7282b2249a351aae2129103404a2a22a150c090c1600a1c8b424e3e0",
+      "width": 194,
+      "height": 318
+    },
+    "metadata": {
+      "isbn": "978-4-480-06369-4",
+      "format": "新書判",
+      "published": "2007-06-05",
+      "pages": 208
+    }
+  },
+  "isbn-9784480689245": {
+    "title": "友だちは永遠じゃない ——社会学でつながりを考える",
+    "author": "森真一",
+    "url": "https://www.chikumashobo.co.jp/product/9784480689245/",
+    "amazon": "https://www.amazon.co.jp/dp/4480689249",
+    "cover": {
+      "credit": "森真一『友だちは永遠じゃない ——社会学でつながりを考える』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480689245.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480689245.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480689245/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途",
+      "sha256": "c97df2bab3a51804aee55e8e7ea390f76af1b1588b39daa473262c09267c4168",
+      "width": 735,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "978-4-480-68924-5",
+      "format": "新書判",
+      "published": "2014-11-05",
+      "pages": 176
+    }
+  },
+  "isbn-9784480064165": {
+    "title": "友だち地獄 ——「空気を読む」世代のサバイバル",
+    "author": "土井隆義",
+    "url": "https://www.chikumashobo.co.jp/product/9784480064165/",
+    "amazon": "https://www.amazon.co.jp/dp/4480064168",
+    "cover": {
+      "credit": "土井隆義『友だち地獄 ——「空気を読む」世代のサバイバル』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480064165.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480064165.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480064165/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途",
+      "sha256": "993b4f70ce8fb30f6e97c6b79a3e6fd0ae5d2c0e9eb283f9c7519fa06aefc765",
+      "width": 735,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "978-4-480-06416-5",
+      "format": "新書判",
+      "published": "2008-03-05",
+      "pages": 240
+    }
+  },
+  "isbn-9784480423092": {
+    "title": "友だちは無駄である",
+    "author": "佐野洋子",
+    "url": "https://www.chikumashobo.co.jp/product/9784480423092/",
+    "amazon": "https://www.amazon.co.jp/dp/4480423095",
+    "cover": {
+      "credit": "佐野洋子『友だちは無駄である』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480423092.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480423092.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480423092/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途",
+      "sha256": "73f897ea7919a939ff751f6c02209e79fa5f204b21b205a1b9aa5c35df2b60fd",
+      "width": 852,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "978-4-480-42309-2",
+      "format": "文庫判",
+      "published": "2007-02-07",
+      "pages": 224
+    }
+  },
+  "isbn-9784480440747": {
+    "title": "精選日本随筆選集 孤独",
+    "author": "宮崎智之",
+    "url": "https://www.chikumashobo.co.jp/product/9784480440747/",
+    "amazon": "https://www.amazon.co.jp/dp/4480440747",
+    "cover": {
+      "credit": "宮崎智之『精選日本随筆選集 孤独』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480440747.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480440747.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480440747/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途",
+      "sha256": "49f25f66102e963d451e0bd727095aced691d3a52794ce1f303ed09de7fea8a7",
+      "width": 852,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "978-4-480-44074-7",
+      "format": "文庫判",
+      "published": "2025-11-10",
+      "pages": 336
+    }
+  },
+  "isbn-9784480062031": {
+    "title": "「ただ一人」生きる思想 ——ヨーロッパ思想の源流から",
+    "author": "八木雄二",
+    "url": "https://www.chikumashobo.co.jp/product/9784480062031/",
+    "amazon": "https://www.amazon.co.jp/dp/4480062033",
+    "cover": {
+      "credit": "八木雄二『「ただ一人」生きる思想 ——ヨーロッパ思想の源流から』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480062031.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/extra/9784480062031.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480062031/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途",
+      "sha256": "edf771f612bda40e0eaa98703ee58e3110135abdfd5660d7c6c886937066070d",
+      "width": 318,
+      "height": 508
+    },
+    "metadata": {
+      "isbn": "978-4-480-06203-1",
+      "format": "新書判",
+      "published": "2004-11-08",
+      "pages": 208
+    }
+  },
+  "isbn-9784480076748": {
+    "title": "なぜ人は自分を責めてしまうのか",
+    "author": "信田さよ子",
+    "url": "https://www.chikumashobo.co.jp/product/9784480076748/",
+    "amazon": "https://www.amazon.co.jp/dp/4480076743",
+    "cover": {
+      "credit": "信田さよ子『なぜ人は自分を責めてしまうのか』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480076748.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480076748.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480076748/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途",
+      "sha256": "66555d964e45f5835ab934f112df68c41a57b1a8d4fc372a1240f1734e92260c",
+      "width": 735,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "978-4-480-07674-8",
+      "format": "新書判",
+      "published": "2025-03-06",
+      "pages": 224
+    }
+  },
+  "isbn-9784480864772": {
+    "title": "自分自身にやさしくすれば悩みの出口が見えてくる ——マインドフルネスと心理療法ＡＣＴで人生のどん底からはい上がる",
+    "author": "ラス・ハリス／岩下慶一",
+    "url": "https://www.chikumashobo.co.jp/product/9784480864772/",
+    "amazon": "https://www.amazon.co.jp/dp/4480864776",
+    "cover": {
+      "credit": "ラス・ハリス／岩下慶一『自分自身にやさしくすれば悩みの出口が見えてくる ——マインドフルネスと心理療法ＡＣＴで人生のどん底からはい上がる』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480864772.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480864772.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480864772/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途",
+      "sha256": "31ed495795a4f26ee45303b596d9f9148f152de819f55aa9a09506ba176c0a23",
+      "width": 830,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "978-4-480-86477-2",
+      "format": "四六判",
+      "published": "2021-11-30",
+      "pages": 288
+    }
+  },
+  "isbn-9784480843326": {
+    "title": "そんなの無理だと思っている人の ＬＥＶＥＬ ＵＰ ——神経科学・行動心理学から脳の癖を知り「やれる自分」に生まれ変わる指南書",
+    "author": "ロブ・ダイアル／岩下慶一",
+    "url": "https://www.chikumashobo.co.jp/product/9784480843326/",
+    "amazon": "https://www.amazon.co.jp/dp/4480843329",
+    "cover": {
+      "credit": "ロブ・ダイアル／岩下慶一『そんなの無理だと思っている人の ＬＥＶＥＬ ＵＰ ——神経科学・行動心理学から脳の癖を知り「やれる自分」に生まれ変わる指南書』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480843326.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480843326.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480843326/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途",
+      "sha256": "65ba80f40ab2c673e82c22cc0988bd0fcb310f9c2d4a4e550fe05c2971df2649",
+      "width": 829,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "978-4-480-84332-6",
+      "format": "四六判",
+      "published": "2025-02-27",
+      "pages": 256
+    }
+  },
+  "isbn-9784480251596": {
+    "title": "あなただけの物語のために ——どうすれば自分を信頼できる？",
+    "author": "あさのあつこ",
+    "url": "https://www.chikumashobo.co.jp/product/9784480251596/",
+    "amazon": "https://www.amazon.co.jp/dp/4480251596",
+    "cover": {
+      "credit": "あさのあつこ『あなただけの物語のために ——どうすれば自分を信頼できる？』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480251596.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480251596.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480251596/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途",
+      "sha256": "1c14122d499e183956ab00d19082806a21c7f8f9410d905491febd98114dfed7",
+      "width": 804,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "978-4-480-25159-6",
+      "format": "四六変判",
+      "published": "2025-01-06",
+      "pages": 112
+    }
+  },
+  "isbn-9784480843180": {
+    "title": "相手は変えられない ならば自分が変わればいい ——マインドフルネスと心理療法ＡＣＴでひらく人間関係",
+    "author": "ラス・ハリス／岩下慶一",
+    "url": "https://www.chikumashobo.co.jp/product/9784480843180/",
+    "amazon": "https://www.amazon.co.jp/dp/4480843183",
+    "cover": {
+      "credit": "ラス・ハリス／岩下慶一『相手は変えられない ならば自分が変わればいい ——マインドフルネスと心理療法ＡＣＴでひらく人間関係』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480843180.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480843180.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480843180/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途",
+      "sha256": "529bed577c7dd360cf7c9af216f5d177f090c85d7d743880229501cb0cb30dc8",
+      "width": 830,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "978-4-480-84318-0",
+      "format": "四六判",
+      "published": "2019-05-24",
+      "pages": 288
+    }
+  },
+  "isbn-9784480068699": {
+    "title": "家族幻想 ——「ひきこもり」から問う",
+    "author": "杉山春",
+    "url": "https://www.chikumashobo.co.jp/product/9784480068699/",
+    "amazon": "https://www.amazon.co.jp/dp/4480068694",
+    "cover": {
+      "credit": "杉山春『家族幻想 ——「ひきこもり」から問う』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480068699.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480068699.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480068699/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途",
+      "sha256": "a3bf6b5736b43868643e0ce47bd9fe64e9eb71eee17433af390ad847a200021e",
+      "width": 735,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "978-4-480-06869-9",
+      "format": "新書判",
+      "published": "2016-01-06",
+      "pages": 240
+    }
+  },
+  "isbn-9784480435514": {
+    "title": "新版 ダメな議論",
+    "author": "飯田泰之",
+    "url": "https://www.chikumashobo.co.jp/product/9784480435514/",
+    "amazon": "https://www.amazon.co.jp/dp/4480435514",
+    "cover": {
+      "credit": "飯田泰之『新版 ダメな議論』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480435514.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480435514.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480435514/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途",
+      "sha256": "9bf14dc044c837370e865037c3dc44d9ac13173ca973ef3f85c45fdf57f7b55d",
+      "width": 852,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "978-4-480-43551-4",
+      "format": "文庫判",
+      "published": "2018-11-08",
+      "pages": 240
+    }
+  },
+  "isbn-9784480684820": {
+    "title": "人生のレールを外れる衝動のみつけかた",
+    "author": "谷川嘉浩",
+    "url": "https://www.chikumashobo.co.jp/product/9784480684820/",
+    "amazon": "https://www.amazon.co.jp/dp/4480684824",
+    "cover": {
+      "credit": "谷川嘉浩『人生のレールを外れる衝動のみつけかた』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480684820.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480684820.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480684820/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途",
+      "sha256": "c44b6fb4d70c7c9afaeb94c53ed3b24c68ea148df417f073e8f73ced757458a8",
+      "width": 735,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "978-4-480-68482-0",
+      "format": "新書判",
+      "published": "2024-04-08",
+      "pages": 256
+    }
+  },
+  "isbn-9784480685605": {
+    "title": "人生は逆算できるのか",
+    "author": "勅使川原真衣",
+    "url": "https://www.chikumashobo.co.jp/product/9784480685605/",
+    "amazon": "https://www.amazon.co.jp/dp/448068560X",
+    "cover": {
+      "credit": "勅使川原真衣『人生は逆算できるのか』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480685605.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480685605.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480685605/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途",
+      "sha256": "f587e53da85a0f89a2864bd8bfcabf913f0bafdcdb18a16871bea56fa1f14f77",
+      "width": 735,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "978-4-480-68560-5",
+      "format": "新書判",
+      "published": "2026-08-04",
+      "pages": 256
+    }
+  },
+  "isbn-9784480063762": {
+    "title": "ストレスに負けない生活 ——心・身体・脳のセルフケア",
+    "author": "熊野宏昭",
+    "url": "https://www.chikumashobo.co.jp/product/9784480063762/",
+    "amazon": "https://www.amazon.co.jp/dp/4480063765",
+    "cover": {
+      "credit": "熊野宏昭『ストレスに負けない生活 ——心・身体・脳のセルフケア』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480063762.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480063762.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480063762/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途",
+      "sha256": "c0f87093e5ca262271bf4b13002b535394093cb1521e6732e1b54497a0af7c71",
+      "width": 735,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "978-4-480-06376-2",
+      "format": "新書判",
+      "published": "2007-08-06",
+      "pages": 208
+    }
+  },
+  "isbn-9784480864673": {
+    "title": "母と娘はなぜ対立するのか ——女性をとりまく家族と社会",
+    "author": "阿古真理",
+    "url": "https://www.chikumashobo.co.jp/product/9784480864673/",
+    "amazon": "https://www.amazon.co.jp/dp/4480864679",
+    "cover": {
+      "credit": "阿古真理『母と娘はなぜ対立するのか ——女性をとりまく家族と社会』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480864673.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480864673.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480864673/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途",
+      "sha256": "ac8f45978a1ee2161731a45a9c815e6c86a689c583cb410ee0ae011635da224c",
+      "width": 829,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "978-4-480-86467-3",
+      "format": "四六判",
+      "published": "2019-09-17",
+      "pages": 256
+    }
+  },
+  "isbn-9784480427083": {
+    "title": "レトリックと詭弁 ——禁断の議論術講座",
+    "author": "香西秀信",
+    "url": "https://www.chikumashobo.co.jp/product/9784480427083/",
+    "amazon": "https://www.amazon.co.jp/dp/4480427082",
+    "cover": {
+      "credit": "香西秀信『レトリックと詭弁 ——禁断の議論術講座』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480427083.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480427083.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480427083/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途",
+      "sha256": "b030457a92ba47274e2a8bc68229e9085f6c884a518f9dbe4d1621ee69de34dc",
+      "width": 851,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "978-4-480-42708-3",
+      "format": "文庫判",
+      "published": "2010-05-10",
+      "pages": 224
+    }
+  },
+  "isbn-9784480685292": {
+    "title": "人生にコンセプトを",
+    "author": "澤田智洋",
+    "url": "https://www.chikumashobo.co.jp/product/9784480685292/",
+    "amazon": "https://www.amazon.co.jp/dp/4480685294",
+    "cover": {
+      "credit": "澤田智洋『人生にコンセプトを』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480685292.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480685292.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480685292/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途",
+      "sha256": "1231b05fe5e92e97c916d6f2803f0c03f7d46caed8118e3837383192e9e340df",
+      "width": 735,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "978-4-480-68529-2",
+      "format": "新書判",
+      "published": "2025-07-08",
+      "pages": 192
+    }
+  },
+  "isbn-9784480879240": {
+    "title": "自分を大切にできない時に読む本",
+    "author": "服部みれい／大原扁理",
+    "url": "https://www.chikumashobo.co.jp/product/9784480879240/",
+    "amazon": "https://www.amazon.co.jp/dp/4480879242",
+    "cover": {
+      "credit": "服部みれい／大原扁理『自分を大切にできない時に読む本』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480879240.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480879240.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480879240/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途",
+      "sha256": "957c9cd8a36c34393f17d1eda80d635f78c00eb3cd15a73a5f298c30237ea687",
+      "width": 829,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "978-4-480-87924-0",
+      "format": "四六判",
+      "published": "2026-06-08",
+      "pages": 288
+    }
+  },
+  "isbn-9784480684431": {
+    "title": "君たちが生き延びるために ——高校生との２２の対話",
+    "author": "天童荒太",
+    "url": "https://www.chikumashobo.co.jp/product/9784480684431/",
+    "amazon": "https://www.amazon.co.jp/dp/4480684433",
+    "cover": {
+      "credit": "天童荒太『君たちが生き延びるために ——高校生との２２の対話』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480684431.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480684431.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480684431/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途",
+      "sha256": "51701a1a7f8352f2ca29d958c8873e6f813aba8f9b923b83b2cb727816e5b51f",
+      "width": 735,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "978-4-480-68443-1",
+      "format": "新書判",
+      "published": "2022-12-06",
+      "pages": 224
+    }
+  },
+  "isbn-9784480075253": {
+    "title": "親は選べないが人生は選べる",
+    "author": "高橋和巳",
+    "url": "https://www.chikumashobo.co.jp/product/9784480075253/",
+    "amazon": "https://www.amazon.co.jp/dp/4480075259",
+    "cover": {
+      "credit": "高橋和巳『親は選べないが人生は選べる』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480075253.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480075253.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480075253/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途",
+      "sha256": "4856cb23f93ceec69ad933d559b71604df00c895407f35926a05fe7653d3b3db",
+      "width": 735,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "978-4-480-07525-3",
+      "format": "新書判",
+      "published": "2022-12-06",
+      "pages": 224
+    }
+  },
+  "isbn-9784480512864": {
+    "title": "日常性の解剖学 ——知と会話",
+    "author": "Ｈ・ガーフィンケル／Ｇ・サーサス／Ｈ・サックス／Ｅ・シェグロフ／北澤裕／西阪仰",
+    "url": "https://www.chikumashobo.co.jp/product/9784480512864/",
+    "amazon": "https://www.amazon.co.jp/dp/4480512861",
+    "cover": {
+      "credit": "Ｈ・ガーフィンケル／Ｇ・サーサス／Ｈ・サックス／Ｅ・シェグロフ／北澤裕／西阪仰『日常性の解剖学 ——知と会話』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480512864.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480512864.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480512864/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途",
+      "sha256": "19cf458e063a1ef755f5d5268d6cdb58be9244e626514c4220d9907a4b8b6e63",
+      "width": 852,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "978-4-480-51286-4",
+      "format": "文庫判",
+      "published": "2025-01-09",
+      "pages": 400
+    }
   }
 }
