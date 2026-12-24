@@ -103,7 +103,21 @@ if (p/'docs').exists():
      assert item['item']['name']==b[bookid]['title'] and item['item']['url']==urljoin(base,f'books/{bookid}/'),rel
      assert html.escape(selection['reason']) in content,rel
   else:assert not ps.schemas,rel
-  assert 'Amazonのアソシエイトとして' in content
+  footer=content.split('<footer class="footer">',1)[1].split('</footer>',1)[0]
+  assert '<nav class="footer-sisters" aria-label="姉妹サイト">' in footer,rel
+  assert re.findall(r'<a href="([^"]+)">その(?:問い|子)に、3冊。</a>',footer)==['https://3satsu.com/','https://ehon.3satsu.com/'],rel
+  prefix='../'*(len(parts)-1)
+  assert f'<script src="{prefix}assets/mast-scroll.js"></script>' in content,rel
+  assert f'href="{prefix}index.html">その悩みに、3冊。</a>' in footer,rel
+  assert f'href="{prefix}about.html">このサイトについて</a>' in footer,rel
+  assert '専門的な相談や治療を代替するものではありません。' in footer,rel
+  assert 'Amazonのアソシエイトとして、「その悩みに、3冊。」は適格販売により収入を得ています。' in footer,rel
+  if rel=='about.html':
+   main=content.split('<main class="wrap about">',1)[1].split('</main>',1)[0]
+   assert '<h1>このサイトについて</h1>' in main,rel
+   assert re.findall(r'<h2>(.*?)</h2>',main)==['選書について','書誌・書影について','アフィリエイトについて','姉妹サイト'],rel
+   assert '公的な相談先に相談してください。' in main,rel
+   assert all(url in main for url in ['https://3satsu.com/','https://ehon.3satsu.com/']),rel
   if ps.amazon:assert 'Amazonリンク経由の購入により、紹介料を受け取る場合があります。' in content
   for url in ps.links:
    u=urlparse(url)
