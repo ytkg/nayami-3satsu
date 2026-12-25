@@ -13425,5 +13425,599 @@
       "published": "2026-05-08",
       "pages": 384
     }
+  },
+  "isbn-9784480684745": {
+    "title": "「叱らない」が子どもを苦しめる",
+    "author": "藪下遊／高坂康雅",
+    "url": "https://www.chikumashobo.co.jp/product/9784480684745/",
+    "amazon": "https://www.amazon.co.jp/dp/4480684743",
+    "cover": {
+      "credit": "藪下遊／高坂康雅『「叱らない」が子どもを苦しめる』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480684745.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480684745.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480684745/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-25",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途",
+      "sha256": "b600e5f828d23bdc920ab1ceed4a29491d6dd9882ef906da93a55b1f933ad535",
+      "width": 735,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "978-4-480-68474-5",
+      "format": "新書判",
+      "published": "2024-02-06",
+      "pages": 288
+    }
+  },
+  "isbn-9784480437013": {
+    "title": "母のレシピノートから",
+    "author": "伊藤まさこ",
+    "url": "https://www.chikumashobo.co.jp/product/9784480437013/",
+    "amazon": "https://www.amazon.co.jp/dp/4480437010",
+    "cover": {
+      "credit": "伊藤まさこ『母のレシピノートから』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480437013.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480437013.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480437013/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-25",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途",
+      "sha256": "3769583c12b538eb7a4ab237282b668734ddae129a222f3cf5f23638e5c3b78e",
+      "width": 851,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "978-4-480-43701-3",
+      "format": "文庫判",
+      "published": "2020-10-08",
+      "pages": 192
+    }
+  },
+  "isbn-9784480439109": {
+    "title": "結婚とわたし",
+    "author": "山内マリコ",
+    "url": "https://www.chikumashobo.co.jp/product/9784480439109/",
+    "amazon": "https://www.amazon.co.jp/dp/4480439102",
+    "cover": {
+      "credit": "山内マリコ『結婚とわたし』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480439109.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480439109.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480439109/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-25",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途",
+      "sha256": "cf5de133cf8cbdb433b192fc1e97d0c46fa6a1963717f807f72b14fe5185f7ae",
+      "width": 852,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "978-4-480-43910-9",
+      "format": "文庫判",
+      "published": "2024-02-08",
+      "pages": 352
+    }
+  },
+  "isbn-9784480430496": {
+    "title": "コーヒーと恋愛",
+    "author": "獅子文六",
+    "url": "https://www.chikumashobo.co.jp/product/9784480430496/",
+    "amazon": "https://www.amazon.co.jp/dp/4480430490",
+    "cover": {
+      "credit": "獅子文六『コーヒーと恋愛』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480430496.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480430496.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480430496/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-25",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途",
+      "sha256": "12c54629603cea833c1286e570c4cbee9889867ab032e99fbff7870885ef4973",
+      "width": 839,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "978-4-480-43049-6",
+      "format": "文庫判",
+      "published": "2013-04-10",
+      "pages": 400
+    }
+  },
+  "isbn-9784480439260": {
+    "title": "高峰秀子 夫婦の流儀 完全版",
+    "author": "高峰秀子／松山善三／斎藤明美",
+    "url": "https://www.chikumashobo.co.jp/product/9784480439260/",
+    "amazon": "https://www.amazon.co.jp/dp/4480439269",
+    "cover": {
+      "credit": "高峰秀子／松山善三／斎藤明美『高峰秀子 夫婦の流儀 完全版』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480439260.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480439260.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480439260/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-25",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途",
+      "sha256": "6499171b555c79b76b0fcd4a9ab8443843ec2170dd2adb903039d58b8fbd4e38",
+      "width": 852,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "978-4-480-43926-0",
+      "format": "文庫判",
+      "published": "2024-01-11",
+      "pages": 224
+    }
+  },
+  "isbn-9784480434777": {
+    "title": "家庭の事情",
+    "author": "源氏鶏太",
+    "url": "https://www.chikumashobo.co.jp/product/9784480434777/",
+    "amazon": "https://www.amazon.co.jp/dp/4480434771",
+    "cover": {
+      "credit": "源氏鶏太『家庭の事情』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480434777.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480434777.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480434777/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-25",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途",
+      "sha256": "0c45f82a1c0e1033aa02f9aa3a6d6840ef518102b7e7da44be6cae09643e2a33",
+      "width": 852,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "978-4-480-43477-7",
+      "format": "文庫判",
+      "published": "2017-11-08",
+      "pages": 384
+    }
+  },
+  "isbn-9784480435170": {
+    "title": "父と私 恋愛のようなもの",
+    "author": "森茉莉／早川茉莉",
+    "url": "https://www.chikumashobo.co.jp/product/9784480435170/",
+    "amazon": "https://www.amazon.co.jp/dp/4480435174",
+    "cover": {
+      "credit": "森茉莉／早川茉莉『父と私 恋愛のようなもの』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480435170.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480435170.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480435170/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-25",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途",
+      "sha256": "58fa5de123548ca076c1b18b87ce0d942b6c819025adafe875faca2c7d1b7fe8",
+      "width": 852,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "978-4-480-43517-0",
+      "format": "文庫判",
+      "published": "2018-05-09",
+      "pages": 320
+    }
+  },
+  "isbn-9784480805003": {
+    "title": "睦家四姉妹図",
+    "author": "藤谷治",
+    "url": "https://www.chikumashobo.co.jp/product/9784480805003/",
+    "amazon": "https://www.amazon.co.jp/dp/4480805001",
+    "cover": {
+      "credit": "藤谷治『睦家四姉妹図』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480805003.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480805003.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480805003/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-25",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途",
+      "sha256": "86552a2b68c84c1071dcde9a4613f1723adfa0191b640f2839202d8c111b76ef",
+      "width": 830,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "978-4-480-80500-3",
+      "format": "四六判",
+      "published": "2021-01-28",
+      "pages": 264
+    }
+  },
+  "isbn-9784480068859": {
+    "title": "家庭という学校",
+    "author": "外山滋比古",
+    "url": "https://www.chikumashobo.co.jp/product/9784480068859/",
+    "amazon": "https://www.amazon.co.jp/dp/4480068856",
+    "cover": {
+      "credit": "外山滋比古『家庭という学校』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480068859.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480068859.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480068859/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-25",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途",
+      "sha256": "e56a4f5502d94898ef730b4275fc371ec3bde70f4dc0b9743b2771d5f088a498",
+      "width": 735,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "978-4-480-06885-9",
+      "format": "新書判",
+      "published": "2016-04-05",
+      "pages": 192
+    }
+  },
+  "isbn-9784480804792": {
+    "title": "この春、とうに死んでるあなたを探して",
+    "author": "榎田ユウリ",
+    "url": "https://www.chikumashobo.co.jp/product/9784480804792/",
+    "amazon": "https://www.amazon.co.jp/dp/448080479X",
+    "cover": {
+      "credit": "榎田ユウリ『この春、とうに死んでるあなたを探して』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480804792.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480804792.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480804792/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-25",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途",
+      "sha256": "73214e4f5d8ae76e9f421ee19391c48035018f8b958b439605b7d89132a2b636",
+      "width": 830,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "978-4-480-80479-2",
+      "format": "四六判",
+      "published": "2018-03-27",
+      "pages": 304
+    }
+  },
+  "isbn-9784480837233": {
+    "title": "オールド台湾食卓記 ——祖母、母、私の行きつけの店",
+    "author": "洪愛珠／新井一二三",
+    "url": "https://www.chikumashobo.co.jp/product/9784480837233/",
+    "amazon": "https://www.amazon.co.jp/dp/448083723X",
+    "cover": {
+      "credit": "洪愛珠／新井一二三『オールド台湾食卓記 ——祖母、母、私の行きつけの店』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480837233.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480837233.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480837233/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-25",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途",
+      "sha256": "971aa79aeb69d87755326601f85857bee1b319b8da24095a9f01ddebb6bdb441",
+      "width": 829,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "978-4-480-83723-3",
+      "format": "四六判",
+      "published": "2022-10-26",
+      "pages": 320
+    }
+  },
+  "isbn-9784480512451": {
+    "title": "時間と死 ——不在と無のあいだで",
+    "author": "中島義道",
+    "url": "https://www.chikumashobo.co.jp/product/9784480512451/",
+    "amazon": "https://www.amazon.co.jp/dp/4480512454",
+    "cover": {
+      "credit": "中島義道『時間と死 ——不在と無のあいだで』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480512451.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480512451.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480512451/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-25",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途",
+      "sha256": "e0218fa8024d1814193676c8ea13d98d7bbd4ce80fb3a08391cd7eda86bde870",
+      "width": 852,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "978-4-480-51245-1",
+      "format": "文庫判",
+      "published": "2024-06-06",
+      "pages": 224
+    }
+  },
+  "isbn-9784480438164": {
+    "title": "傷を愛せるか 増補新版",
+    "author": "宮地尚子",
+    "url": "https://www.chikumashobo.co.jp/product/9784480438164/",
+    "amazon": "https://www.amazon.co.jp/dp/4480438165",
+    "cover": {
+      "credit": "宮地尚子『傷を愛せるか 増補新版』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480438164.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480438164.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480438164/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-25",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途",
+      "sha256": "99ead71d8331668beebab7747f26abffaa5fd425045477e88612fd1dde6d667c",
+      "width": 851,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "978-4-480-43816-4",
+      "format": "文庫判",
+      "published": "2022-09-08",
+      "pages": 256
+    }
+  },
+  "isbn-9784480878786": {
+    "title": "子育ては諭吉に学べ！",
+    "author": "齋藤孝",
+    "url": "https://www.chikumashobo.co.jp/product/9784480878786/",
+    "amazon": "https://www.amazon.co.jp/dp/4480878785",
+    "cover": {
+      "credit": "齋藤孝『子育ては諭吉に学べ！』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480878786.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480878786.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480878786/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-25",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途",
+      "sha256": "b87442d372d26c46c5c737da121512ab7fa5be01c33bf417654018d178bd5a38",
+      "width": 827,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "978-4-480-87878-6",
+      "format": "四六判",
+      "published": "2014-08-25",
+      "pages": 208
+    }
+  },
+  "isbn-9784480832245": {
+    "title": "君になってあげる",
+    "author": "チョ・ナムジュ／すんみ／小山内園子",
+    "url": "https://www.chikumashobo.co.jp/product/9784480832245/",
+    "amazon": "https://www.amazon.co.jp/dp/4480832246",
+    "cover": {
+      "credit": "チョ・ナムジュ／すんみ／小山内園子『君になってあげる』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480832245.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480832245.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480832245/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-25",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途",
+      "sha256": "7e2843a1f3aefa8494eb36b02b8f64c663bffab250caeb4d28cf31b7f91a0829",
+      "width": 829,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "978-4-480-83224-5",
+      "format": "四六判",
+      "published": "2026-11-02",
+      "pages": 208
+    }
+  },
+  "isbn-9784480095947": {
+    "title": "言葉をおぼえるしくみ ——母語から外国語まで",
+    "author": "今井むつみ／針生悦子",
+    "url": "https://www.chikumashobo.co.jp/product/9784480095947/",
+    "amazon": "https://www.amazon.co.jp/dp/4480095942",
+    "cover": {
+      "credit": "今井むつみ／針生悦子『言葉をおぼえるしくみ ——母語から外国語まで』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480095947.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480095947.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480095947/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-25",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途",
+      "sha256": "7bf9bbc52007eebd9a985f6fa7521bde141a3eca920a7e27e1a583b28ff3e310",
+      "width": 852,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "978-4-480-09594-7",
+      "format": "文庫判",
+      "published": "2014-02-06",
+      "pages": 416
+    }
+  },
+  "isbn-9784480439239": {
+    "title": "絵本とは何か",
+    "author": "松居直",
+    "url": "https://www.chikumashobo.co.jp/product/9784480439239/",
+    "amazon": "https://www.amazon.co.jp/dp/4480439234",
+    "cover": {
+      "credit": "松居直『絵本とは何か』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480439239.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480439239.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480439239/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-25",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途",
+      "sha256": "2c7e629cb75c5cdf53321e99141e34cf1d37a1e83753f520df84213af340dbea",
+      "width": 852,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "978-4-480-43923-9",
+      "format": "文庫判",
+      "published": "2023-12-07",
+      "pages": 416
+    }
+  },
+  "isbn-9784480074935": {
+    "title": "子どもに学ぶ言葉の認知科学",
+    "author": "広瀬友紀",
+    "url": "https://www.chikumashobo.co.jp/product/9784480074935/",
+    "amazon": "https://www.amazon.co.jp/dp/4480074937",
+    "cover": {
+      "credit": "広瀬友紀『子どもに学ぶ言葉の認知科学』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480074935.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480074935.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480074935/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-25",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途",
+      "sha256": "2364f74e041c4ca2d07e81a38ce98c910e694a31abe8a476328addd9ebe5a762",
+      "width": 735,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "978-4-480-07493-5",
+      "format": "新書判",
+      "published": "2022-07-05",
+      "pages": 240
+    }
+  },
+  "isbn-9784480815460": {
+    "title": "夫婦ってなんだ？",
+    "author": "トミヤマユキコ",
+    "url": "https://www.chikumashobo.co.jp/product/9784480815460/",
+    "amazon": "https://www.amazon.co.jp/dp/4480815465",
+    "cover": {
+      "credit": "トミヤマユキコ『夫婦ってなんだ？』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480815460.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480815460.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480815460/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-25",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途",
+      "sha256": "a432f0751576502d9c1a46d93ad10d1ac53fe830decedbdf9d0a6baa64e9637a",
+      "width": 830,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "978-4-480-81546-0",
+      "format": "四六判",
+      "published": "2019-03-22",
+      "pages": 240
+    }
+  },
+  "isbn-9784480441065": {
+    "title": "新版 空気の教育",
+    "author": "外山滋比古",
+    "url": "https://www.chikumashobo.co.jp/product/9784480441065/",
+    "amazon": "https://www.amazon.co.jp/dp/4480441069",
+    "cover": {
+      "credit": "外山滋比古『新版 空気の教育』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480441065.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480441065.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480441065/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-25",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途",
+      "sha256": "638970b2720f4d97c2cd31d4cb958359b2c047ad9a3cb42ecea602839ec66c9c",
+      "width": 852,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "978-4-480-44106-5",
+      "format": "文庫判",
+      "published": "2026-06-10",
+      "pages": 288
+    }
+  },
+  "isbn-9784480685520": {
+    "title": "「わたし」が死ぬということの哲学",
+    "author": "兼本浩祐",
+    "url": "https://www.chikumashobo.co.jp/product/9784480685520/",
+    "amazon": "https://www.amazon.co.jp/dp/4480685529",
+    "cover": {
+      "credit": "兼本浩祐『「わたし」が死ぬということの哲学』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480685520.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480685520.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480685520/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-25",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途",
+      "sha256": "e3458e4fd77f85e4bbbccb5e5dc56905ad67e27490da46249fda8da65df028fc",
+      "width": 735,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "978-4-480-68552-0",
+      "format": "新書判",
+      "published": "2026-04-07",
+      "pages": 256
+    }
+  },
+  "isbn-9784480075901": {
+    "title": "「家庭」の誕生 ——理想と現実の歴史を追う",
+    "author": "本多真隆",
+    "url": "https://www.chikumashobo.co.jp/product/9784480075901/",
+    "amazon": "https://www.amazon.co.jp/dp/4480075909",
+    "cover": {
+      "credit": "本多真隆『「家庭」の誕生 ——理想と現実の歴史を追う』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480075901.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480075901.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480075901/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-25",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途",
+      "sha256": "bec81c98a8fbafaef61f0e73651fa4446eec0abc93b2842c47433ca959590d77",
+      "width": 735,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "978-4-480-07590-1",
+      "format": "新書判",
+      "published": "2023-11-07",
+      "pages": 384
+    }
   }
 }
