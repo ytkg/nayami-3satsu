@@ -2961,5 +2961,71 @@
     "goals": [
       "change"
     ]
+  },
+  {
+    "id": "n093-08",
+    "goals": [
+      "rest"
+    ]
+  },
+  {
+    "id": "n015-07",
+    "goals": [
+      "change"
+    ]
+  },
+  {
+    "id": "n014-06",
+    "goals": [
+      "rest"
+    ]
+  },
+  {
+    "id": "n099-05",
+    "goals": [
+      "change"
+    ]
+  },
+  {
+    "id": "n012-03",
+    "goals": [
+      "change"
+    ]
+  },
+  {
+    "id": "n098-08",
+    "goals": [
+      "change"
+    ]
+  },
+  {
+    "id": "n074-03",
+    "goals": [
+      "understand"
+    ]
+  },
+  {
+    "id": "n096-05",
+    "goals": [
+      "understand"
+    ]
+  },
+  {
+    "id": "n080-07",
+    "goals": [
+      "understand"
+    ]
+  },
+  {
+    "id": "n094-08",
+    "goals": [
+      "understand"
+    ]
+  },
+  {
+    "id": "n095-07",
+    "goals": [
+      "understand"
+    ]
   }
 ]
