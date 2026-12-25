@@ -445,5 +445,341 @@
       "b-old-new-work",
       "e9784781624075"
     ]
+  },
+  "n010-03|understand": {
+    "before": [
+      "isbn-9784480685599",
+      "e9784781621388",
+      "c-own-work"
+    ],
+    "changes": [
+      {
+        "replaced": "e9784781621388",
+        "selected": "isbn-9784762830525",
+        "source": "https://www.hanmoto.com/bd/isbn/9784762830525",
+        "reason": "転職の回数を気にしているとき、複数の職場を経験することで自分の仕事や価値観がどう形づくられるか、具体的な経験談を通じて考えるために。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "isbn-9784480685599",
+      "isbn-9784762830525",
+      "c-own-work"
+    ]
+  },
+  "n074-09|understand": {
+    "before": [
+      "isbn-9784480684387",
+      "isbn-9784480684288",
+      "c-relating"
+    ],
+    "changes": [
+      {
+        "replaced": "c-relating",
+        "selected": "isbn-9784874988367",
+        "source": "https://www.hanmoto.com/bd/isbn/9784874988367",
+        "reason": "安定した進路を勧めたくなるとき、子どもが進路を通して何を選び取るのかという教育の目的を、親の側から見直すために。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "isbn-9784480684387",
+      "isbn-9784480684288",
+      "isbn-9784874988367"
+    ]
+  },
+  "n062-02|understand": {
+    "before": [
+      "isbn-9784480251572",
+      "isbn-9784480077363",
+      "e9784781621869"
+    ],
+    "changes": [
+      {
+        "replaced": "isbn-9784480077363",
+        "selected": "isbn-9784787235022",
+        "source": "https://www.hanmoto.com/bd/isbn/9784787235022",
+        "reason": "介護を人に頼むことが家族への愛情の不足だと感じるとき、ケアを家族だけで抱えない仕組みを他国の事例から考えるために。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "isbn-9784480251572",
+      "isbn-9784787235022",
+      "e9784781621869"
+    ]
+  },
+  "n081-01|change": {
+    "before": [
+      "minimal",
+      "pa-housework",
+      "ua-utensils"
+    ],
+    "changes": [
+      {
+        "replaced": "pa-housework",
+        "selected": "isbn-9784910512266",
+        "source": "https://www.hanmoto.com/bd/isbn/9784910512266",
+        "reason": "家全体を片づけようとすると途方に暮れるなら、ペン一本や引き出しの一角から、今使うものと使わないものを少しずつ選んでみたい人に。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "minimal",
+      "isbn-9784910512266",
+      "ua-utensils"
+    ]
+  },
+  "n092-10|understand": {
+    "before": [
+      "isbn-9784480685308",
+      "isbn-9784480685575",
+      "h681146"
+    ],
+    "changes": [
+      {
+        "replaced": "isbn-9784480685575",
+        "selected": "isbn-9784326653935",
+        "source": "https://www.hanmoto.com/bd/isbn/9784326653935",
+        "reason": "趣味の時間まで成長や効率のために使わなくてはと思うとき、日常そのものを自己改善の対象にする風潮を少し離れたところから見直すために。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "isbn-9784480685308",
+      "isbn-9784326653935",
+      "h681146"
+    ]
+  },
+  "n074-05|understand": {
+    "before": [
+      "isbn-9784480684271",
+      "pb50-many-reading",
+      "writing-reader"
+    ],
+    "changes": [
+      {
+        "replaced": "pb50-many-reading",
+        "selected": "isbn-9784787235404",
+        "source": "https://www.hanmoto.com/bd/isbn/9784787235404",
+        "reason": "本を読みなさいと言ってしまうとき、家庭や学校で子ども自身が本に出会うための環境をどう作るか、年齢別の事例を参考にするために。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "isbn-9784480684271",
+      "isbn-9784787235404",
+      "writing-reader"
+    ]
+  },
+  "n069-07|understand": {
+    "before": [
+      "c-teach",
+      "isbn-9784480684318",
+      "isbn-9784480684387"
+    ],
+    "changes": [
+      {
+        "replaced": "isbn-9784480684387",
+        "selected": "isbn-9784910024004",
+        "source": "https://www.hanmoto.com/bd/isbn/9784910024004",
+        "reason": "子どもが間違った答えを出すとつい訂正したくなるとき、本人の考えを聞き、正解が一つとは限らない対話を続ける大人の関わり方を知るために。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "c-teach",
+      "isbn-9784480684318",
+      "isbn-9784910024004"
+    ]
+  },
+  "n093-10|rest": {
+    "before": [
+      "s9784791635252",
+      "s9784791634460",
+      "s9784791632091"
+    ],
+    "changes": [
+      {
+        "replaced": "s9784791635252",
+        "selected": "isbn-9784817041227",
+        "source": "https://www.hanmoto.com/bd/isbn/9784817041227",
+        "reason": "気晴らしにスマホばかり見てしまう日に、筆を持つ姿勢や線の動きに意識を向け、手で文字を形にする静かな時間を楽しみたい人に。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "isbn-9784817041227",
+      "s9784791634460",
+      "s9784791632091"
+    ]
+  },
+  "n030-01|change": {
+    "before": [
+      "isbn-9784480684981",
+      "museum",
+      "pc-comfortable-travel"
+    ],
+    "changes": [
+      {
+        "replaced": "isbn-9784480684981",
+        "selected": "isbn-9784877232269",
+        "source": "https://www.hanmoto.com/bd/isbn/9784877232269",
+        "reason": "休日に予定がないと落ち込むとき、誰かの誘いを待つ代わりに、自分だけで楽しめることを小さな習慣として試してみたい人に。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "isbn-9784877232269",
+      "museum",
+      "pc-comfortable-travel"
+    ]
+  },
+  "n030-01|understand": {
+    "before": [
+      "isbn-9784480440488",
+      "isbn-9784480440747",
+      "friend"
+    ],
+    "changes": [
+      {
+        "replaced": "friend",
+        "selected": "isbn-9784877232153",
+        "source": "https://www.hanmoto.com/bd/isbn/9784877232153",
+        "reason": "予定の空いた休日を寂しいだけの時間と感じるとき、人と会わずに過ごす時間にも観察や思索を楽しむ豊かさがあると考えてみるために。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "isbn-9784480440488",
+      "isbn-9784480440747",
+      "isbn-9784877232153"
+    ]
+  },
+  "n094-01|understand": {
+    "before": [
+      "e9784781624549",
+      "e-life-map",
+      "ud-reflection"
+    ],
+    "changes": [
+      {
+        "replaced": "e-life-map",
+        "selected": "isbn-9784004312703",
+        "source": "https://www.hanmoto.com/bd/isbn/9784004312703",
+        "reason": "これといった夢や目標を持てない自分を責める前に、思いがけない経験や人との関わりが、新しい方向を見つける助けになるという視点を得るために。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "e9784781624549",
+      "isbn-9784004312703",
+      "ud-reflection"
+    ]
+  },
+  "n085-06|understand": {
+    "before": [
+      "isbn-9784480072863",
+      "isbn-9784480076694",
+      "isbn-9784480077394"
+    ],
+    "changes": [
+      {
+        "replaced": "isbn-9784480077394",
+        "selected": "isbn-9784594621018",
+        "source": "https://www.hanmoto.com/bd/isbn/9784594621018",
+        "reason": "特に一人で老後を迎えることに不安がある人が、住居費や親の介護、働き続けることを自分の生活に置き換えて考えるために。制度の細部は現行の公式情報も確認してください。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "isbn-9784480072863",
+      "isbn-9784480076694",
+      "isbn-9784594621018"
+    ]
+  },
+  "n017-04|understand": {
+    "before": [
+      "friend",
+      "kind-to-self",
+      "ud-less-life"
+    ],
+    "changes": [
+      {
+        "replaced": "kind-to-self",
+        "selected": "isbn-9784877233518",
+        "source": "https://www.hanmoto.com/bd/isbn/9784877233518",
+        "reason": "誘いを断ると嫌われるのではないかと不安なとき、相手の期待に応え続けることと、自分の都合も尊重することを分けて考えたい人に。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "friend",
+      "isbn-9784877233518",
+      "ud-less-life"
+    ]
+  },
+  "n091-02|understand": {
+    "before": [
+      "never",
+      "pb50-creative-reread",
+      "isbn-9784480684417"
+    ],
+    "changes": [
+      {
+        "replaced": "isbn-9784480684417",
+        "selected": "isbn-9784865592948",
+        "source": "https://www.hanmoto.com/bd/isbn/9784865592948",
+        "reason": "本を最後まで読み切ることばかり気になっているとき、読書は未知の世界に出会うことでもあるという考えから、途中で立ち止まる時間を見直すために。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "never",
+      "pb50-creative-reread",
+      "isbn-9784865592948"
+    ]
+  },
+  "n037-10|understand": {
+    "before": [
+      "isbn-9784480072382",
+      "isbn-9784480815934",
+      "isbn-9784480076144"
+    ],
+    "changes": [
+      {
+        "replaced": "isbn-9784480072382",
+        "selected": "isbn-9784750514413",
+        "source": "https://www.hanmoto.com/bd/isbn/9784750514413",
+        "reason": "結婚か仕事かという二択で考えてしまうとき、別の国で生活を築く選択をした一人の女性の経験を通して、自分が手放したくないものを考えるために。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "isbn-9784750514413",
+      "isbn-9784480815934",
+      "isbn-9784480076144"
+    ]
+  },
+  "n091-02|rest": {
+    "before": [
+      "isbn-9784480440815",
+      "isbn-9784480440754",
+      "pa-jam"
+    ],
+    "changes": [
+      {
+        "replaced": "pa-jam",
+        "selected": "isbn-9784861106538",
+        "source": "https://www.hanmoto.com/bd/isbn/9784861106538",
+        "reason": "長い文章を読む気力がない日でも、装丁の色や文字を眺め、気になる一冊を見つけるだけで本と親しむ時間を持てる。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "isbn-9784480440815",
+      "isbn-9784480440754",
+      "isbn-9784861106538"
+    ]
   }
 }
