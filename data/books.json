@@ -7324,33 +7324,6 @@
       "pages": 256
     }
   },
-  "isbn-9784480077646": {
-    "title": "欲張らない死に方 ——賢く老いるヒント",
-    "author": "久坂部羊",
-    "url": "https://www.chikumashobo.co.jp/product/9784480077646/",
-    "amazon": "https://www.amazon.co.jp/dp/4480077642",
-    "cover": {
-      "credit": "久坂部羊『欲張らない死に方 ——賢く老いるヒント』（筑摩書房刊）",
-      "evidence": "https://www.chikumashobo.co.jp/contact/",
-      "file": "9784480077646.jpg",
-      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480077646.jpg",
-      "publisher": "筑摩書房",
-      "source": "https://www.chikumashobo.co.jp/product/9784480077646/",
-      "review_status": "allowed-book-introduction",
-      "checked": "2026-12-24",
-      "rights_url": "https://www.chikumashobo.co.jp/contact/",
-      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途",
-      "sha256": "0e5a6ebf7c20764cea236b4709302977831da29727492062466f79df292c9578",
-      "width": 735,
-      "height": 1200
-    },
-    "metadata": {
-      "isbn": "978-4-480-07764-6",
-      "format": "新書判",
-      "published": "2026-09-08",
-      "pages": 224
-    }
-  },
   "isbn-9784480843210": {
     "title": "自信がなくても行動すれば自信はあとからついてくる ——マインドフルネスと心理療法ＡＣＴで人生が変わる",
     "author": "ラス・ハリス／岩下慶一",
