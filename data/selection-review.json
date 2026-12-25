@@ -1222,5 +1222,257 @@
       "isbn-9784866678375",
       "ud-reflection"
     ]
+  },
+  "n039-09|understand": {
+    "before": [
+      "isbn-9784480431981",
+      "isbn-9784480039996",
+      "isbn-9784480072382"
+    ],
+    "changes": [
+      {
+        "replaced": "isbn-9784480072382",
+        "selected": "isbn-9784880653440",
+        "source": "https://www.hanmoto.com/bd/isbn/9784880653440",
+        "reason": "退職後に一緒に過ごす時間が増えても、同じ生活リズムで暮らす必要はない。家事の分担や一人で過ごす時間など、二人で話し合う具体的な題材を見つけるために。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "isbn-9784480431981",
+      "isbn-9784480039996",
+      "isbn-9784880653440"
+    ]
+  },
+  "n061-06|understand": {
+    "before": [
+      "isbn-9784480077394",
+      "e9784781617282",
+      "ud-letters-family"
+    ],
+    "changes": [
+      {
+        "replaced": "ud-letters-family",
+        "selected": "isbn-9784880656069",
+        "source": "https://www.hanmoto.com/bd/isbn/9784880656069",
+        "reason": "親本人が望む日々の暮らしと、その暮らしに必要な支援を分けて考え、同居するかどうかだけで結論を出さないために。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "isbn-9784480077394",
+      "e9784781617282",
+      "isbn-9784880656069"
+    ]
+  },
+  "n095-08|understand": {
+    "before": [
+      "e9784781621326",
+      "s9784791630387",
+      "h674326"
+    ],
+    "changes": [
+      {
+        "replaced": "h674326",
+        "selected": "isbn-9784880656076",
+        "source": "https://www.hanmoto.com/bd/isbn/9784880656076",
+        "reason": "老後の貯金だけでなく、仕事を離れてから誰と会い、どう出かけ、必要な支えを得るかを想像するきっかけに。日本の制度案内ではない。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "e9784781621326",
+      "s9784791630387",
+      "isbn-9784880656076"
+    ]
+  },
+  "n081-02|understand": {
+    "before": [
+      "minimal",
+      "ua-utensils",
+      "ua-craft-object"
+    ],
+    "changes": [
+      {
+        "replaced": "minimal",
+        "selected": "isbn-9784594096892",
+        "source": "https://www.hanmoto.com/bd/isbn/9784594096892",
+        "reason": "いつか使うかもしれないという理由で物を手放せないとき、今の生活で本当に役立つ物と気持ちよく暮らすための余白を考えるために。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "isbn-9784594096892",
+      "ua-utensils",
+      "ua-craft-object"
+    ]
+  },
+  "n061-03|change": {
+    "before": [
+      "e9784781617282",
+      "isbn-9784480427120",
+      "isbn-9784480072863"
+    ],
+    "changes": [
+      {
+        "replaced": "e9784781617282",
+        "selected": "isbn-9784911729021",
+        "source": "https://www.hanmoto.com/bd/isbn/9784911729021",
+        "reason": "遠くの親を心配するだけでは何をすればよいか分からないとき、訪問の予定や地元の医療・介護の担当者との連携を具体的に考えるきっかけに。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "isbn-9784911729021",
+      "isbn-9784480427120",
+      "isbn-9784480072863"
+    ]
+  },
+  "n043-07|understand": {
+    "before": [
+      "isbn-9784480685193",
+      "isbn-9784480073693",
+      "isbn-9784480689979"
+    ],
+    "changes": [
+      {
+        "replaced": "isbn-9784480073693",
+        "selected": "isbn-9784842918815",
+        "source": "https://www.hanmoto.com/bd/isbn/9784842918815",
+        "reason": "人前で自分を低く評価してしまうとき、周囲の反応をどう予想し、他人と自分をどう比べているのかを心理学の考え方から理解するために。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "isbn-9784480685193",
+      "isbn-9784842918815",
+      "isbn-9784480689979"
+    ]
+  },
+  "n008-01|change": {
+    "before": [
+      "c-teach",
+      "e9784781625218",
+      "e9784781625058"
+    ],
+    "changes": [
+      {
+        "replaced": "e9784781625218",
+        "selected": "isbn-9784891153366",
+        "source": "https://www.hanmoto.com/bd/isbn/9784891153366",
+        "reason": "部下に答えを教えてもなかなか伝わらないとき、本人が考えて気づく余地を作るにはどう教え方を変えればよいかを考えるために。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "c-teach",
+      "isbn-9784891153366",
+      "e9784781625058"
+    ]
+  },
+  "n054-04|change": {
+    "before": [
+      "e9784781622439",
+      "h647345",
+      "minimal"
+    ],
+    "changes": [
+      {
+        "replaced": "minimal",
+        "selected": "isbn-9784862492678",
+        "source": "https://www.hanmoto.com/bd/isbn/9784862492678",
+        "reason": "似合うかどうかを他人の基準で判定することに疲れたとき、自分がどんな印象で過ごしたいかを服選びの出発点にするために。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "e9784781622439",
+      "h647345",
+      "isbn-9784862492678"
+    ]
+  },
+  "n080-07|understand": {
+    "before": [
+      "isbn-9784480423085",
+      "isbn-9784480072139",
+      "isbn-9784480878854"
+    ],
+    "changes": [
+      {
+        "replaced": "isbn-9784480878854",
+        "selected": "isbn-9784911226278",
+        "source": "https://www.hanmoto.com/bd/isbn/9784911226278",
+        "reason": "人の持つお金の多さがうらやましいとき、地域での助け合いやお金の使われ方など、資産額だけで測れない豊かさに目を向けるために。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "isbn-9784480423085",
+      "isbn-9784480072139",
+      "isbn-9784911226278"
+    ]
+  },
+  "n008-01|understand": {
+    "before": [
+      "isbn-9784480684318",
+      "isbn-9784480512529",
+      "c-relating"
+    ],
+    "changes": [
+      {
+        "replaced": "c-relating",
+        "selected": "isbn-9784875025924",
+        "source": "https://www.hanmoto.com/bd/isbn/9784875025924",
+        "reason": "自分には当たり前の技術でも初めて学ぶ人には難しいことがある。師弟の経験から、習う側の見方や身につくまでの時間を想像するために。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "isbn-9784480684318",
+      "isbn-9784480512529",
+      "isbn-9784875025924"
+    ]
+  },
+  "n061-10|change": {
+    "before": [
+      "e9784781622910",
+      "ud-letters-family",
+      "e9784781625348"
+    ],
+    "changes": [
+      {
+        "replaced": "e9784781625348",
+        "selected": "isbn-9784910947037",
+        "source": "https://www.hanmoto.com/bd/isbn/9784910947037",
+        "reason": "親との思い出を残そうとすると特別な出来事ばかりを撮りがちだが、日常の何気ない写真や短い記録にも目を向けるきっかけに。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "e9784781622910",
+      "ud-letters-family",
+      "isbn-9784910947037"
+    ]
+  },
+  "n061-08|understand": {
+    "before": [
+      "isbn-9784480427120",
+      "isbn-9784480075796",
+      "e9784781617817"
+    ],
+    "changes": [
+      {
+        "replaced": "isbn-9784480075796",
+        "selected": "isbn-9784907349363",
+        "source": "https://www.hanmoto.com/bd/isbn/9784907349363",
+        "reason": "親を単に高齢者として見るのではなく、その人が過ごしてきた時間や家族への思いを知りたいときに。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "isbn-9784480427120",
+      "isbn-9784907349363",
+      "e9784781617817"
+    ]
   }
 }
