@@ -1033,5 +1033,194 @@
       "isbn-9784480072375",
       "isbn-9784750348780"
     ]
+  },
+  "n030-06|rest": {
+    "before": [
+      "pa-table-night",
+      "pa-jam",
+      "ua-delicious-life"
+    ],
+    "changes": [
+      {
+        "replaced": "pa-table-night",
+        "selected": "isbn-9784594099848",
+        "source": "https://www.hanmoto.com/bd/isbn/9784594099848",
+        "reason": "一人で食べることを寂しく感じる日に、誰かに合わせず食べたいものを選ぶ主人公の楽しさを、気軽に漫画で味わうために。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "isbn-9784594099848",
+      "pa-jam",
+      "ua-delicious-life"
+    ]
+  },
+  "n045-04|change": {
+    "before": [
+      "e9784781621760",
+      "e9784781625355",
+      "kind-to-self"
+    ],
+    "changes": [
+      {
+        "replaced": "kind-to-self",
+        "selected": "isbn-9784794971814",
+        "source": "https://www.hanmoto.com/bd/isbn/9784794971814",
+        "reason": "まだ起きていない悪い出来事を何度も想像してしまうとき、頭に浮かんだ考えを記録したり目の前の感覚に意識を戻したりする具体的な練習を試すために。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "e9784781621760",
+      "e9784781625355",
+      "isbn-9784794971814"
+    ]
+  },
+  "n062-01|understand": {
+    "before": [
+      "e9784781617282",
+      "e9784781617817",
+      "isbn-9784480077363"
+    ],
+    "changes": [
+      {
+        "replaced": "isbn-9784480077363",
+        "selected": "isbn-9784811807157",
+        "source": "https://www.hanmoto.com/bd/isbn/9784811807157",
+        "reason": "介護の終わりが見えず自分の力だけでは続けられないと感じるとき、地域で介護を分担する実例から、家族以外の支えを考えるために。制度の最新情報は自治体などで確認したい。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "e9784781617282",
+      "e9784781617817",
+      "isbn-9784811807157"
+    ]
+  },
+  "n065-03|understand": {
+    "before": [
+      "e9784781620923",
+      "e9784781625416",
+      "h561030"
+    ],
+    "changes": [
+      {
+        "replaced": "e9784781625416",
+        "selected": "isbn-9784810536041",
+        "source": "https://www.hanmoto.com/bd/isbn/9784810536041",
+        "reason": "家族が自分と違う反応をして戸惑っているとき、同じように大切な人を失ってもその後の気持ちや生活は一人ずつ異なることを、九人の語りを通して知るために。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "e9784781620923",
+      "isbn-9784810536041",
+      "h561030"
+    ]
+  },
+  "n081-01|understand": {
+    "before": [
+      "consumption",
+      "ua-craft-object",
+      "ua-happy-price"
+    ],
+    "changes": [
+      {
+        "replaced": "ua-happy-price",
+        "selected": "isbn-9784924523555",
+        "source": "https://www.hanmoto.com/bd/isbn/9784924523555",
+        "reason": "服や道具を手放せないのは単に物が多いからではなく、誰かの思い出が残っているからかもしれない。物を残す意味を写真と聞き書きから考え直したいときに。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "consumption",
+      "ua-craft-object",
+      "isbn-9784924523555"
+    ]
+  },
+  "n062-03|understand": {
+    "before": [
+      "e9784781617282",
+      "e9784781617817",
+      "chat"
+    ],
+    "changes": [
+      {
+        "replaced": "e9784781617817",
+        "selected": "isbn-9784788511514",
+        "source": "https://www.hanmoto.com/bd/isbn/9784788511514",
+        "reason": "介護する相手のつらさを目の前にして自分の気持ちを言葉にしにくいとき、支える側もまた無力感や悲しみを抱えることを、患者と家族に向き合った心理職の経験から考えるために。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "e9784781617282",
+      "isbn-9784788511514",
+      "chat"
+    ]
+  },
+  "n038-03|understand": {
+    "before": [
+      "h645410",
+      "e9784781618944",
+      "pa-housework"
+    ],
+    "changes": [
+      {
+        "replaced": "e9784781618944",
+        "selected": "isbn-9784750354248",
+        "source": "https://www.hanmoto.com/bd/isbn/9784750354248",
+        "reason": "以前は分担できていたはずなのに一人に家事育児が集中しているとき、どんな出来事を境に分担が偏ったのか、夫と妻の経験や仕事の条件から見直すために。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "h645410",
+      "isbn-9784750354248",
+      "pa-housework"
+    ]
+  },
+  "n014-01|understand": {
+    "before": [
+      "pa-housework",
+      "e9784781617787",
+      "e9784781621388"
+    ],
+    "changes": [
+      {
+        "replaced": "e9784781621388",
+        "selected": "isbn-9784775201442",
+        "source": "https://www.hanmoto.com/bd/isbn/9784775201442",
+        "reason": "仕事と家事に加えて子育ても担っているとき、家庭だけで工夫し続けるのではなく、保育や地域の支援が生活を支える仕組みを理解するために。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "pa-housework",
+      "e9784781617787",
+      "isbn-9784775201442"
+    ]
+  },
+  "n010-01|understand": {
+    "before": [
+      "e-life-map",
+      "ud-decidable",
+      "ud-reflection"
+    ],
+    "changes": [
+      {
+        "replaced": "ud-decidable",
+        "selected": "isbn-9784866678375",
+        "source": "https://www.hanmoto.com/bd/isbn/9784866678375",
+        "reason": "退職するか何度も考えて結論が出ないとき、情報が足りないのか、失敗への不安があるのか、働く意味が定まらないのかを切り分けるために。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "e-life-map",
+      "isbn-9784866678375",
+      "ud-reflection"
+    ]
   }
 }
