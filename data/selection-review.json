@@ -235,5 +235,215 @@
       "pb50-creative-reread",
       "isbn-9784794973023"
     ]
+  },
+  "n080-01|understand": {
+    "before": [
+      "s9784791634071",
+      "ua-happy-price",
+      "e9784781624105"
+    ],
+    "changes": [
+      {
+        "replaced": "e9784781624105",
+        "selected": "isbn-9784910053790",
+        "source": "https://www.hanmoto.com/bd/isbn/9784910053790",
+        "reason": "残高を減らすことだけが気になっているとき、何のためにお金を持ち、何を買いたいのかという問いを、自分の生活に引き寄せて考えるために。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "s9784791634071",
+      "ua-happy-price",
+      "isbn-9784910053790"
+    ]
+  },
+  "n045-01|understand": {
+    "before": [
+      "e9784781616797",
+      "e9784781621760",
+      "isbn-9784480684400"
+    ],
+    "changes": [
+      {
+        "replaced": "isbn-9784480684400",
+        "selected": "isbn-9784910426075",
+        "source": "https://www.hanmoto.com/bd/isbn/9784910426075",
+        "reason": "先のことを考えて思いが止まらなくなるとき、同じように考えすぎる経験を持つ人の文章から、今の自分の気持ちを言葉にしてみたい人に。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "e9784781616797",
+      "e9784781621760",
+      "isbn-9784910426075"
+    ]
+  },
+  "n011-10|understand": {
+    "before": [
+      "isbn-9784480689771",
+      "ud-less-life",
+      "e-life-map"
+    ],
+    "changes": [
+      {
+        "replaced": "e-life-map",
+        "selected": "isbn-9784750361857",
+        "source": "https://www.hanmoto.com/bd/isbn/9784750361857",
+        "reason": "職業や所属先がなくなったら自分に何が残るのかと感じるとき、働くことだけに人生の価値を結びつける考えを歴史から問い直すために。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "isbn-9784480689771",
+      "ud-less-life",
+      "isbn-9784750361857"
+    ]
+  },
+  "n098-03|change": {
+    "before": [
+      "e9784781625355",
+      "ud-decision",
+      "ud-decidable"
+    ],
+    "changes": [
+      {
+        "replaced": "ud-decidable",
+        "selected": "isbn-9784866678375",
+        "source": "https://www.hanmoto.com/bd/isbn/9784866678375",
+        "reason": "選択肢を吟味している間に期限が来てしまうとき、足りないのは情報なのか、気持ちの整理なのかを分けて次の行動を決めたい人に。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "e9784781625355",
+      "ud-decision",
+      "isbn-9784866678375"
+    ]
+  },
+  "n010-01|change": {
+    "before": [
+      "c-own-work",
+      "c-unplanned",
+      "isbn-9784480685599"
+    ],
+    "changes": [
+      {
+        "replaced": "isbn-9784480685599",
+        "selected": "isbn-9784491064901",
+        "source": "https://www.hanmoto.com/bd/isbn/9784491064901",
+        "reason": "辞めたい理由が働く環境や職場のルールにある場合、何が問題なのかを整理して相談や判断の準備をしたいときに。個別の法的判断は専門家に確認してください。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "c-own-work",
+      "c-unplanned",
+      "isbn-9784491064901"
+    ]
+  },
+  "n010-02|understand": {
+    "before": [
+      "c-unplanned",
+      "e-life-map",
+      "isbn-9784480685599"
+    ],
+    "changes": [
+      {
+        "replaced": "e-life-map",
+        "selected": "isbn-9784588680045",
+        "source": "https://www.hanmoto.com/bd/isbn/9784588680045",
+        "reason": "今の会社から離れたいと思っても希望する職種が浮かばないとき、仕事を分類や社会的役割から眺め直して探索の範囲を広げたい人に。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "c-unplanned",
+      "isbn-9784588680045",
+      "isbn-9784480685599"
+    ]
+  },
+  "n001-05|change": {
+    "before": [
+      "e9784781624686",
+      "e9784781619576",
+      "e9784781625355"
+    ],
+    "changes": [
+      {
+        "replaced": "e9784781624686",
+        "selected": "isbn-9784405103351",
+        "source": "https://www.hanmoto.com/bd/isbn/9784405103351",
+        "reason": "仕事が複数重なり何から手をつけるか迷うとき、頭の中の予定や作業を手帳などに出して整理するところから試したい人に。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "isbn-9784405103351",
+      "e9784781619576",
+      "e9784781625355"
+    ]
+  },
+  "n030-03|rest": {
+    "before": [
+      "d-travelpower",
+      "pc-comfortable-travel",
+      "d-swallow"
+    ],
+    "changes": [
+      {
+        "replaced": "pc-comfortable-travel",
+        "selected": "isbn-9784594095451",
+        "source": "https://www.hanmoto.com/bd/isbn/9784594095451",
+        "reason": "一人旅の不安ばかりが大きいとき、荷物や行き先を自分のペースで決める自由さを知り、まずは旅を想像して楽しみたい人に。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "d-travelpower",
+      "isbn-9784594095451",
+      "d-swallow"
+    ]
+  },
+  "n100-02|understand": {
+    "before": [
+      "e9784781621326",
+      "isbn-9784480077394",
+      "h674326"
+    ],
+    "changes": [
+      {
+        "replaced": "h674326",
+        "selected": "isbn-9784877232955",
+        "source": "https://www.hanmoto.com/bd/isbn/9784877232955",
+        "reason": "老後の孤独を不安に思うとき、実際に一人で暮らす人の日常に触れて、年齢を重ねても続けられる自分の楽しみを考えるために。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "e9784781621326",
+      "isbn-9784480077394",
+      "isbn-9784877232955"
+    ]
+  },
+  "n013-05|understand": {
+    "before": [
+      "e9784781615240",
+      "b-old-new-work",
+      "e9784781624075"
+    ],
+    "changes": [
+      {
+        "replaced": "e9784781615240",
+        "selected": "isbn-9784752260318",
+        "source": "https://www.hanmoto.com/bd/isbn/9784752260318",
+        "reason": "独立を望みながら失敗を恐れているとき、小さな規模で自分の関心を仕事にした実例を知り、自分の計画と照らし合わせるために。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "isbn-9784752260318",
+      "b-old-new-work",
+      "e9784781624075"
+    ]
   }
 }
