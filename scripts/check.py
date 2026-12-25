@@ -1,3 +1,4 @@
+import hashlib
 import json,pathlib,collections,re
 p=pathlib.Path(__file__).resolve().parents[1]
 c=json.loads((p/'data/theme-candidates.json').read_text())
@@ -120,7 +121,7 @@ if (p/'docs').exists():
   assert '<nav class="footer-sisters" aria-label="姉妹サイト">' in footer,rel
   assert re.findall(r'<a href="([^"]+)">その(?:問い|子)に、3冊。</a>',footer)==['https://3satsu.com/','https://ehon.3satsu.com/'],rel
   prefix='../'*(len(parts)-1)
-  assert f'<link rel="icon" type="image/png" sizes="64x64" href="{prefix}assets/favicon.png">' in content,rel
+  assert f'<link rel="icon" type="image/png" sizes="64x64" href="{prefix}assets/favicon.png?v={hashlib.sha256(favicon).hexdigest()[:12]}">' in content,rel
   assert len(re.findall(r'<link rel="icon"[^>]*>',content))==1,rel
   assert f'<script src="{prefix}assets/mast-scroll.js"></script>' in content,rel
   assert f'href="{prefix}index.html">その悩みに、3冊。</a>' in footer,rel
