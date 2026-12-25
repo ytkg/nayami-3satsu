@@ -1921,5 +1921,299 @@
       "isbn-9784480843210",
       "isbn-9784534058133"
     ]
+  },
+  "n011-02|understand": {
+    "before": [
+      "c-own-work",
+      "b-novelist",
+      "e9784781615240"
+    ],
+    "changes": [
+      {
+        "replaced": "c-own-work",
+        "selected": "isbn-9784863112759",
+        "source": "https://www.hanmoto.com/bd/isbn/9784863112759",
+        "reason": "好きなことを職業にするか迷うとき、旅という関心を執筆の仕事に結びつけた一人の経験を通して、好きなことを続けるための生活や働き方まで考えられる。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "isbn-9784863112759",
+      "b-novelist",
+      "e9784781615240"
+    ]
+  },
+  "n093-03|rest": {
+    "before": [
+      "e9784781617312",
+      "pc-comfortable-travel",
+      "forest-notes"
+    ],
+    "changes": [
+      {
+        "replaced": "pc-comfortable-travel",
+        "selected": "isbn-9784863115064",
+        "source": "https://www.hanmoto.com/bd/isbn/9784863115064",
+        "reason": "旅の計画をきちんと作ろうとして疲れてしまうとき、遠方の観光地でなくても、近くの街を歩くだけで旅になるという気軽さを味わえる。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "e9784781617312",
+      "isbn-9784863115064",
+      "forest-notes"
+    ]
+  },
+  "n094-09|change": {
+    "before": [
+      "isbn-9784480685421",
+      "isbn-9784480878830",
+      "e9784781626123"
+    ],
+    "changes": [
+      {
+        "replaced": "e9784781626123",
+        "selected": "isbn-9784863114616",
+        "source": "https://www.hanmoto.com/bd/isbn/9784863114616",
+        "reason": "毎日が似たような景色に見えるとき、いつもの場所を違うルールで歩くなど、遠くへ行かなくても日常に新しい発見を作る工夫の実例になる。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "isbn-9784480685421",
+      "isbn-9784480878830",
+      "isbn-9784863114616"
+    ]
+  },
+  "n011-01|understand": {
+    "before": [
+      "c-own-work",
+      "isbn-9784480688989",
+      "b-old-new-work"
+    ],
+    "changes": [
+      {
+        "replaced": "c-own-work",
+        "selected": "isbn-9784860116125",
+        "source": "https://www.hanmoto.com/bd/isbn/9784860116125",
+        "reason": "仕事に特別なやりがいを感じられないとき、強い使命感から始めたわけではない商いが長く続いた記録を読み、仕事の意味が日々の営みから生まれる場合もあると考えるために。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "isbn-9784860116125",
+      "isbn-9784480688989",
+      "b-old-new-work"
+    ]
+  },
+  "n013-04|change": {
+    "before": [
+      "isbn-9784480878755",
+      "isbn-9784480434555",
+      "isbn-9784480685292"
+    ],
+    "changes": [
+      {
+        "replaced": "isbn-9784480434555",
+        "selected": "isbn-9784860114770",
+        "source": "https://www.hanmoto.com/bd/isbn/9784860114770",
+        "reason": "副業の最初の一歩が不安なとき、書店という具体的な商いを始めたさまざまな人の実例から、自分が準備すべきことや続ける条件を考えられる。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "isbn-9784480878755",
+      "isbn-9784860114770",
+      "isbn-9784480685292"
+    ]
+  },
+  "n030-04|understand": {
+    "before": [
+      "isbn-9784480688606",
+      "isbn-9784480684981",
+      "isbn-9784480683755"
+    ],
+    "changes": [
+      {
+        "replaced": "isbn-9784480684981",
+        "selected": "isbn-9784860116170",
+        "source": "https://www.hanmoto.com/bd/isbn/9784860116170",
+        "reason": "友達が少ないことを恥ずかしく感じるとき、交友関係だけでは測れない一人の日々が、歌や文章になる様子を読むことで自分の時間の価値を見つめ直せる。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "isbn-9784480688606",
+      "isbn-9784860116170",
+      "isbn-9784480683755"
+    ]
+  },
+  "n084-07|understand": {
+    "before": [
+      "isbn-9784480434050",
+      "isbn-9784480437679",
+      "pa-table-night"
+    ],
+    "changes": [
+      {
+        "replaced": "pa-table-night",
+        "selected": "isbn-9784540251245",
+        "source": "https://www.hanmoto.com/bd/isbn/9784540251245",
+        "reason": "家族と食卓を囲むことが難しいとき、一緒に食べられるかだけでなく、食を通して互いを気づかったり支えたりする方法があると考えるために。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "isbn-9784480434050",
+      "isbn-9784480437679",
+      "isbn-9784540251245"
+    ]
+  },
+  "n084-01|change": {
+    "before": [
+      "ua-rice",
+      "pa-housework",
+      "ua-utensils"
+    ],
+    "changes": [
+      {
+        "replaced": "ua-utensils",
+        "selected": "isbn-9784766002331",
+        "source": "https://www.hanmoto.com/bd/isbn/9784766002331",
+        "reason": "毎日献立を決めることに疲れたとき、基本の家庭料理から気に入った定番を選んで繰り返すことで、毎回新しいメニューを考える負担を減らすために。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "ua-rice",
+      "pa-housework",
+      "isbn-9784766002331"
+    ]
+  },
+  "n084-10|rest": {
+    "before": [
+      "isbn-9784480431356",
+      "isbn-9784480879219",
+      "a-eat-together"
+    ],
+    "changes": [
+      {
+        "replaced": "a-eat-together",
+        "selected": "isbn-9784540201141",
+        "source": "https://www.hanmoto.com/bd/isbn/9784540201141",
+        "reason": "一人で食べる食事が寂しい日に、自分のために作るごはんや、かつて誰かと食べた料理の記憶をたどる文章を読み、食べる時間を少し大切にするために。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "isbn-9784480431356",
+      "isbn-9784480879219",
+      "isbn-9784540201141"
+    ]
+  },
+  "n016-06|understand": {
+    "before": [
+      "isbn-9784480688606",
+      "isbn-9784480684721",
+      "isbn-9784480684172"
+    ],
+    "changes": [
+      {
+        "replaced": "isbn-9784480684172",
+        "selected": "isbn-9784622096559",
+        "source": "https://www.hanmoto.com/bd/isbn/9784622096559",
+        "reason": "知り合いが多くても親しい人がいないと感じるとき、孤独を本人の性格だけでなく、社会のつながり方や時代による変化から考え直せる。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "isbn-9784480688606",
+      "isbn-9784480684721",
+      "isbn-9784622096559"
+    ]
+  },
+  "n010-06|understand": {
+    "before": [
+      "isbn-9784480069764",
+      "e9784781624075",
+      "isbn-9784480685230"
+    ],
+    "changes": [
+      {
+        "replaced": "isbn-9784480069764",
+        "selected": "isbn-9784910413198",
+        "source": "https://www.hanmoto.com/bd/isbn/9784910413198",
+        "reason": "年齢を理由に新しい仕事を諦めそうなとき、別の仕事を経験したあとで初めて大工の現場に入った著者の具体的な日々から、転職後の学び直しを想像するために。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "isbn-9784910413198",
+      "e9784781624075",
+      "isbn-9784480685230"
+    ]
+  },
+  "n013-01|understand": {
+    "before": [
+      "isbn-9784480684981",
+      "isbn-9784480440488",
+      "isbn-9784480076083"
+    ],
+    "changes": [
+      {
+        "replaced": "isbn-9784480440488",
+        "selected": "isbn-9784910422084",
+        "source": "https://www.hanmoto.com/bd/isbn/9784910422084",
+        "reason": "在宅で仕事をしていると人との距離が開いたように感じるとき、会えない日々にも街や生活が続いていく様子を通して、自分がどんなつながりを求めているのか振り返るために。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "isbn-9784480684981",
+      "isbn-9784910422084",
+      "isbn-9784480076083"
+    ]
+  },
+  "n047-06|rest": {
+    "before": [
+      "isbn-9784480439659",
+      "e9784781671628",
+      "someday"
+    ],
+    "changes": [
+      {
+        "replaced": "someday",
+        "selected": "isbn-9784991358401",
+        "source": "https://www.hanmoto.com/bd/isbn/9784991358401",
+        "reason": "何もできなかったと自分を責める日に、ある人には何気ない一日が別の人には特別な日でもあるという日記集を読み、一日を成果だけで測らずに眺め直すために。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "isbn-9784480439659",
+      "e9784781671628",
+      "isbn-9784991358401"
+    ]
+  },
+  "n042-06|change": {
+    "before": [
+      "isbn-9784480071071",
+      "isbn-9784480878939",
+      "e-own-time"
+    ],
+    "changes": [
+      {
+        "replaced": "e-own-time",
+        "selected": "isbn-9784863113220",
+        "source": "https://www.hanmoto.com/bd/isbn/9784863113220",
+        "reason": "独身の休暇を持て余しているとき、同行者を探さなくても自分の興味のまま動ける一人旅の具体例から、休日の過ごし方の選択肢を増やせる。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "isbn-9784480071071",
+      "isbn-9784480878939",
+      "isbn-9784863113220"
+    ]
   }
 }
