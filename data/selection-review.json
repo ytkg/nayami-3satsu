@@ -1,0 +1,239 @@
+{
+  "n002-08|change": {
+    "before": [
+      "isbn-9784480685261",
+      "isbn-9784480512635",
+      "writing-reader"
+    ],
+    "changes": [
+      {
+        "replaced": "writing-reader",
+        "selected": "isbn-9784534059857",
+        "source": "https://www.hanmoto.com/bd/isbn/9784534059857",
+        "reason": "丁寧さや意図を伝える言い回しの実例を見ながら、メールを何度も書き直してしまう場面で迷う時間を減らすヒントに。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "isbn-9784480685261",
+      "isbn-9784480512635",
+      "isbn-9784534059857"
+    ]
+  },
+  "n002-02|change": {
+    "before": [
+      "isbn-9784480069016",
+      "isbn-9784480071606",
+      "isbn-9784480687555"
+    ],
+    "changes": [
+      {
+        "replaced": "isbn-9784480069016",
+        "selected": "isbn-9784534057433",
+        "source": "https://www.hanmoto.com/bd/isbn/9784534057433",
+        "reason": "緊張をなくすことではなく、緊張していても会議で短く伝える準備をしたいときに。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "isbn-9784534057433",
+      "isbn-9784480071606",
+      "isbn-9784480687555"
+    ]
+  },
+  "n002-05|change": {
+    "before": [
+      "isbn-9784480685261",
+      "isbn-9784480512635",
+      "e9784781620053"
+    ],
+    "changes": [
+      {
+        "replaced": "e9784781620053",
+        "selected": "isbn-9784534059482",
+        "source": "https://www.hanmoto.com/bd/isbn/9784534059482",
+        "reason": "文章の構成だけでなく、声や話す速さなど、口頭で説明するときの伝え方も試してみたい人に。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "isbn-9784480685261",
+      "isbn-9784480512635",
+      "isbn-9784534059482"
+    ]
+  },
+  "n091-04|understand": {
+    "before": [
+      "e-forget",
+      "isbn-9784480684417",
+      "isbn-9784480077301"
+    ],
+    "changes": [
+      {
+        "replaced": "isbn-9784480077301",
+        "selected": "isbn-9784910108285",
+        "source": "https://www.hanmoto.com/bd/isbn/9784910108285",
+        "reason": "読んだことを覚えていなければ意味がないと思うとき、忘れた本との再会にも読書の楽しみがあると考えるために。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "e-forget",
+      "isbn-9784480684417",
+      "isbn-9784910108285"
+    ]
+  },
+  "n100-01|understand": {
+    "before": [
+      "e9784781625416",
+      "e9784781622910",
+      "e-own-time"
+    ],
+    "changes": [
+      {
+        "replaced": "e-own-time",
+        "selected": "isbn-9784865285420",
+        "source": "https://www.hanmoto.com/bd/isbn/9784865285420",
+        "reason": "残された時間を数えるだけでなく、これから何に時間を使うと自分がうれしいのか考えたいときに。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "e9784781625416",
+      "e9784781622910",
+      "isbn-9784865285420"
+    ]
+  },
+  "n030-10|understand": {
+    "before": [
+      "isbn-9784480685308",
+      "isbn-9784480684721",
+      "isbn-9784480683755"
+    ],
+    "changes": [
+      {
+        "replaced": "isbn-9784480684721",
+        "selected": "isbn-9784910327174",
+        "source": "https://www.hanmoto.com/bd/isbn/9784910327174",
+        "reason": "人と離れて過ごすことに寂しさも自由も感じるとき、孤独そのものがもつ意味を考えるために。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "isbn-9784480685308",
+      "isbn-9784910327174",
+      "isbn-9784480683755"
+    ]
+  },
+  "n061-05|change": {
+    "before": [
+      "h457707",
+      "minimal",
+      "isbn-9784480427120"
+    ],
+    "changes": [
+      {
+        "replaced": "minimal",
+        "selected": "isbn-9784801306189",
+        "source": "https://www.hanmoto.com/bd/isbn/9784801306189",
+        "reason": "家族が困らないように片づけたいが親と何から話せばいいか迷うとき、物以外にも確認する項目を整理する手がかりに。"
+      },
+      {
+        "replaced": "isbn-9784480427120",
+        "selected": "isbn-9784877233211",
+        "source": "https://www.hanmoto.com/bd/isbn/9784877233211",
+        "reason": "親の思い出や使い慣れた物を大切にしつつ、暮らしを安全で楽にする小さな片づけから始めたいときに。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "h457707",
+      "isbn-9784801306189",
+      "isbn-9784877233211"
+    ]
+  },
+  "n046-04|understand": {
+    "before": [
+      "b-not-angry",
+      "e9784781620053",
+      "ud-reflection"
+    ],
+    "changes": [
+      {
+        "replaced": "e9784781620053",
+        "selected": "isbn-9784004308904",
+        "source": "https://www.hanmoto.com/bd/isbn/9784004308904",
+        "reason": "怒りを出してはいけないといつも我慢してしまうとき、言葉にすることを恐れる理由から考えてみたい人に。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "b-not-angry",
+      "isbn-9784004308904",
+      "ud-reflection"
+    ]
+  },
+  "n019-05|understand": {
+    "before": [
+      "isbn-9784480689979",
+      "isbn-9784480684721",
+      "e9784781620008"
+    ],
+    "changes": [
+      {
+        "replaced": "e9784781620008",
+        "selected": "isbn-9784911191019",
+        "source": "https://www.hanmoto.com/bd/isbn/9784911191019",
+        "reason": "相手に合わせてばかりで本当の自分がわからなくなったとき、ほかの人の選択を通して自分の基準を探したい人に。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "isbn-9784480689979",
+      "isbn-9784480684721",
+      "isbn-9784911191019"
+    ]
+  },
+  "n007-01|rest": {
+    "before": [
+      "isbn-9784480439659",
+      "meal",
+      "someday"
+    ],
+    "changes": [
+      {
+        "replaced": "someday",
+        "selected": "isbn-9784903908427",
+        "source": "https://www.hanmoto.com/bd/isbn/9784903908427",
+        "reason": "失敗の原因を分析する気力がない日、同じように仕事に悩む人の言葉を少しずつ読んで気持ちを休めたいときに。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "isbn-9784480439659",
+      "meal",
+      "isbn-9784903908427"
+    ]
+  },
+  "n091-03|change": {
+    "before": [
+      "isbn-9784480684417",
+      "pb50-creative-reread",
+      "writing-reader"
+    ],
+    "changes": [
+      {
+        "replaced": "writing-reader",
+        "selected": "isbn-9784794973023",
+        "source": "https://www.hanmoto.com/bd/isbn/9784794973023",
+        "reason": "難しい評論をいきなり一人で読むよりも、案内を手がかりに背景や論点を押さえて読み進めたいときに。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "isbn-9784480684417",
+      "pb50-creative-reread",
+      "isbn-9784794973023"
+    ]
+  }
+}

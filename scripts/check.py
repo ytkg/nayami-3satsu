@@ -27,6 +27,10 @@ assert used==set(b)
 assert all(x['cover']['credit'] and x['url'].startswith('https://') and x['cover']['review_status'] for x in b.values())
 for k,book in b.items():
  cover=book['cover']
+ if cover.get('rights_url')=='https://www.hanmoto.com/use_bibliographic_information':
+  assert cover['source']==cover['evidence']=='https://www.hanmoto.com/bd/isbn/'+book['metadata']['isbn'].replace('-',''),k
+  assert cover['image'].startswith(('https://img.hanmoto.com/','https://cover.openbd.jp/')),k
+  assert '書影利用可' in cover['conditions'] and '連絡不要' in cover['conditions'],k
  imprint=re.search(r'（([^（）]+)刊）$',cover['credit'])
  if imprint:
   publisher={'新潮新書':'新潮社','新潮文庫':'新潮社'}.get(imprint.group(1),imprint.group(1))

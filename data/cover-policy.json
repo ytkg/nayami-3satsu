@@ -31,5 +31,55 @@
     "checked": "2026-12-24",
     "scope": "一般の方のSNS・ブログ等での書籍紹介に限り、公式表紙を加工せず、書名・著者名・出版社名を明記。本文・中面は許諾が必要。",
     "catalog_status": "採用"
+  },
+  "日本実業出版社": {
+    "url": "https://www.hanmoto.com/use_bibliographic_information",
+    "checked": "2026-12-26",
+    "scope": "版元ドットコムで個別ISBNの書影利用可（連絡不要）を確認した本のみ。書影を加工せず本紹介に使用。"
+  },
+  "コトニ社": {
+    "url": "https://www.hanmoto.com/use_bibliographic_information",
+    "checked": "2026-12-26",
+    "scope": "版元ドットコムで個別ISBNの書影利用可（連絡不要）を確認した本のみ。書影を加工せず本紹介に使用。"
+  },
+  "左右社": {
+    "url": "https://www.hanmoto.com/use_bibliographic_information",
+    "checked": "2026-12-26",
+    "scope": "版元ドットコムで個別ISBNの書影利用可（連絡不要）を確認した本のみ。書影を加工せず本紹介に使用。"
+  },
+  "よはく舎": {
+    "url": "https://www.hanmoto.com/use_bibliographic_information",
+    "checked": "2026-12-26",
+    "scope": "版元ドットコムで個別ISBNの書影利用可（連絡不要）を確認した本のみ。書影を加工せず本紹介に使用。"
+  },
+  "彩図社": {
+    "url": "https://www.hanmoto.com/use_bibliographic_information",
+    "checked": "2026-12-26",
+    "scope": "版元ドットコムで個別ISBNの書影利用可（連絡不要）を確認した本のみ。書影を加工せず本紹介に使用。"
+  },
+  "興陽館": {
+    "url": "https://www.hanmoto.com/use_bibliographic_information",
+    "checked": "2026-12-26",
+    "scope": "版元ドットコムで個別ISBNの書影利用可（連絡不要）を確認した本のみ。書影を加工せず本紹介に使用。"
+  },
+  "岩波書店": {
+    "url": "https://www.hanmoto.com/use_bibliographic_information",
+    "checked": "2026-12-26",
+    "scope": "版元ドットコムで個別ISBNの書影利用可（連絡不要）を確認した本のみ。書影を加工せず本紹介に使用。"
+  },
+  "月と文社": {
+    "url": "https://www.hanmoto.com/use_bibliographic_information",
+    "checked": "2026-12-26",
+    "scope": "版元ドットコムで個別ISBNの書影利用可（連絡不要）を確認した本のみ。書影を加工せず本紹介に使用。"
+  },
+  "ミシマ社": {
+    "url": "https://www.hanmoto.com/use_bibliographic_information",
+    "checked": "2026-12-26",
+    "scope": "版元ドットコムで個別ISBNの書影利用可（連絡不要）を確認した本のみ。書影を加工せず本紹介に使用。"
+  },
+  "晶文社": {
+    "url": "https://www.hanmoto.com/use_bibliographic_information",
+    "checked": "2026-12-26",
+    "scope": "版元ドットコムで個別ISBNの書影利用可（連絡不要）を確認した本のみ。書影を加工せず本紹介に使用。"
   }
 }
