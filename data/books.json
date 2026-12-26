@@ -19662,5 +19662,89 @@
       "pages": 224,
       "pages_source": "https://www.shinchosha.co.jp/book/133911/"
     }
+  },
+  "isbn-9784101356334": {
+    "title": "第一阿房列車",
+    "author": "内田百閒",
+    "url": "https://www.shinchosha.co.jp/book/135633/",
+    "amazon": "https://www.amazon.co.jp/dp/4101356335",
+    "cover": {
+      "credit": "内田百閒『第一阿房列車』（新潮文庫刊）",
+      "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+      "file": "9784101356334.jpg",
+      "image": "https://www.shinchosha.co.jp/images_v2/book/cover/135633/135633_xl.jpg",
+      "publisher": "新潮社",
+      "source": "https://www.shinchosha.co.jp/book/135633/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-27",
+      "rights_url": "https://www.shinchosha.co.jp/help/ask.html",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途",
+      "sha256": "b9708bf0144226af9ee16997096dcc1ba7102824c7714adf815b7bb5effa911c",
+      "width": 196,
+      "height": 280
+    },
+    "metadata": {
+      "isbn": "9784101356334",
+      "format": "新潮文庫",
+      "published": "2003-04-24",
+      "pages": 320,
+      "pages_source": "https://www.shinchosha.co.jp/book/135633/"
+    }
+  },
+  "isbn-9784101235288": {
+    "title": "深夜特急1 香港・マカオ",
+    "author": "沢木耕太郎",
+    "url": "https://www.shinchosha.co.jp/book/123528/",
+    "amazon": "https://www.amazon.co.jp/dp/4101235287",
+    "cover": {
+      "credit": "沢木耕太郎『深夜特急1 香港・マカオ』（新潮文庫刊）",
+      "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+      "file": "9784101235288.jpg",
+      "image": "https://www.shinchosha.co.jp/images_v2/book/cover/123528/123528_xl.jpg",
+      "publisher": "新潮社",
+      "source": "https://www.shinchosha.co.jp/book/123528/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-27",
+      "rights_url": "https://www.shinchosha.co.jp/help/ask.html",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途",
+      "sha256": "20c0c47bb0c7df5623d34fac7b255db8f0ac1fc782250e17e796beec5294eb91",
+      "width": 423,
+      "height": 600
+    },
+    "metadata": {
+      "isbn": "9784101235288",
+      "format": "新潮文庫",
+      "published": "2020-06-24",
+      "pages": 272,
+      "pages_source": "https://www.shinchosha.co.jp/book/123528/"
+    }
+  },
+  "isbn-9784560072820": {
+    "title": "眠りの航路",
+    "author": "呉明益 著・倉本知明 訳・平野啓一郎 解説",
+    "url": "https://www.hanmoto.com/bd/isbn/9784560072820",
+    "amazon": "https://www.amazon.co.jp/dp/4560072825",
+    "cover": {
+      "credit": "呉明益 著・倉本知明 訳・平野啓一郎 解説『眠りの航路』（白水社刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784560072820",
+      "file": "9784560072820.jpg",
+      "image": "https://img.hanmoto.com/bd/img/9784560072820_600.jpg?lastupdated=2026-10-21T11%3A16%3A42%2B09%3A00",
+      "publisher": "白水社",
+      "source": "https://www.hanmoto.com/bd/isbn/9784560072820",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-27",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "ISBN詳細の【書影利用可】（連絡不要）確認。原画像を加工せず書名・著者・発行元を近接表示。",
+      "sha256": "8cbe3db5bc223f1387de5f8e795dbe58c3d4b9c4832e9fc5985406022fafe512",
+      "width": 600,
+      "height": 951
+    },
+    "metadata": {
+      "isbn": "9784560072820",
+      "format": "新書判",
+      "published": "2026-10-26",
+      "pages": 400,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784560072820"
+    }
   }
 }
