@@ -19578,5 +19578,89 @@
       "pages": 96,
       "pages_source": "https://www.hanmoto.com/bd/isbn/9784903908793"
     }
+  },
+  "isbn-9784909394200": {
+    "title": "しあわせしりとり",
+    "author": "益田ミリ 著",
+    "url": "https://www.hanmoto.com/bd/isbn/9784909394200",
+    "amazon": "https://www.amazon.co.jp/dp/4909394206",
+    "cover": {
+      "credit": "益田ミリ 著『しあわせしりとり』（ミシマ社刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784909394200",
+      "file": "9784909394200.jpg",
+      "image": "https://img.hanmoto.com/bd/img/9784909394200_600.jpg?lastupdated=2022-12-20T10%3A52%3A28%2B09%3A00",
+      "publisher": "ミシマ社",
+      "source": "https://www.hanmoto.com/bd/isbn/9784909394200",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-27",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "ISBN詳細の【書影利用可】（連絡不要）確認。原画像を加工せず書名・著者・発行元を近接表示。",
+      "sha256": "e20bb8c6e2675a9be0534c79f731446ccaa6d2d7dd587a3d293b68e9f955d01a",
+      "width": 600,
+      "height": 825
+    },
+    "metadata": {
+      "isbn": "9784909394200",
+      "format": "単行本",
+      "published": "2019-04-20",
+      "pages": 200,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784909394200"
+    }
+  },
+  "isbn-9784101201429": {
+    "title": "この世にたやすい仕事はない",
+    "author": "津村記久子",
+    "url": "https://www.shinchosha.co.jp/book/120142/",
+    "amazon": "https://www.amazon.co.jp/dp/4101201420",
+    "cover": {
+      "credit": "津村記久子『この世にたやすい仕事はない』（新潮文庫刊）",
+      "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+      "file": "9784101201429.jpg",
+      "image": "https://www.shinchosha.co.jp/images_v2/book/cover/120142/120142_xl.jpg",
+      "publisher": "新潮社",
+      "source": "https://www.shinchosha.co.jp/book/120142/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-27",
+      "rights_url": "https://www.shinchosha.co.jp/help/ask.html",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途",
+      "sha256": "32a7406da8fc66b76b09d57b21fcae7afa51f55840ce7d8c541ac50322e3091f",
+      "width": 351,
+      "height": 500
+    },
+    "metadata": {
+      "isbn": "9784101201429",
+      "format": "文庫",
+      "published": "2018-11-28",
+      "pages": 432,
+      "pages_source": "https://www.shinchosha.co.jp/book/120142/"
+    }
+  },
+  "isbn-9784101339115": {
+    "title": "きらきらひかる",
+    "author": "江國香織",
+    "url": "https://www.shinchosha.co.jp/book/133911/",
+    "amazon": "https://www.amazon.co.jp/dp/4101339112",
+    "cover": {
+      "credit": "江國香織『きらきらひかる』（新潮文庫刊）",
+      "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+      "file": "9784101339115.jpg",
+      "image": "https://www.shinchosha.co.jp/images_v2/book/cover/133911/133911_xl.jpg",
+      "publisher": "新潮社",
+      "source": "https://www.shinchosha.co.jp/book/133911/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-27",
+      "rights_url": "https://www.shinchosha.co.jp/help/ask.html",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途",
+      "sha256": "622416694236ab333a425254a986d7bb9a2cbe2dbd5bbd8d1a1ef69e92d46278",
+      "width": 422,
+      "height": 600
+    },
+    "metadata": {
+      "isbn": "9784101339115",
+      "format": "文庫",
+      "published": "1994-05-30",
+      "pages": 224,
+      "pages_source": "https://www.shinchosha.co.jp/book/133911/"
+    }
   }
 }
