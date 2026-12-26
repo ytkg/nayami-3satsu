@@ -19746,5 +19746,117 @@
       "pages": 400,
       "pages_source": "https://www.hanmoto.com/bd/isbn/9784560072820"
     }
+  },
+  "isbn-9784103336419": {
+    "title": "工場",
+    "author": "小山田浩子",
+    "url": "https://www.shinchosha.co.jp/book/333641/",
+    "amazon": "https://www.amazon.co.jp/dp/4103336412",
+    "cover": {
+      "credit": "小山田浩子『工場』（新潮社刊）",
+      "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+      "file": "9784103336419.jpg",
+      "image": "https://www.shinchosha.co.jp/images_v2/book/cover/333641/333641_xl.jpg",
+      "publisher": "新潮社",
+      "source": "https://www.shinchosha.co.jp/book/333641/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-27",
+      "rights_url": "https://www.shinchosha.co.jp/help/ask.html",
+      "conditions": "公式書影を加工せず、書名・著者名・発行元を近接表示する本の紹介用途。",
+      "sha256": "d56282be73b0f9402fa02305ec601a42b2d11c8446037a859e6cad0459b6405e",
+      "width": 345,
+      "height": 500
+    },
+    "metadata": {
+      "isbn": "9784103336419",
+      "format": "四六判",
+      "published": "2013-03-29",
+      "pages": 256,
+      "pages_source": "https://www.shinchosha.co.jp/book/333641/"
+    }
+  },
+  "isbn-9784101259642": {
+    "title": "常設展示室―Permanent Collection―",
+    "author": "原田マハ",
+    "url": "https://www.shinchosha.co.jp/book/125964/",
+    "amazon": "https://www.amazon.co.jp/dp/410125964X",
+    "cover": {
+      "credit": "原田マハ『常設展示室―Permanent Collection―』（新潮文庫刊）",
+      "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+      "file": "9784101259642.jpg",
+      "image": "https://www.shinchosha.co.jp/images_v2/book/cover/125964/125964_xl.jpg",
+      "publisher": "新潮社",
+      "source": "https://www.shinchosha.co.jp/book/125964/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-27",
+      "rights_url": "https://www.shinchosha.co.jp/help/ask.html",
+      "conditions": "公式書影を加工せず、書名・著者名・発行元を近接表示する本の紹介用途。",
+      "sha256": "111ccdb9b5d4b150f0e78599f11feb1e5e09b82ca1e5300c4c47713e853d934f",
+      "width": 422,
+      "height": 600
+    },
+    "metadata": {
+      "isbn": "9784101259642",
+      "format": "新潮文庫",
+      "published": "2021-10-28",
+      "pages": 240,
+      "pages_source": "https://www.shinchosha.co.jp/book/125964/"
+    }
+  },
+  "isbn-9784794974662": {
+    "title": "心の中にもっている問題 詩人の父から子どもたちへの45篇の詩",
+    "author": "長田弘",
+    "url": "https://www.hanmoto.com/bd/isbn/9784794974662",
+    "amazon": "https://www.amazon.co.jp/dp/4794974663",
+    "cover": {
+      "credit": "長田弘『心の中にもっている問題 詩人の父から子どもたちへの45篇の詩』（晶文社刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784794974662",
+      "file": "9784794974662.jpg",
+      "image": "https://img.hanmoto.com/bd/img/9784794974662_600.jpg?lastupdated=2025-10-04T12%3A25%3A59%2B09%3A00",
+      "publisher": "晶文社",
+      "source": "https://www.hanmoto.com/bd/isbn/9784794974662",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-27",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "ISBN詳細の【書影利用可】（連絡不要）確認。原画像を加工せず書名・著者・発行元を近接表示。",
+      "sha256": "de685a663eb510cb720e2e672bf3bb4e846410f0ea066bb7b54939e2c0a95524",
+      "width": 600,
+      "height": 847
+    },
+    "metadata": {
+      "isbn": "9784794974662",
+      "format": "単行本",
+      "published": "2025-04-28",
+      "pages": 176,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784794974662"
+    }
+  },
+  "isbn-9784004317951": {
+    "title": "行動経済学の使い方",
+    "author": "大竹文雄",
+    "url": "https://www.hanmoto.com/bd/isbn/9784004317951",
+    "amazon": "https://www.amazon.co.jp/dp/4004317959",
+    "cover": {
+      "credit": "大竹文雄『行動経済学の使い方』（岩波書店刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784004317951",
+      "file": "9784004317951.jpg",
+      "image": "https://img.hanmoto.com/bd/img/9784004317951_600.jpg?lastupdated=2025-02-05T11%3A20%3A43%2B09%3A00",
+      "publisher": "岩波書店",
+      "source": "https://www.hanmoto.com/bd/isbn/9784004317951",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-27",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "ISBN詳細【書影利用可】（連絡不要）確認。原画像の内容を加工せず本紹介に使用。",
+      "sha256": "cc3c2e4b9b7316c148af9fa356e44c0eed02b1254e9935a7dbf7e26d1f015a0b",
+      "width": 186,
+      "height": 300
+    },
+    "metadata": {
+      "isbn": "9784004317951",
+      "format": "岩波新書",
+      "published": "2019-09-21",
+      "pages": 236,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784004317951"
+    }
   }
 }
