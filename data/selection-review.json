@@ -2215,5 +2215,173 @@
       "isbn-9784480878939",
       "isbn-9784863113220"
     ]
+  },
+  "n057-06|rest": {
+    "before": [
+      "e9784781623870",
+      "d-garden",
+      "museum"
+    ],
+    "changes": [
+      {
+        "replaced": "d-garden",
+        "selected": "isbn-9784829962084",
+        "source": "https://www.hanmoto.com/bd/isbn/9784829962084",
+        "reason": "自分のために何か新しい趣味を始める気力がない日でも、散歩で見かける花を一つ知ることから、小さな楽しみを見つけるために。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "e9784781623870",
+      "isbn-9784829962084",
+      "museum"
+    ]
+  },
+  "n030-01|rest": {
+    "before": [
+      "ua-daywalk",
+      "d-garden",
+      "uc-cat-morishita"
+    ],
+    "changes": [
+      {
+        "replaced": "d-garden",
+        "selected": "isbn-9784806715368",
+        "source": "https://www.hanmoto.com/bd/isbn/9784806715368",
+        "reason": "一人の休日に予定がないとき、近所の木を見てその特徴を探すような、誰かと約束しなくても楽しめる過ごし方を見つけられる。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "ua-daywalk",
+      "isbn-9784806715368",
+      "uc-cat-morishita"
+    ]
+  },
+  "n006-02|rest": {
+    "before": [
+      "forest-notes",
+      "pa-cold-night",
+      "uc-cat-morishita"
+    ],
+    "changes": [
+      {
+        "replaced": "forest-notes",
+        "selected": "isbn-9784875025573",
+        "source": "https://www.hanmoto.com/bd/isbn/9784875025573",
+        "reason": "仕事の段取りばかり思い浮かぶ休日に、身近な自然の中でゆっくり起きていることへ関心を移して、仕事以外の時間を味わうために。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "isbn-9784875025573",
+      "pa-cold-night",
+      "uc-cat-morishita"
+    ]
+  },
+  "n071-06|change": {
+    "before": [
+      "h512116",
+      "s9784791635252",
+      "e9784781617398"
+    ],
+    "changes": [
+      {
+        "replaced": "e9784781617398",
+        "selected": "isbn-9784907542320",
+        "source": "https://www.hanmoto.com/bd/isbn/9784907542320",
+        "reason": "子どもとの遊びを考える余裕がないとき、絵の中から一緒に何かを探すだけでも遊べるため、材料の準備をせず短い時間から楽しめる。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "h512116",
+      "s9784791635252",
+      "isbn-9784907542320"
+    ]
+  },
+  "n090-09|understand": {
+    "before": [
+      "isbn-9784480689559",
+      "isbn-9784480437778",
+      "e-own-time"
+    ],
+    "changes": [
+      {
+        "replaced": "e-own-time",
+        "selected": "isbn-9784000245517",
+        "source": "https://www.hanmoto.com/bd/isbn/9784000245517",
+        "reason": "写真をたくさん残そうと焦るとき、写す対象と向き合って観察する時間そのものにも写真の意味があると考え、撮影との付き合い方を見直すために。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "isbn-9784480689559",
+      "isbn-9784480437778",
+      "isbn-9784000245517"
+    ]
+  },
+  "n088-06|rest": {
+    "before": [
+      "ua-daywalk",
+      "e-own-time",
+      "pc-comfortable-travel"
+    ],
+    "changes": [
+      {
+        "replaced": "ua-daywalk",
+        "selected": "isbn-9784781417370",
+        "source": "https://www.hanmoto.com/bd/isbn/9784781417370",
+        "reason": "休日に特別なことをしなかったと悔やむとき、花や風など小さな出来事にも目を向けて書き留める著者の日々を読み、休みの日を成果だけで測らずに過ごすために。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "isbn-9784781417370",
+      "e-own-time",
+      "pc-comfortable-travel"
+    ]
+  },
+  "n066-04|change": {
+    "before": [
+      "e9784781622910",
+      "h457707",
+      "c-listen"
+    ],
+    "changes": [
+      {
+        "replaced": "h457707",
+        "selected": "isbn-9784991417306",
+        "source": "https://www.hanmoto.com/bd/isbn/9784991417306",
+        "reason": "家族の昔の話を今のうちに聞いておきたいとき、体験談を声の記録として残し、それを聞いた次の世代が自分の言葉で応答する具体的な方法を知るために。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "e9784781622910",
+      "isbn-9784991417306",
+      "c-listen"
+    ]
+  },
+  "n061-01|change": {
+    "before": [
+      "isbn-9784480077394",
+      "chat",
+      "under"
+    ],
+    "changes": [
+      {
+        "replaced": "chat",
+        "selected": "isbn-9784911362709",
+        "source": "https://www.hanmoto.com/bd/isbn/9784911362709",
+        "reason": "親が年を重ねて外出の機会が減っていくのがつらいとき、介護をしながら一緒に出かけるための具体的な準備や支援の選択肢を知るために。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "isbn-9784480077394",
+      "isbn-9784911362709",
+      "under"
+    ]
   }
 }
