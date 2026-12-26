@@ -3055,5 +3055,68 @@
       "isbn-9784480440891",
       "isbn-9784909242105"
     ]
+  },
+  "n028-10|understand": {
+    "before": [
+      "isbn-9784480439192",
+      "isbn-9784480805355",
+      "isbn-9784480684981"
+    ],
+    "changes": [
+      {
+        "replaced": "isbn-9784480684981",
+        "selected": "isbn-9784787726070",
+        "source": "https://www.hanmoto.com/bd/isbn/9784787726070",
+        "reason": "帰郷しても昔の知人や風景が変わり、自分とのつながりが薄れたと感じるとき、自分が過ごした場所を歴史や地域のこれからという視点で見直すために。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "isbn-9784480439192",
+      "isbn-9784480805355",
+      "isbn-9784787726070"
+    ]
+  },
+  "n097-06|understand": {
+    "before": [
+      "isbn-9784480815750",
+      "ua-happy-price",
+      "ud-less-life"
+    ],
+    "changes": [
+      {
+        "replaced": "ud-less-life",
+        "selected": "isbn-9784860116170",
+        "source": "https://www.hanmoto.com/bd/isbn/9784860116170",
+        "reason": "ドラマのような出来事の多い人生を羨ましく感じるとき、自分もそう感じていたという音楽家が、街や日常のささいな光景を言葉にする視点から、平凡さを考え直したい。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "isbn-9784480815750",
+      "ua-happy-price",
+      "isbn-9784860116170"
+    ]
+  },
+  "n016-08|understand": {
+    "before": [
+      "isbn-9784480683755",
+      "friend",
+      "isbn-9784480684981"
+    ],
+    "changes": [
+      {
+        "replaced": "friend",
+        "selected": "isbn-9784326299430",
+        "source": "https://www.hanmoto.com/bd/isbn/9784326299430",
+        "reason": "すでに仲のよい人たちの集まりに入ることを唯一の目標にせず、会話をきっかけに無理のない居場所をつくるという別の視点を得たいときに。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "isbn-9784480683755",
+      "isbn-9784326299430",
+      "isbn-9784480684981"
+    ]
   }
 }
