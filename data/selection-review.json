@@ -2383,5 +2383,110 @@
       "isbn-9784911362709",
       "under"
     ]
+  },
+  "n091-05|change": {
+    "before": [
+      "pb50-many-reading",
+      "e9784781622309",
+      "isbn-9784480440754"
+    ],
+    "changes": [
+      {
+        "replaced": "e9784781622309",
+        "selected": "isbn-9784861827877",
+        "source": "https://www.hanmoto.com/bd/isbn/9784861827877",
+        "reason": "まとまった読書時間を確保しにくい日でも、気になる書評を一編だけ読み、次にじっくり読んでみたい本を探す楽しみを持つために。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "pb50-many-reading",
+      "isbn-9784861827877",
+      "isbn-9784480440754"
+    ]
+  },
+  "n007-02|understand": {
+    "before": [
+      "pb50-errors-new",
+      "isbn-9784480069016",
+      "pd-error"
+    ],
+    "changes": [
+      {
+        "replaced": "pb50-errors-new",
+        "selected": "isbn-9784627667716",
+        "source": "https://www.hanmoto.com/bd/isbn/9784627667716",
+        "reason": "職場で自分のミスを隠したくなったとき、個人を責めるだけでは見逃される設計や手順の問題に目を向け、失敗の共有がなぜ必要か具体例から考えるために。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "isbn-9784627667716",
+      "isbn-9784480069016",
+      "pd-error"
+    ]
+  },
+  "n072-04|understand": {
+    "before": [
+      "isbn-9784480017369",
+      "isbn-9784480688354",
+      "isbn-9784480684288"
+    ],
+    "changes": [
+      {
+        "replaced": "isbn-9784480684288",
+        "selected": "isbn-9784811808376",
+        "source": "https://www.hanmoto.com/bd/isbn/9784811808376",
+        "reason": "行事や部活動への参加が家計と時間を圧迫しているとき、保護者が負う費用や役割がどのように決められているか知り、学校との話し合いの材料にするために。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "isbn-9784480017369",
+      "isbn-9784480688354",
+      "isbn-9784811808376"
+    ]
+  },
+  "n014-08|understand": {
+    "before": [
+      "isbn-9784480689771",
+      "isbn-9784480878854",
+      "ud-less-life"
+    ],
+    "changes": [
+      {
+        "replaced": "isbn-9784480689771",
+        "selected": "isbn-9784877516253",
+        "source": "https://www.hanmoto.com/bd/isbn/9784877516253",
+        "reason": "働く時間を減らすことは収入も減ることだと考えているとき、時間と成果を切り離す会社の取り組みを知り、今の職場で交渉できる条件を探すために。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "isbn-9784877516253",
+      "isbn-9784480878854",
+      "ud-less-life"
+    ]
+  },
+  "n012-07|change": {
+    "before": [
+      "e9784781621708",
+      "isbn-9784480685599",
+      "e-life-map"
+    ],
+    "changes": [
+      {
+        "replaced": "isbn-9784480685599",
+        "selected": "isbn-9784405006119",
+        "source": "https://www.hanmoto.com/bd/isbn/9784405006119",
+        "reason": "今の会社以外で自分の経験がどのくらい役立つかわからないとき、採用側の質問に照らして仕事で出した成果や具体的な経験を言葉にしてみるために。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "e9784781621708",
+      "isbn-9784405006119",
+      "e-life-map"
+    ]
   }
 }
