@@ -3580,5 +3580,131 @@
       "isbn-9784901908368",
       "e9784781621906"
     ]
+  },
+  "n020-04|change": {
+    "before": [
+      "chat",
+      "c-listen",
+      "e9784781620053"
+    ],
+    "changes": [
+      {
+        "replaced": "c-listen",
+        "selected": "isbn-9784910693019",
+        "source": "https://www.hanmoto.com/bd/isbn/9784910693019",
+        "reason": "相手が話し終える前に解決策や反論を出したくなるとき、まず聞いた内容を受けとめ、話の奥にある気持ちや望みを確かめる練習に取り組める。"
+      }
+    ],
+    "reviewed": "2026-12-27",
+    "after": [
+      "chat",
+      "isbn-9784910693019",
+      "e9784781620053"
+    ]
+  },
+  "n016-01|change": {
+    "before": [
+      "e9784781620053",
+      "friend",
+      "isbn-9784480684981"
+    ],
+    "changes": [
+      {
+        "replaced": "e9784781620053",
+        "selected": "isbn-9784326299430",
+        "source": "https://www.hanmoto.com/bd/isbn/9784326299430",
+        "reason": "大人になって新しい友人を作る機会が減ったとき、参加者が経験を語り合う集まりの実践から、すぐに親しくなることを目指さず継続して会話できる場を探すヒントが得られる。"
+      }
+    ],
+    "reviewed": "2026-12-27",
+    "after": [
+      "isbn-9784326299430",
+      "friend",
+      "isbn-9784480684981"
+    ]
+  },
+  "n093-01|understand": {
+    "before": [
+      "e-own-time",
+      "ud-less-life",
+      "time"
+    ],
+    "changes": [
+      {
+        "replaced": "e-own-time",
+        "selected": "isbn-9784865784381",
+        "source": "https://www.hanmoto.com/bd/isbn/9784865784381",
+        "reason": "休日を予定や成果で埋めないと落ち着かないとき、歴史のなかで休息に与えられてきた多様な意味を知り、労働のためだけでない休み方を考えられる。"
+      }
+    ],
+    "reviewed": "2026-12-27",
+    "after": [
+      "isbn-9784865784381",
+      "ud-less-life",
+      "time"
+    ]
+  },
+  "n067-03|change": {
+    "before": [
+      "e9784781621869",
+      "s9784791633784",
+      "isbn-9784480684721"
+    ],
+    "changes": [
+      {
+        "replaced": "e9784781621869",
+        "selected": "isbn-9784491056029",
+        "source": "https://www.hanmoto.com/bd/isbn/9784491056029",
+        "reason": "家族から頼まれると自分の予定を後回しにしてしまうとき、相手を助けたい気持ちと自分が必要とする時間を切り分け、何なら引き受けられるか考える問いが役立つ。"
+      }
+    ],
+    "reviewed": "2026-12-27",
+    "after": [
+      "isbn-9784491056029",
+      "s9784791633784",
+      "isbn-9784480684721"
+    ]
+  },
+  "n090-10|understand": {
+    "before": [
+      "e9784781651187",
+      "e9784781651194",
+      "isbn-9784480683465"
+    ],
+    "changes": [
+      {
+        "replaced": "isbn-9784480683465",
+        "selected": "isbn-9784788518681",
+        "source": "https://www.hanmoto.com/bd/isbn/9784788518681",
+        "reason": "情報が多すぎて何を残すか迷うとき、ドキュメンタリー制作の視点を通して、情報には送り手の選択や編集があることに気づき、判断する前に確かめたいことを整理できる。"
+      }
+    ],
+    "reviewed": "2026-12-27",
+    "after": [
+      "e9784781651187",
+      "e9784781651194",
+      "isbn-9784788518681"
+    ]
+  },
+  "n010-01|rest": {
+    "before": [
+      "pd-spin",
+      "b-old-new-work",
+      "someday"
+    ],
+    "changes": [
+      {
+        "replaced": "pd-spin",
+        "selected": "isbn-9784909992079",
+        "source": "https://www.hanmoto.com/bd/isbn/9784909992079",
+        "reason": "仕事を続けるか辞めるか、すぐに結論を出したくないとき、十一人が仕事や暮らしの中で見つけてきたそれぞれの生き方を読み、今の職場だけで人生を考えなくていいと思える一冊。"
+      }
+    ],
+    "reviewed": "2026-12-27",
+    "after": [
+      "isbn-9784909992079",
+      "b-old-new-work",
+      "someday"
+    ]
   }
 }
