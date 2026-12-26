@@ -19438,5 +19438,61 @@
       "pages": 296,
       "pages_source": "https://www.hanmoto.com/bd/isbn/9784910693019"
     }
+  },
+  "isbn-9784909992116": {
+    "title": "本棚の記憶 みなか先生の読書人生と「みなか食堂」の自炊爛漫",
+    "author": "三中信宏 著",
+    "url": "https://www.hanmoto.com/bd/isbn/9784909992116",
+    "amazon": "https://www.amazon.co.jp/dp/4909992111",
+    "cover": {
+      "credit": "三中信宏 著『本棚の記憶 みなか先生の読書人生と「みなか食堂」の自炊爛漫』（灯光舎刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784909992116",
+      "file": "9784909992116.jpg",
+      "image": "https://img.hanmoto.com/bd/img/9784909992116_600.jpg?lastupdated=2026-06-23T11%3A27%3A15%2B09%3A00",
+      "publisher": "灯光舎",
+      "source": "https://www.hanmoto.com/bd/isbn/9784909992116",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-27",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "ISBN詳細の【書影利用可】（連絡不要）確認。原画像を加工せず書名・著者・発行元を近接表示。",
+      "sha256": "ec772471d38661eee760765d1d2f06f785c4b201cfa42b46b655e9a90ef69282",
+      "width": 600,
+      "height": 845
+    },
+    "metadata": {
+      "isbn": "9784909992116",
+      "format": "単行本",
+      "published": "2026-06-10",
+      "pages": 312,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784909992116"
+    }
+  },
+  "isbn-9784866677507": {
+    "title": "効率アップ！チーム力アップ！モチベーションアップ！リーダーの任せる技術",
+    "author": "岡本文宏 著",
+    "url": "https://www.hanmoto.com/bd/isbn/9784866677507",
+    "amazon": "https://www.amazon.co.jp/dp/4866677503",
+    "cover": {
+      "credit": "岡本文宏 著『効率アップ！チーム力アップ！モチベーションアップ！リーダーの任せる技術』（あさ出版刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784866677507",
+      "file": "9784866677507.jpg",
+      "image": "https://img.hanmoto.com/bd/img/9784866677507_600.jpg?lastupdated=2025-05-08T17%3A22%3A25%2B09%3A00",
+      "publisher": "あさ出版",
+      "source": "https://www.hanmoto.com/bd/isbn/9784866677507",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-27",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "ISBN詳細の【書影利用可】（連絡不要）確認。原画像を加工せず書名・著者・発行元を近接表示。",
+      "sha256": "b689a50534810c29529b71bac623ee3f2fabe7458089fafa5f95bbd2b44e4f71",
+      "width": 600,
+      "height": 881
+    },
+    "metadata": {
+      "isbn": "9784866677507",
+      "format": "単行本",
+      "published": "2025-05-20",
+      "pages": 240,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784866677507"
+    }
   }
 }
