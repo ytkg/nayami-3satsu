@@ -3202,5 +3202,89 @@
       "ub-charm",
       "isbn-9784910426075"
     ]
+  },
+  "n076-01|understand": {
+    "before": [
+      "kind-to-self",
+      "isbn-9784101267715",
+      "body"
+    ],
+    "changes": [
+      {
+        "replaced": "kind-to-self",
+        "selected": "isbn-9784594098261",
+        "source": "https://www.hanmoto.com/bd/isbn/9784594098261",
+        "reason": "他の親がうまくやっているように見えて自分と比べてしまうとき、同じように人と比べて落ち込んだり、ママ同士の話についていけなかったりする相談に対する回答から、無理に周囲に合わせない考え方を探せる。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "isbn-9784594098261",
+      "isbn-9784101267715",
+      "body"
+    ]
+  },
+  "n070-06|understand": {
+    "before": [
+      "isbn-9784480073327",
+      "isbn-9784480094872",
+      "isbn-9784480067470"
+    ],
+    "changes": [
+      {
+        "replaced": "isbn-9784480067470",
+        "selected": "isbn-9784750333526",
+        "source": "https://www.hanmoto.com/bd/isbn/9784750333526",
+        "reason": "ほかの子の成績や行動を引き合いに出してしまうとき、きょうだいを比べて余計な言葉をかけてしまう親の相談事例から、比較以外の伝え方を考える手がかりにできる。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "isbn-9784480073327",
+      "isbn-9784480094872",
+      "isbn-9784750333526"
+    ]
+  },
+  "n021-01|change": {
+    "before": [
+      "chat",
+      "c-listen",
+      "c-dialogue"
+    ],
+    "changes": [
+      {
+        "replaced": "c-dialogue",
+        "selected": "isbn-9784491056029",
+        "source": "https://www.hanmoto.com/bd/isbn/9784491056029",
+        "reason": "相手のために動くことには慣れていても、自分から頼みごとを切り出すことが難しいとき、他人の必要だけでなく、自分がいま何を必要としているか確かめる問いから始められる。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "chat",
+      "c-listen",
+      "isbn-9784491056029"
+    ]
+  },
+  "n010-10|understand": {
+    "before": [
+      "isbn-9784480441393",
+      "isbn-9784480069764",
+      "c-unplanned"
+    ],
+    "changes": [
+      {
+        "replaced": "c-unplanned",
+        "selected": "isbn-9784909992079",
+        "source": "https://www.hanmoto.com/bd/isbn/9784909992079",
+        "reason": "選んだ転職先に馴染めず後悔するとき、仕事の方向を変えたり暮らす場所を移したりした人々の文章を読むことで、一度の選択を人生全体の成功や失敗と結びつけずに捉え直せる。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "isbn-9784480441393",
+      "isbn-9784480069764",
+      "isbn-9784909992079"
+    ]
   }
 }

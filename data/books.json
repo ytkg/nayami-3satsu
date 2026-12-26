@@ -19298,5 +19298,33 @@
       "pages": 228,
       "pages_source": "https://www.hanmoto.com/bd/isbn/9784892900815"
     }
+  },
+  "isbn-9784594098261": {
+    "title": "こうしたらきっとうまくいく 心がフワッと軽くなる82のヒント",
+    "author": "高尾美穂 著",
+    "url": "https://www.hanmoto.com/bd/isbn/9784594098261",
+    "amazon": "https://www.amazon.co.jp/dp/4594098266",
+    "cover": {
+      "credit": "高尾美穂 著『こうしたらきっとうまくいく 心がフワッと軽くなる82のヒント』（扶桑社刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784594098261",
+      "file": "9784594098261.jpg",
+      "image": "https://img.hanmoto.com/bd/img/9784594098261_600.jpg?lastupdated=2024-07-29T16%3A08%3A59%2B09%3A00",
+      "publisher": "扶桑社",
+      "source": "https://www.hanmoto.com/bd/isbn/9784594098261",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-26",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "ISBN詳細の【書影利用可】（連絡不要）確認。原画像を加工せず書名・著者・発行元を近接表示。",
+      "sha256": "3ba4d56133f748bb4985b71fb4a0512ab3f41c2e836bf97600e637d1fa6e7a77",
+      "width": 600,
+      "height": 881
+    },
+    "metadata": {
+      "isbn": "9784594098261",
+      "format": "単行本",
+      "published": "2024-08-08",
+      "pages": 176,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784594098261"
+    }
   }
 }
