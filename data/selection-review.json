@@ -2593,5 +2593,89 @@
       "isbn-9784908465130",
       "isbn-9784480687555"
     ]
+  },
+  "n021-04|understand": {
+    "before": [
+      "isbn-9784480071545",
+      "c-carers",
+      "isbn-9784480077363"
+    ],
+    "changes": [
+      {
+        "replaced": "isbn-9784480071545",
+        "selected": "isbn-9784491056029",
+        "source": "https://www.hanmoto.com/bd/isbn/9784491056029",
+        "reason": "頼られるたびに引き受けてしまい、断ると罪悪感があるとき、自分が負える役割と相手自身が担う役割を分けて考えるために。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "isbn-9784491056029",
+      "c-carers",
+      "isbn-9784480077363"
+    ]
+  },
+  "n093-01|rest": {
+    "before": [
+      "forest-notes",
+      "ua-daywalk",
+      "uc-cat-morishita"
+    ],
+    "changes": [
+      {
+        "replaced": "uc-cat-morishita",
+        "selected": "isbn-9784911632000",
+        "source": "https://www.hanmoto.com/bd/isbn/9784911632000",
+        "reason": "休日にも何か成果を残さなければと思う日に、主人公の格好悪い失敗や小さな楽しみを一話ずつ気楽に読んで過ごすために。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "forest-notes",
+      "ua-daywalk",
+      "isbn-9784911632000"
+    ]
+  },
+  "n005-04|change": {
+    "before": [
+      "isbn-9784480077622",
+      "c-relating",
+      "e9784781625218"
+    ],
+    "changes": [
+      {
+        "replaced": "c-relating",
+        "selected": "isbn-9784901908368",
+        "source": "https://www.hanmoto.com/bd/isbn/9784901908368",
+        "reason": "熱意の違う同僚にいら立つとき、相手を説得することだけに集中せず、自分と相手のやり取りを振り返り、言葉の選び方を見直すために。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "isbn-9784480077622",
+      "isbn-9784901908368",
+      "e9784781625218"
+    ]
+  },
+  "n024-03|understand": {
+    "before": [
+      "s9784791627165",
+      "s9784791634590",
+      "c-dialogue"
+    ],
+    "changes": [
+      {
+        "replaced": "s9784791627165",
+        "selected": "isbn-9784750323978",
+        "source": "https://www.hanmoto.com/bd/isbn/9784750323978",
+        "reason": "相手の短い言葉に悪意が隠れていると感じたとき、実際に発された表現と、自分が省略された部分に補った解釈を区別して考えるために。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "isbn-9784750323978",
+      "s9784791634590",
+      "c-dialogue"
+    ]
   }
 }
