@@ -3118,5 +3118,89 @@
       "isbn-9784326299430",
       "isbn-9784480684981"
     ]
+  },
+  "n094-03|rest": {
+    "before": [
+      "pd-spin",
+      "someday",
+      "d-swallow"
+    ],
+    "changes": [
+      {
+        "replaced": "someday",
+        "selected": "isbn-9784909992079",
+        "source": "https://www.hanmoto.com/bd/isbn/9784909992079",
+        "reason": "自分で決めたはずの進路に納得できないとき、ほかの人が仕事を変えたり、暮らしに余白をつくったりしてきた具体的な話を読むことで、今すぐ大きな決断をしなくても別の生き方を想像できる。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "pd-spin",
+      "isbn-9784909992079",
+      "d-swallow"
+    ]
+  },
+  "n100-09|change": {
+    "before": [
+      "e9784781622910",
+      "ud-letters-family",
+      "e9784781622668"
+    ],
+    "changes": [
+      {
+        "replaced": "e9784781622668",
+        "selected": "isbn-9784892900815",
+        "source": "https://www.hanmoto.com/bd/isbn/9784892900815",
+        "reason": "自分史を書きたいけれど何を取り上げればよいかわからないとき、家族の仕事や暮らしの道具、土地の変化といった具体的な出来事から人生を振り返る実例として。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "e9784781622910",
+      "ud-letters-family",
+      "isbn-9784892900815"
+    ]
+  },
+  "n052-06|understand": {
+    "before": [
+      "isbn-9784480685308",
+      "isbn-9784480073693",
+      "isbn-9784480843210"
+    ],
+    "changes": [
+      {
+        "replaced": "isbn-9784480843210",
+        "selected": "isbn-9784911191019",
+        "source": "https://www.hanmoto.com/bd/isbn/9784911191019",
+        "reason": "他人の期待に応じて選んできたと感じるとき、世間の価値基準に合わせて自分を飾ることよりも、仕事や暮らしで自分のものさしを持つ五人の実例から、選択の基準を見直せる。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "isbn-9784480685308",
+      "isbn-9784480073693",
+      "isbn-9784911191019"
+    ]
+  },
+  "n043-01|rest": {
+    "before": [
+      "isbn-9784480439659",
+      "ub-charm",
+      "someday"
+    ],
+    "changes": [
+      {
+        "replaced": "someday",
+        "selected": "isbn-9784910426075",
+        "source": "https://www.hanmoto.com/bd/isbn/9784910426075",
+        "reason": "励ましの言葉まで重荷になる日に、繊細さを抱えた著者が傷ついたときに出会った言葉とその体験を読み、自分にとって無理なく受け止められる言葉を探せる。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "isbn-9784480439659",
+      "ub-charm",
+      "isbn-9784910426075"
+    ]
   }
 }

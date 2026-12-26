@@ -19242,5 +19242,61 @@
       "pages": 344,
       "pages_source": "https://www.hanmoto.com/bd/isbn/9784787726070"
     }
+  },
+  "isbn-9784909992079": {
+    "title": "どうにかこうにか、生きていく",
+    "author": "青木真兵 編著／小山潤・石垣慧・青木海青子・山本佳奈子・ヒトミ★クバーナ・栗原慎吾・梅田直美・柿内正午・真野遥・栢木清吾 著",
+    "url": "https://www.hanmoto.com/bd/isbn/9784909992079",
+    "amazon": "https://www.amazon.co.jp/dp/4909992073",
+    "cover": {
+      "credit": "青木真兵 編著／小山潤・石垣慧・青木海青子・山本佳奈子・ヒトミ★クバーナ・栗原慎吾・梅田直美・柿内正午・真野遥・栢木清吾 著『どうにかこうにか、生きていく』（灯光舎刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784909992079",
+      "file": "9784909992079.jpg",
+      "image": "https://img.hanmoto.com/bd/img/9784909992079_600.jpg?lastupdated=2026-11-30T08%3A54%3A27%2B09%3A00",
+      "publisher": "灯光舎",
+      "source": "https://www.hanmoto.com/bd/isbn/9784909992079",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-26",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "ISBN詳細の【書影利用可】（連絡不要）確認。原画像を加工せず書名・著者・発行元を近接表示。",
+      "sha256": "d14b28130412dc37947e8a57e855f1f1daefdfe8e725600ebfa275f0801b01d9",
+      "width": 600,
+      "height": 810
+    },
+    "metadata": {
+      "isbn": "9784909992079",
+      "format": "単行本",
+      "published": "2026-11-20",
+      "pages": 224,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784909992079"
+    }
+  },
+  "isbn-9784892900815": {
+    "title": "80歳のとまどい わが人生 その通り道 沖縄アリンクリン",
+    "author": "金城辰廣 著",
+    "url": "https://www.hanmoto.com/bd/isbn/9784892900815",
+    "amazon": "https://www.amazon.co.jp/dp/4892900818",
+    "cover": {
+      "credit": "金城辰廣 著『80歳のとまどい わが人生 その通り道 沖縄アリンクリン』（北斗書房刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784892900815",
+      "file": "9784892900815.jpg",
+      "image": "https://img.hanmoto.com/bd/img/9784892900815_600.jpg?lastupdated=2026-10-15T17%3A38%3A33%2B09%3A00",
+      "publisher": "北斗書房",
+      "source": "https://www.hanmoto.com/bd/isbn/9784892900815",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-26",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "ISBN詳細の【書影利用可】（連絡不要）確認。原画像を加工せず書名・著者・発行元を近接表示。",
+      "sha256": "fdf695e06ccf5fe6fc41e27b1d7e0fe3fd6847ae4839f37c9ea92e0a8a074ae9",
+      "width": 600,
+      "height": 893
+    },
+    "metadata": {
+      "isbn": "9784892900815",
+      "format": "単行本",
+      "published": "2026-10-31",
+      "pages": 228,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784892900815"
+    }
   }
 }
