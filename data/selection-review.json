@@ -3475,5 +3475,110 @@
       "e9784781618371",
       "isbn-9784480815750"
     ]
+  },
+  "n072-06|understand": {
+    "before": [
+      "h625253",
+      "isbn-9784480684288",
+      "isbn-9784480684387"
+    ],
+    "changes": [
+      {
+        "replaced": "isbn-9784480684387",
+        "selected": "isbn-9784907902360",
+        "source": "https://www.hanmoto.com/bd/isbn/9784907902360",
+        "reason": "学校に行きたくないと子どもに打ち明けられたとき、不登校を経験した本人や親の語りから、今の学校に戻ることだけではない進路や家庭での対応を考えられる。"
+      }
+    ],
+    "reviewed": "2026-12-27",
+    "after": [
+      "h625253",
+      "isbn-9784480684288",
+      "isbn-9784907902360"
+    ]
+  },
+  "n088-01|change": {
+    "before": [
+      "isbn-9784480066947",
+      "e9784781622668",
+      "thoughts"
+    ],
+    "changes": [
+      {
+        "replaced": "thoughts",
+        "selected": "isbn-9784491056739",
+        "source": "https://www.hanmoto.com/bd/isbn/9784491056739",
+        "reason": "仕事に追われているのに手応えがないとき、作業量を増やすだけでなく、自分で進め方を選べる余地や取り組みやすい工夫を探すための具体的な視点になる。"
+      }
+    ],
+    "reviewed": "2026-12-27",
+    "after": [
+      "isbn-9784480066947",
+      "e9784781622668",
+      "isbn-9784491056739"
+    ]
+  },
+  "n007-03|change": {
+    "before": [
+      "pb50-errors-new",
+      "pd-error",
+      "e9784781622668"
+    ],
+    "changes": [
+      {
+        "replaced": "e9784781622668",
+        "selected": "isbn-9784627667716",
+        "source": "https://www.hanmoto.com/bd/isbn/9784627667716",
+        "reason": "同じミスを繰り返すとき、製品事故やリコールの具体的な原因分析を読むことで、注意するという決意だけでなく、手順や設計のどこを変えれば再発を防げるか考えられる。"
+      }
+    ],
+    "reviewed": "2026-12-27",
+    "after": [
+      "pb50-errors-new",
+      "pd-error",
+      "isbn-9784627667716"
+    ]
+  },
+  "n017-04|change": {
+    "before": [
+      "isbn-9784480440488",
+      "c-dialogue",
+      "c-relating"
+    ],
+    "changes": [
+      {
+        "replaced": "c-relating",
+        "selected": "isbn-9784491056029",
+        "source": "https://www.hanmoto.com/bd/isbn/9784491056029",
+        "reason": "友達の誘いに応じることを優先して疲れてしまうとき、他人を助けたい気持ちと自分の必要を両立する問いを通して、今の自分が何を引き受けられるか整理できる。"
+      }
+    ],
+    "reviewed": "2026-12-27",
+    "after": [
+      "isbn-9784480440488",
+      "c-dialogue",
+      "isbn-9784491056029"
+    ]
+  },
+  "n004-01|understand": {
+    "before": [
+      "s9784791632053",
+      "c-relating",
+      "e9784781621906"
+    ],
+    "changes": [
+      {
+        "replaced": "c-relating",
+        "selected": "isbn-9784901908368",
+        "source": "https://www.hanmoto.com/bd/isbn/9784901908368",
+        "reason": "上司とのやり取りが緊張や反発に変わるとき、交流分析の具体的な対話事例から、相手の言葉に自分がどんな反応を返しているのか観察し、関係のパターンを考えられる。"
+      }
+    ],
+    "reviewed": "2026-12-27",
+    "after": [
+      "s9784791632053",
+      "isbn-9784901908368",
+      "e9784781621906"
+    ]
   }
 }

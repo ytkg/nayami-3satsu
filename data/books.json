@@ -19354,5 +19354,61 @@
       "pages": 160,
       "pages_source": "https://www.hanmoto.com/bd/isbn/9784750516783"
     }
+  },
+  "isbn-9784907902360": {
+    "title": "ここは自信をとり戻す学校 福岡のある登校型通信制高校と不登校の生徒家族の10年",
+    "author": "忘羊社 編・正井彩香 取材・執筆・藤村興晴 取材・執筆・林舞 絵",
+    "url": "https://www.hanmoto.com/bd/isbn/9784907902360",
+    "amazon": "https://www.amazon.co.jp/dp/4907902360",
+    "cover": {
+      "credit": "忘羊社 編・正井彩香 取材・執筆・藤村興晴 取材・執筆・林舞 絵『ここは自信をとり戻す学校 福岡のある登校型通信制高校と不登校の生徒家族の10年』（忘羊社刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784907902360",
+      "file": "9784907902360.jpg",
+      "image": "https://img.hanmoto.com/bd/img/9784907902360_600.jpg?lastupdated=2024-10-31T19%3A48%3A46%2B09%3A00",
+      "publisher": "忘羊社",
+      "source": "https://www.hanmoto.com/bd/isbn/9784907902360",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-27",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "ISBN詳細の【書影利用可】（連絡不要）確認。原画像を加工せず書名・著者・発行元を近接表示。",
+      "sha256": "a26def496c5705839139e48a1d469751cf2cf41efcdef61cdb094148383e4d75",
+      "width": 600,
+      "height": 852
+    },
+    "metadata": {
+      "isbn": "9784907902360",
+      "format": "単行本",
+      "published": "2024-11-10",
+      "pages": 296,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784907902360"
+    }
+  },
+  "isbn-9784491056739": {
+    "title": "feel good 快適な努力で最高の成果を上げる方法",
+    "author": "アリ・アブダール 著・児島修 訳",
+    "url": "https://www.hanmoto.com/bd/isbn/9784491056739",
+    "amazon": "https://www.amazon.co.jp/dp/4491056730",
+    "cover": {
+      "credit": "アリ・アブダール 著・児島修 訳『feel good 快適な努力で最高の成果を上げる方法』（東洋館出版社刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784491056739",
+      "file": "9784491056739.jpg",
+      "image": "https://img.hanmoto.com/bd/img/9784491056739_600.jpg?lastupdated=2024-11-07T17%3A26%3A56%2B09%3A00",
+      "publisher": "東洋館出版社",
+      "source": "https://www.hanmoto.com/bd/isbn/9784491056739",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-27",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "ISBN詳細の【書影利用可】（連絡不要）確認。原画像を加工せず書名・著者・発行元を近接表示。第三者や東洋館出版社・関係者に迷惑や不快感を抱かせる行為等の禁止に従う。",
+      "sha256": "d6cddf85bc7c8777d1865a1da42cc902e39f099179f2c24cdf0fae8684001058",
+      "width": 600,
+      "height": 880
+    },
+    "metadata": {
+      "isbn": "9784491056739",
+      "format": "単行本",
+      "published": "2024-12-18",
+      "pages": 304,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784491056739"
+    }
   }
 }
