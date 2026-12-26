@@ -2992,5 +2992,68 @@
       "e9784781617282",
       "isbn-9784787235022"
     ]
+  },
+  "n086-02|change": {
+    "before": [
+      "isbn-9784480437822",
+      "isbn-9784480873712",
+      "isbn-9784480071606"
+    ],
+    "changes": [
+      {
+        "replaced": "isbn-9784480437822",
+        "selected": "isbn-9784866673028",
+        "source": "https://www.hanmoto.com/bd/isbn/9784866673028",
+        "reason": "起きてから複数の用事に追われて焦ってしまう朝に、支度を始める前の短い習慣を一つ決め、落ち着いて行動を始める工夫を探すために。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "isbn-9784866673028",
+      "isbn-9784480873712",
+      "isbn-9784480071606"
+    ]
+  },
+  "n093-01|change": {
+    "before": [
+      "museum",
+      "ua-rice",
+      "kind-to-self"
+    ],
+    "changes": [
+      {
+        "replaced": "kind-to-self",
+        "selected": "isbn-9784534062703",
+        "source": "https://www.hanmoto.com/bd/isbn/9784534062703",
+        "reason": "休日も何かをし続けないと落ち着かないとき、まず一分だけ休む具体的な方法から試し、短い休息を予定に組み込んでみるために。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "museum",
+      "ua-rice",
+      "isbn-9784534062703"
+    ]
+  },
+  "n091-02|change": {
+    "before": [
+      "pb50-many-reading",
+      "isbn-9784480440891",
+      "isbn-9784480077301"
+    ],
+    "changes": [
+      {
+        "replaced": "isbn-9784480077301",
+        "selected": "isbn-9784909242105",
+        "source": "https://www.hanmoto.com/bd/isbn/9784909242105",
+        "reason": "一冊を読み切ることより、日々読んだ箇所を記録したり別の本を開いたりする読書生活に目を向け、自分のペースで読む方法を探すために。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "pb50-many-reading",
+      "isbn-9784480440891",
+      "isbn-9784909242105"
+    ]
   }
 }

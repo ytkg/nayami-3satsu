@@ -19186,5 +19186,33 @@
       "pages": 272,
       "pages_source": "https://www.amazon.co.jp/dp/4907300085"
     }
+  },
+  "isbn-9784866673028": {
+    "title": "毎日がうまくいく 朝のスイッチ",
+    "author": "大嶋信頼 著",
+    "url": "https://www.hanmoto.com/bd/isbn/9784866673028",
+    "amazon": "https://www.amazon.co.jp/dp/4866673028",
+    "cover": {
+      "credit": "大嶋信頼 著『毎日がうまくいく 朝のスイッチ』（あさ出版刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784866673028",
+      "file": "9784866673028.jpg",
+      "image": "https://img.hanmoto.com/bd/img/9784866673028_600.jpg?lastupdated=2021-08-11T10%3A16%3A47%2B09%3A00",
+      "publisher": "あさ出版",
+      "source": "https://www.hanmoto.com/bd/isbn/9784866673028",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-26",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "ISBN詳細の【書影利用可】（連絡不要）確認。原画像を加工せず書名・著者・発行元を近接表示。",
+      "sha256": "952136a3e13bda2e7869a10579a8c79501d3770880aa0cdf3eda36a17aecf861",
+      "width": 600,
+      "height": 882
+    },
+    "metadata": {
+      "isbn": "9784866673028",
+      "format": "単行本",
+      "published": "2021-08-20",
+      "pages": 192,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784866673028"
+    }
   }
 }
