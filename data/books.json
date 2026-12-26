@@ -19522,5 +19522,61 @@
       "pages": 192,
       "pages_source": "https://www.hanmoto.com/bd/isbn/9784788518933"
     }
+  },
+  "isbn-9784903908946": {
+    "title": "今日の人生",
+    "author": "益田ミリ 著",
+    "url": "https://www.hanmoto.com/bd/isbn/9784903908946",
+    "amazon": "https://www.amazon.co.jp/dp/4903908941",
+    "cover": {
+      "credit": "益田ミリ 著『今日の人生』（ミシマ社刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784903908946",
+      "file": "9784903908946.jpg",
+      "image": "https://img.hanmoto.com/bd/img/9784903908946_600.jpg?lastupdated=2023-12-15T10%3A04%3A12%2B09%3A00",
+      "publisher": "ミシマ社",
+      "source": "https://www.hanmoto.com/bd/isbn/9784903908946",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-27",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "ISBN詳細の【書影利用可】（連絡不要）確認。原画像を加工せず書名・著者・発行元を近接表示。",
+      "sha256": "573ab2ef6a5c7afb71284501a8f018ff0ee97fdaa1850c854e26ddaac12f626f",
+      "width": 600,
+      "height": 878
+    },
+    "metadata": {
+      "isbn": "9784903908946",
+      "format": "単行本",
+      "published": "2017-04-20",
+      "pages": 240,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784903908946"
+    }
+  },
+  "isbn-9784903908793": {
+    "title": "脚本版　ほしいものはなんですか？",
+    "author": "益田ミリ 著",
+    "url": "https://www.hanmoto.com/bd/isbn/9784903908793",
+    "amazon": "https://www.amazon.co.jp/dp/4903908798",
+    "cover": {
+      "credit": "益田ミリ 著『脚本版　ほしいものはなんですか？』（ミシマ社刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784903908793",
+      "file": "9784903908793.jpg",
+      "image": "https://img.hanmoto.com/bd/img/9784903908793_600.jpg?lastupdated=2022-09-30T20%3A54%3A30%2B09%3A00",
+      "publisher": "ミシマ社",
+      "source": "https://www.hanmoto.com/bd/isbn/9784903908793",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-27",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "ISBN詳細の【書影利用可】（連絡不要）確認。原画像を加工せず書名・著者・発行元を近接表示。",
+      "sha256": "9a84c94a15c729b41472a5ed90b3addf5dc6b41885e6603e404cb706c216ee24",
+      "width": 600,
+      "height": 865
+    },
+    "metadata": {
+      "isbn": "9784903908793",
+      "format": "単行本",
+      "published": "2016-08-25",
+      "pages": 96,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784903908793"
+    }
   }
 }

@@ -4021,5 +4021,110 @@
       "isbn-9784480437822",
       "isbn-9784491056739"
     ]
+  },
+  "n006-09|rest": {
+    "before": [
+      "e-own-time",
+      "ua-daywalk",
+      "pa-cold-night"
+    ],
+    "changes": [
+      {
+        "replaced": "ua-daywalk",
+        "selected": "isbn-9784903908946",
+        "source": "https://www.hanmoto.com/bd/isbn/9784903908946",
+        "reason": "仕事のことが帰宅後も頭を占めている夜に、通勤途中の車内や食卓の小さな出来事を描く数ページの漫画を一話ずつ読み、仕事以外の時間へ気持ちを移すために。"
+      }
+    ],
+    "reviewed": "2026-12-27",
+    "after": [
+      "e-own-time",
+      "isbn-9784903908946",
+      "pa-cold-night"
+    ]
+  },
+  "n037-02|rest": {
+    "before": [
+      "pd-spin",
+      "isbn-9784480441126",
+      "ua-daywalk"
+    ],
+    "changes": [
+      {
+        "replaced": "ua-daywalk",
+        "selected": "isbn-9784903908793",
+        "source": "https://www.hanmoto.com/bd/isbn/9784903908793",
+        "reason": "周囲の結婚報告が続いて焦る日に、異なる生活を送る女性たちの会話を読み、結婚しているかどうかだけではそれぞれの心の内はわからないと感じられる一冊。"
+      }
+    ],
+    "reviewed": "2026-12-27",
+    "after": [
+      "pd-spin",
+      "isbn-9784480441126",
+      "isbn-9784903908793"
+    ]
+  },
+  "n044-01|change": {
+    "before": [
+      "pb50-errors-new",
+      "e-mistakes",
+      "thoughts"
+    ],
+    "changes": [
+      {
+        "replaced": "e-mistakes",
+        "selected": "isbn-9784491056739",
+        "source": "https://www.hanmoto.com/bd/isbn/9784491056739",
+        "reason": "完璧に仕上げることを考えるほど手が止まるなら、最初は遊びのように試してみたり、進め方を自分で選ぶ余地を作ったりする方法を、普段の作業に取り入れてみるために。"
+      }
+    ],
+    "reviewed": "2026-12-27",
+    "after": [
+      "pb50-errors-new",
+      "isbn-9784491056739",
+      "thoughts"
+    ]
+  },
+  "n009-07|change": {
+    "before": [
+      "isbn-9784480068842",
+      "isbn-9784480878694",
+      "e9784781625058"
+    ],
+    "changes": [
+      {
+        "replaced": "e9784781625058",
+        "selected": "isbn-9784866677507",
+        "source": "https://www.hanmoto.com/bd/isbn/9784866677507",
+        "reason": "チーム全体を鼓舞する言葉だけでは意欲が戻らないなら、部下の得意なことや任せる範囲を見直し、本人が仕事を引き受けやすい関係を作るための具体策を探せる。"
+      }
+    ],
+    "reviewed": "2026-12-27",
+    "after": [
+      "isbn-9784480068842",
+      "isbn-9784480878694",
+      "isbn-9784866677507"
+    ]
+  },
+  "n016-02|change": {
+    "before": [
+      "e9784781620053",
+      "chat",
+      "c-dialogue"
+    ],
+    "changes": [
+      {
+        "replaced": "c-dialogue",
+        "selected": "isbn-9784910693019",
+        "source": "https://www.hanmoto.com/bd/isbn/9784910693019",
+        "reason": "初対面で質問を次々と用意しようとして疲れるなら、相手の答えに含まれる関心や気持ちに耳を傾け、そこから会話を続けるという対話の視点が役立つ。"
+      }
+    ],
+    "reviewed": "2026-12-27",
+    "after": [
+      "e9784781620053",
+      "chat",
+      "isbn-9784910693019"
+    ]
   }
 }
