@@ -19326,5 +19326,33 @@
       "pages": 176,
       "pages_source": "https://www.hanmoto.com/bd/isbn/9784594098261"
     }
+  },
+  "isbn-9784750516783": {
+    "title": "読書のちから",
+    "author": "若松英輔 著",
+    "url": "https://www.hanmoto.com/bd/isbn/9784750516783",
+    "amazon": "https://www.amazon.co.jp/dp/4750516783",
+    "cover": {
+      "credit": "若松英輔 著『読書のちから』（亜紀書房刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784750516783",
+      "file": "9784750516783.jpg",
+      "image": "https://img.hanmoto.com/bd/img/9784750516783_600.jpg?lastupdated=2024-08-14T17%3A05%3A47%2B09%3A00",
+      "publisher": "亜紀書房",
+      "source": "https://www.hanmoto.com/bd/isbn/9784750516783",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-26",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "ISBN詳細の【書影利用可】（連絡不要）確認。原画像を加工せず書名・著者・発行元を近接表示。",
+      "sha256": "b60a4df7393252404362afbe908c81dbb7e364f5ab67d16b0f6ebe2517fcca10",
+      "width": 600,
+      "height": 836
+    },
+    "metadata": {
+      "isbn": "9784750516783",
+      "format": "単行本",
+      "published": "2020-11-25",
+      "pages": 160,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784750516783"
+    }
   }
 }
