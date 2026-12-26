@@ -2908,5 +2908,89 @@
       "e9784781622095",
       "isbn-9784480075420"
     ]
+  },
+  "n071-09|change": {
+    "before": [
+      "isbn-9784480873712",
+      "pa-housework",
+      "isbn-9784480511638"
+    ],
+    "changes": [
+      {
+        "replaced": "isbn-9784480873712",
+        "selected": "isbn-9784910428017",
+        "source": "https://www.hanmoto.com/bd/isbn/9784910428017",
+        "reason": "家事を手早く済ませることを優先して子どもの出番がなくなるとき、物の置き場所や片づけを親子で考える共同作業として始めてみるために。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "isbn-9784910428017",
+      "pa-housework",
+      "isbn-9784480511638"
+    ]
+  },
+  "n061-01|understand": {
+    "before": [
+      "ud-letters-family",
+      "b-my-father",
+      "ud-shadow"
+    ],
+    "changes": [
+      {
+        "replaced": "ud-shadow",
+        "selected": "isbn-9784907300081",
+        "source": "https://www.hanmoto.com/bd/isbn/9784907300081",
+        "reason": "親の身体が変わっていく様子と、自分の中で生き続ける過去の親の姿が重なるとき、娘として母と過ごした時間を記す作家の視点から、老いる親との関係を見つめるために。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "ud-letters-family",
+      "b-my-father",
+      "isbn-9784907300081"
+    ]
+  },
+  "n069-08|understand": {
+    "before": [
+      "h561030",
+      "h553132",
+      "c-listen"
+    ],
+    "changes": [
+      {
+        "replaced": "h561030",
+        "selected": "isbn-9784907461515",
+        "source": "https://www.hanmoto.com/bd/isbn/9784907461515",
+        "reason": "子どもの悲しみに答えを与えようと焦るとき、物語の登場人物が何を感じているか親子で話し合い、子ども自身の言葉を待つ方法を考えるために。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "isbn-9784907461515",
+      "h553132",
+      "c-listen"
+    ]
+  },
+  "n062-04|understand": {
+    "before": [
+      "isbn-9784480427120",
+      "e9784781617282",
+      "isbn-9784480251572"
+    ],
+    "changes": [
+      {
+        "replaced": "isbn-9784480251572",
+        "selected": "isbn-9784787235022",
+        "source": "https://www.hanmoto.com/bd/isbn/9784787235022",
+        "reason": "介護を外部に頼ると愛情が足りないと思ってしまうとき、家族だけでケアを担うことと愛情を持つことがなぜ結びついてきたか、三つの国の比較から考えるために。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "isbn-9784480427120",
+      "e9784781617282",
+      "isbn-9784787235022"
+    ]
   }
 }

@@ -19130,5 +19130,61 @@
       "published": "2026-05-29",
       "pages": 204
     }
+  },
+  "isbn-9784910428017": {
+    "title": "親子の整理収納",
+    "author": "梶ヶ谷陽子・梶ヶ谷一花 著",
+    "url": "https://www.hanmoto.com/bd/isbn/9784910428017",
+    "amazon": "https://www.amazon.co.jp/dp/4910428011",
+    "cover": {
+      "credit": "梶ヶ谷陽子・梶ヶ谷一花 著『親子の整理収納』（ジー・ビー刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784910428017",
+      "file": "9784910428017.jpg",
+      "image": "https://img.hanmoto.com/bd/img/9784910428017_600.jpg?lastupdated=2021-05-21T12%3A12%3A07%2B09%3A00",
+      "publisher": "ジー・ビー",
+      "source": "https://www.hanmoto.com/bd/isbn/9784910428017",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-26",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "ISBN詳細の【書影利用可】（連絡不要）確認。原画像を加工せず書名・著者・発行元を近接表示。",
+      "sha256": "813f651d0239bb181851d601a78c8b5524961cc85282377dac397b58b66cda89",
+      "width": 600,
+      "height": 847
+    },
+    "metadata": {
+      "isbn": "9784910428017",
+      "format": "単行本",
+      "published": "2021-02-26",
+      "pages": 128,
+      "pages_source": "https://www.amazon.co.jp/dp/4910428011"
+    }
+  },
+  "isbn-9784907300081": {
+    "title": "母が笑う",
+    "author": "シャンタル・アケルマン 著／永田千奈 訳",
+    "url": "https://www.hanmoto.com/bd/isbn/9784907300081",
+    "amazon": "https://www.amazon.co.jp/dp/4907300085",
+    "cover": {
+      "credit": "シャンタル・アケルマン 著／永田千奈 訳『母が笑う』（モ・クシュラ刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784907300081",
+      "file": "9784907300081.jpg",
+      "image": "https://img.hanmoto.com/bd/img/9784907300081_600.jpg?lastupdated=2026-10-26T00%3A59%3A56%2B09%3A00",
+      "publisher": "モ・クシュラ",
+      "source": "https://www.hanmoto.com/bd/isbn/9784907300081",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-26",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "ISBN詳細の【書影利用可】（連絡不要）確認。原画像を加工せず書名・著者・発行元を近接表示。",
+      "sha256": "a1dc22c71f245d079bd57bd6c763db7b328bdd3a61fdd1c91af14df9a3664822",
+      "width": 600,
+      "height": 848
+    },
+    "metadata": {
+      "isbn": "9784907300081",
+      "format": "単行本",
+      "published": "2026-10-06",
+      "pages": 272,
+      "pages_source": "https://www.amazon.co.jp/dp/4907300085"
+    }
   }
 }
