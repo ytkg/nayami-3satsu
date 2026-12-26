@@ -2677,5 +2677,68 @@
       "s9784791634590",
       "c-dialogue"
     ]
+  },
+  "n050-01|rest": {
+    "before": [
+      "meal",
+      "h497238",
+      "ua-daywalk"
+    ],
+    "changes": [
+      {
+        "replaced": "ua-daywalk",
+        "selected": "isbn-9784844137764",
+        "source": "https://www.hanmoto.com/bd/isbn/9784844137764",
+        "reason": "何かの役に立つことをしていないと落ち着かないとき、写真に写る芽や花の形の変化をゆっくり眺めるだけの時間を持つために。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "meal",
+      "h497238",
+      "isbn-9784844137764"
+    ]
+  },
+  "n093-07|rest": {
+    "before": [
+      "h659321",
+      "h681148",
+      "ua-daywalk"
+    ],
+    "changes": [
+      {
+        "replaced": "ua-daywalk",
+        "selected": "isbn-9784863111349",
+        "source": "https://www.hanmoto.com/bd/isbn/9784863111349",
+        "reason": "休日の朝を寝過ごしてしまっても、一日を失ったと考えず、午後の窓辺で写真を一枚ずつ眺めて残りの時間を楽しむために。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "h659321",
+      "h681148",
+      "isbn-9784863111349"
+    ]
+  },
+  "n091-01|understand": {
+    "before": [
+      "isbn-9784480440891",
+      "never",
+      "pb50-many-reading"
+    ],
+    "changes": [
+      {
+        "replaced": "pb50-many-reading",
+        "selected": "isbn-9784909242105",
+        "source": "https://www.hanmoto.com/bd/isbn/9784909242105",
+        "reason": "買った本を読み終える冊数ばかり気にしてしまうとき、本を開く時間がどのようにふだんの生活に溶けこんでいくのか、ひとりの読書家の日記を通して考えるために。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "isbn-9784480440891",
+      "never",
+      "isbn-9784909242105"
+    ]
   }
 }

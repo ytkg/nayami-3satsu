@@ -18832,5 +18832,86 @@
       "published": "2006-09-30",
       "pages": 168
     }
+  },
+  "isbn-9784844137764": {
+    "title": "種から種へ 命つながるお野菜の一生",
+    "author": "鈴木純 文・写真",
+    "url": "https://www.hanmoto.com/bd/isbn/9784844137764",
+    "amazon": "https://www.amazon.co.jp/dp/484413776X",
+    "cover": {
+      "credit": "鈴木純 文・写真『種から種へ 命つながるお野菜の一生』（雷鳥社刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784844137764",
+      "file": "9784844137764.jpg",
+      "image": "https://img.hanmoto.com/bd/img/9784844137764_600.jpg?lastupdated=2023-05-12T16%3A11%3A44%2B09%3A00",
+      "publisher": "雷鳥社",
+      "source": "https://www.hanmoto.com/bd/isbn/9784844137764",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-26",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "ISBN詳細の【書影利用可】（連絡不要）確認。原画像を加工せず書名・著者・発行元を近接表示。",
+      "sha256": "1f452e0279a51f6ca45553838456a9d5cf3099af9afdffa60d93193519020a16",
+      "width": 600,
+      "height": 854
+    },
+    "metadata": {
+      "isbn": "9784844137764",
+      "format": "単行本",
+      "published": "2021-06-22",
+      "pages": 304
+    }
+  },
+  "isbn-9784863111349": {
+    "title": "雨情",
+    "author": "清永安雄 写真",
+    "url": "https://www.hanmoto.com/bd/isbn/9784863111349",
+    "amazon": "https://www.amazon.co.jp/dp/4863111347",
+    "cover": {
+      "credit": "清永安雄 写真『雨情』（産業編集センター刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784863111349",
+      "file": "9784863111349.jpg",
+      "image": "https://img.hanmoto.com/bd/img/9784863111349_600.jpg?lastupdated=2016-04-25T16%3A02%3A05%2B09%3A00",
+      "publisher": "産業編集センター",
+      "source": "https://www.hanmoto.com/bd/isbn/9784863111349",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-26",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "ISBN詳細の【書影利用可】（連絡不要）確認。原画像を加工せず書名・著者・発行元を近接表示。",
+      "sha256": "04ad3e6a9616b63e9e3aaed56ac0cccc6e11c95e6b937d4b6cdc4999613a2e64",
+      "width": 600,
+      "height": 547
+    },
+    "metadata": {
+      "isbn": "9784863111349",
+      "format": "単行本",
+      "published": "2016-05-20",
+      "pages": 112
+    }
+  },
+  "isbn-9784909242105": {
+    "title": "読書の日記 InDesign 入籍 山口くん",
+    "author": "阿久津隆 著",
+    "url": "https://www.hanmoto.com/bd/isbn/9784909242105",
+    "amazon": "https://www.amazon.co.jp/dp/4909242104",
+    "cover": {
+      "credit": "阿久津隆 著『読書の日記 InDesign 入籍 山口くん』（NUMABOOKS刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784909242105",
+      "file": "9784909242105.jpg",
+      "image": "https://img.hanmoto.com/bd/img/9784909242105_600.jpg?lastupdated=2023-10-31T17%3A32%3A14%2B09%3A00",
+      "publisher": "NUMABOOKS",
+      "source": "https://www.hanmoto.com/bd/isbn/9784909242105",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-26",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "ISBN詳細の【書影利用可】（連絡不要）確認。原画像を加工せず書名・著者・発行元を近接表示。",
+      "sha256": "54b511a41b6edd3206be09db6d9acc300637d529d998c410fb8162af07bd0457",
+      "width": 600,
+      "height": 837
+    },
+    "metadata": {
+      "isbn": "9784909242105",
+      "format": "単行本",
+      "published": "2023-05-01",
+      "pages": 672
+    }
   }
 }
