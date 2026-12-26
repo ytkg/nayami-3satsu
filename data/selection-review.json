@@ -3286,5 +3286,89 @@
       "isbn-9784480069764",
       "isbn-9784909992079"
     ]
+  },
+  "n067-02|understand": {
+    "before": [
+      "c-carers",
+      "ud-letters-family",
+      "isbn-9784480077363"
+    ],
+    "changes": [
+      {
+        "replaced": "ud-letters-family",
+        "selected": "isbn-9784811807157",
+        "source": "https://www.hanmoto.com/bd/isbn/9784811807157",
+        "reason": "家で引き受けた世話を自分だけでは手放せないと感じるとき、住民が始めた食事の配達や地域の居場所という具体例から、家族の外に役割を分ける方法を考えられる。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "c-carers",
+      "isbn-9784811807157",
+      "isbn-9784480077363"
+    ]
+  },
+  "n082-05|understand": {
+    "before": [
+      "a-soup-road",
+      "pa-housework",
+      "kind-to-self"
+    ],
+    "changes": [
+      {
+        "replaced": "kind-to-self",
+        "selected": "isbn-9784787235022",
+        "source": "https://www.hanmoto.com/bd/isbn/9784787235022",
+        "reason": "家事や世話の手間を減らすことが家族への愛情を減らすように思えてしまうとき、三つの国でケアと家族愛の結び付け方が異なるという研究から、その負担を当然とする考え方自体を見直せる。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "a-soup-road",
+      "pa-housework",
+      "isbn-9784787235022"
+    ]
+  },
+  "n065-05|understand": {
+    "before": [
+      "e9784781625416",
+      "ud-shadow",
+      "a-eat-together"
+    ],
+    "changes": [
+      {
+        "replaced": "a-eat-together",
+        "selected": "isbn-9784788511514",
+        "source": "https://www.hanmoto.com/bd/isbn/9784788511514",
+        "reason": "家族を亡くしたことを話すと相手に負担をかけるのではないかとためらうとき、喪失を経験した著者の心理臨床の記述から、解決や励ましより先に気持ちを言葉にできる関係について考えられる。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "e9784781625416",
+      "ud-shadow",
+      "isbn-9784788511514"
+    ]
+  },
+  "n076-10|understand": {
+    "before": [
+      "isbn-9784480818539",
+      "isbn-9784480438935",
+      "isbn-9784480077691"
+    ],
+    "changes": [
+      {
+        "replaced": "isbn-9784480077691",
+        "selected": "isbn-9784775201442",
+        "source": "https://www.hanmoto.com/bd/isbn/9784775201442",
+        "reason": "育児の話を子どもとだけでなくほかの大人にも聞いてほしいと感じるとき、育児不安と地域の子育て支援を扱う調査から、家庭の外にも相談の場を求めてよいことを考えられる。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "isbn-9784480818539",
+      "isbn-9784480438935",
+      "isbn-9784775201442"
+    ]
   }
 }
