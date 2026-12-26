@@ -2488,5 +2488,110 @@
       "isbn-9784405006119",
       "e-life-map"
     ]
+  },
+  "n016-03|understand": {
+    "before": [
+      "friend",
+      "isbn-9784480684981",
+      "c-relating"
+    ],
+    "changes": [
+      {
+        "replaced": "friend",
+        "selected": "isbn-9784326299430",
+        "source": "https://www.hanmoto.com/bd/isbn/9784326299430",
+        "reason": "すでに親しい人たちがいる趣味の集まりで、自分も同じ話題に詳しくならなければと感じるとき、参加者全員が過ごしやすい場を一緒につくるという視点を持つために。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "isbn-9784326299430",
+      "isbn-9784480684981",
+      "c-relating"
+    ]
+  },
+  "n066-02|understand": {
+    "before": [
+      "h457707",
+      "h673086",
+      "ua-craft-object"
+    ],
+    "changes": [
+      {
+        "replaced": "ua-craft-object",
+        "selected": "isbn-9784867931745",
+        "source": "https://www.hanmoto.com/bd/isbn/9784867931745",
+        "reason": "実家から引き継ぐ家具を思い出として保管するだけでなく、自分の暮らしの中でどんなふうに使い続けられるか考えるために。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "h457707",
+      "h673086",
+      "isbn-9784867931745"
+    ]
+  },
+  "n096-02|understand": {
+    "before": [
+      "uc-far-town",
+      "isbn-9784480076083",
+      "pc-comfortable-travel"
+    ],
+    "changes": [
+      {
+        "replaced": "isbn-9784480076083",
+        "selected": "isbn-9784254266467",
+        "source": "https://www.hanmoto.com/bd/isbn/9784254266467",
+        "reason": "新しい街で暮らすイメージが湧かないとき、駅からの距離だけでなく、坂道や商店街、歩いて見える風景に注目して候補の街を訪れるために。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "uc-far-town",
+      "isbn-9784254266467",
+      "pc-comfortable-travel"
+    ]
+  },
+  "n015-05|rest": {
+    "before": [
+      "isbn-9784480436993",
+      "isbn-9784480431448",
+      "isbn-9784480684899"
+    ],
+    "changes": [
+      {
+        "replaced": "isbn-9784480684899",
+        "selected": "isbn-9784909910370",
+        "source": "https://www.hanmoto.com/bd/isbn/9784909910370",
+        "reason": "制作物の完成や評価ばかりが気になるとき、手を動かして身近な物を繕うなど、結果を急がない営みとして作ることを眺め直すために。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "isbn-9784480436993",
+      "isbn-9784480431448",
+      "isbn-9784909910370"
+    ]
+  },
+  "n016-04|change": {
+    "before": [
+      "c-relating",
+      "isbn-9784480076083",
+      "isbn-9784480687555"
+    ],
+    "changes": [
+      {
+        "replaced": "isbn-9784480076083",
+        "selected": "isbn-9784908465130",
+        "source": "https://www.hanmoto.com/bd/isbn/9784908465130",
+        "reason": "引っ越したばかりで知り合いがいないとき、一人でも入りやすい店を探して通い、自分のペースで街に親しむきっかけにするために。"
+      }
+    ],
+    "reviewed": "2026-12-26",
+    "after": [
+      "c-relating",
+      "isbn-9784908465130",
+      "isbn-9784480687555"
+    ]
   }
 }
