@@ -119,7 +119,7 @@ if (p/'docs').exists():
   else:assert not ps.schemas,rel
   footer=content.split('<footer class="footer">',1)[1].split('</footer>',1)[0]
   assert '<nav class="footer-sisters" aria-label="姉妹サイト">' in footer,rel
-  assert re.findall(r'<a href="([^"]+)">その(?:問い|子)に、3冊。</a>',footer)==['https://3satsu.com/','https://ehon.3satsu.com/'],rel
+  assert re.findall(r'<a href="([^"]+)">その(?:問い|子)に、3冊。</a>',footer)==['https://toi.3satsu.com/','https://ehon.3satsu.com/'],rel
   prefix='../'*(len(parts)-1)
   assert f'<link rel="icon" type="image/png" sizes="64x64" href="{prefix}assets/favicon.png?v={hashlib.sha256(favicon).hexdigest()[:12]}">' in content,rel
   assert len(re.findall(r'<link rel="icon"[^>]*>',content))==1,rel
@@ -133,7 +133,7 @@ if (p/'docs').exists():
    assert '<h1>このサイトについて</h1>' in main,rel
    assert re.findall(r'<h2>(.*?)</h2>',main)==['選書について','書誌・書影について','アフィリエイトについて','姉妹サイト'],rel
    assert '公的な相談先に相談してください。' in main,rel
-   assert all(url in main for url in ['https://3satsu.com/','https://ehon.3satsu.com/']),rel
+   assert all(url in main for url in ['https://toi.3satsu.com/','https://ehon.3satsu.com/']),rel
   if ps.amazon:assert 'Amazonリンク経由の購入により、紹介料を受け取る場合があります。' in content
   for url in ps.links:
    u=urlparse(url)

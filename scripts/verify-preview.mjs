@@ -72,7 +72,7 @@ if(folder==='docs'){
       assert.equal(info.columns,width===390?1:2);
       assert.equal(info.pad,width===390?'24px':'32px');
       assert.equal(info.label,'姉妹サイト');
-      assert.deepEqual(info.links,[['https://3satsu.com/','','その問いに、3冊。'],['https://ehon.3satsu.com/','','その子に、3冊。']]);
+      assert.deepEqual(info.links,[['https://toi.3satsu.com/','','その問いに、3冊。'],['https://ehon.3satsu.com/','','その子に、3冊。']]);
       assert.equal(info.home,'file://'+d+'/'+folder+'/index.html');
       assert.equal(info.about,'file://'+d+'/'+folder+'/about.html');
       assert.ok(info.legal.includes('専門的な相談や治療を代替するものではありません。'));
