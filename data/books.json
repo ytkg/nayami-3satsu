@@ -19022,5 +19022,113 @@
       "pages": 224,
       "pages_source": "https://www.amazon.co.jp/dp/4801307086"
     }
+  },
+  "isbn-9784794974754": {
+    "title": "だいたいしあわせ",
+    "author": "阿川佐和子 著",
+    "url": "https://www.hanmoto.com/bd/isbn/9784794974754",
+    "amazon": "https://www.amazon.co.jp/dp/4794974752",
+    "cover": {
+      "credit": "阿川佐和子 著『だいたいしあわせ』（晶文社刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784794974754",
+      "file": "9784794974754.jpg",
+      "image": "https://img.hanmoto.com/bd/img/9784794974754_600.jpg?lastupdated=2025-10-04T12%3A27%3A41%2B09%3A00",
+      "publisher": "晶文社",
+      "source": "https://www.hanmoto.com/bd/isbn/9784794974754",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-26",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "ISBN詳細の【書影利用可】（連絡不要）確認。原画像を加工せず書名・著者・発行元を近接表示。",
+      "sha256": "7e888e0a2361fd5b31d354a99f809a00cef3f2c64632a96699f3aa84bf0985b8",
+      "width": 600,
+      "height": 938
+    },
+    "metadata": {
+      "isbn": "9784794974754",
+      "format": "単行本",
+      "published": "2025-05-23",
+      "pages": 232
+    }
+  },
+  "isbn-9784865784381": {
+    "title": "休息の歴史",
+    "author": "アラン・コルバン 著／小倉孝誠・佐野有沙 訳",
+    "url": "https://www.hanmoto.com/bd/isbn/9784865784381",
+    "amazon": "https://www.amazon.co.jp/dp/4865784381",
+    "cover": {
+      "credit": "アラン・コルバン 著／小倉孝誠・佐野有沙 訳『休息の歴史』（藤原書店刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784865784381",
+      "file": "9784865784381.jpg",
+      "image": "https://img.hanmoto.com/bd/img/9784865784381_600.jpg?lastupdated=2024-10-24T10%3A18%3A06%2B09%3A00",
+      "publisher": "藤原書店",
+      "source": "https://www.hanmoto.com/bd/isbn/9784865784381",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-26",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "ISBN詳細の【書影利用可】（連絡不要）確認。原画像を加工せず書名・著者・発行元を近接表示。",
+      "sha256": "6de9d59e4addbdd3d5fb17874a056722b227c585042085c9f80824d3e4253d70",
+      "width": 600,
+      "height": 929
+    },
+    "metadata": {
+      "isbn": "9784865784381",
+      "format": "単行本",
+      "published": "2024-10-29",
+      "pages": 176
+    }
+  },
+  "isbn-9784911717028": {
+    "title": "近藤さんちのモイとウニ 音楽家と愛猫が奏でる愛と哀しみと幸せの日々",
+    "author": "近藤研二 著",
+    "url": "https://www.hanmoto.com/bd/isbn/9784911717028",
+    "amazon": "https://www.amazon.co.jp/dp/4911717025",
+    "cover": {
+      "credit": "近藤研二 著『近藤さんちのモイとウニ 音楽家と愛猫が奏でる愛と哀しみと幸せの日々』（もふ出版刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784911717028",
+      "file": "9784911717028.jpg",
+      "image": "https://img.hanmoto.com/bd/img/9784911717028_600.jpg?lastupdated=2026-12-01T08%3A39%3A04%2B09%3A00",
+      "publisher": "もふ出版",
+      "source": "https://www.hanmoto.com/bd/isbn/9784911717028",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-26",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "ISBN詳細の【書影利用可】（連絡不要）確認。原画像を加工せず書名・著者・発行元を近接表示。",
+      "sha256": "d70c0cfb8bc1ea0cbdb5c9e812edd5a8eee73b1a53d837ff6fa8d401e25fadfd",
+      "width": 600,
+      "height": 791
+    },
+    "metadata": {
+      "isbn": "9784911717028",
+      "format": "単行本",
+      "published": "2026-12-01",
+      "pages": 120
+    }
+  },
+  "isbn-9784534062703": {
+    "title": "脳・心・体の疲れがスッキリとれる １分間休息法",
+    "author": "石井貴士 著",
+    "url": "https://www.hanmoto.com/bd/isbn/9784534062703",
+    "amazon": "https://www.amazon.co.jp/dp/4534062702",
+    "cover": {
+      "credit": "石井貴士 著『脳・心・体の疲れがスッキリとれる １分間休息法』（日本実業出版社刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784534062703",
+      "file": "9784534062703.jpg",
+      "image": "https://img.hanmoto.com/bd/img/9784534062703_600.jpg?lastupdated=2026-05-19T17%3A18%3A15%2B09%3A00",
+      "publisher": "日本実業出版社",
+      "source": "https://www.hanmoto.com/bd/isbn/9784534062703",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-26",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "ISBN詳細の【書影利用可】（連絡不要）確認。原画像を加工せず書名・著者・発行元を近接表示。",
+      "sha256": "9a924847e45a1a48f9c1386886b3417e785fc976e1c4bcd62466bce79aa26e90",
+      "width": 600,
+      "height": 867
+    },
+    "metadata": {
+      "isbn": "9784534062703",
+      "format": "単行本",
+      "published": "2026-05-29",
+      "pages": 204
+    }
   }
 }
