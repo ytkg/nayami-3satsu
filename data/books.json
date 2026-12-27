@@ -22014,5 +22014,117 @@
       "pages": 200,
       "pages_source": "https://www.hanmoto.com/bd/isbn/9784861871139"
     }
+  },
+  "isbn-9784910214337": {
+    "title": "ニューヨーク製菓店",
+    "author": "キム・ヨンス 著・崔真碩 訳",
+    "url": "https://www.hanmoto.com/bd/isbn/9784910214337",
+    "amazon": "https://www.amazon.co.jp/dp/491021433X",
+    "cover": {
+      "credit": "キム・ヨンス 著・崔真碩 訳『ニューヨーク製菓店』（クオン刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784910214337",
+      "file": "9784910214337.jpg",
+      "image": "https://cover.openbd.jp/9784910214337.jpg",
+      "publisher": "クオン",
+      "source": "https://www.hanmoto.com/bd/isbn/9784910214337",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-28",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNの書影利用可・連絡不要を確認。無加工の原画像と書名・著者・出版社の出典を本紹介に掲載。",
+      "sha256": "71c9713ef956f9668ea156c0740f282bf8f57791bc6e3bfaaf4bee872aec7820",
+      "width": 200,
+      "height": 280
+    },
+    "metadata": {
+      "isbn": "9784910214337",
+      "format": "単行本",
+      "published": "2021-12-10",
+      "pages": 84,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784910214337"
+    }
+  },
+  "isbn-9784865285284": {
+    "title": "山下澄人エッセイ集　猫が動く、何かはじまる",
+    "author": "山下澄人 著",
+    "url": "https://www.hanmoto.com/bd/isbn/9784865285284",
+    "amazon": "https://www.amazon.co.jp/dp/4865285288",
+    "cover": {
+      "credit": "山下澄人 著『山下澄人エッセイ集　猫が動く、何かはじまる』（左右社刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784865285284",
+      "file": "9784865285284.jpg",
+      "image": "https://cover.openbd.jp/9784865285284.jpg",
+      "publisher": "左右社",
+      "source": "https://www.hanmoto.com/bd/isbn/9784865285284",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-28",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNの書影利用可・連絡不要を確認。無加工の原画像と書名・著者・出版社の出典を本紹介に掲載。",
+      "sha256": "65dde0867b497f362b5e7576daaeae5e0379b8b5ce1a988d7e43e186ce0999ec",
+      "width": 200,
+      "height": 294
+    },
+    "metadata": {
+      "isbn": "9784865285284",
+      "format": "単行本",
+      "published": "2026-08-25",
+      "pages": 192,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784865285284"
+    }
+  },
+  "isbn-9784867931240": {
+    "title": "遙かな都",
+    "author": "池澤夏樹 著",
+    "url": "https://www.hanmoto.com/bd/isbn/9784867931240",
+    "amazon": "https://www.amazon.co.jp/dp/4867931241",
+    "cover": {
+      "credit": "池澤夏樹 著『遙かな都』（作品社刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784867931240",
+      "file": "9784867931240.jpg",
+      "image": "https://cover.openbd.jp/9784867931240.jpg",
+      "publisher": "作品社",
+      "source": "https://www.hanmoto.com/bd/isbn/9784867931240",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-28",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNの書影利用可・連絡不要を確認。無加工の原画像と書名・著者・出版社の出典を本紹介に掲載。",
+      "sha256": "3c24739b61b6f7b9a6046f054cd18a2d5dc4a6198943063815b4f5f0106c8e4d",
+      "width": 200,
+      "height": 281
+    },
+    "metadata": {
+      "isbn": "9784867931240",
+      "format": "単行本",
+      "published": "2026-01-15",
+      "pages": 304,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784867931240"
+    }
+  },
+  "isbn-9784411040404": {
+    "title": "四月のミ、七月のソ",
+    "author": "キム・ヨンス 著・松岡雄太 訳",
+    "url": "https://www.hanmoto.com/bd/isbn/9784411040404",
+    "amazon": "https://www.amazon.co.jp/dp/4411040409",
+    "cover": {
+      "credit": "キム・ヨンス 著・松岡雄太 訳『四月のミ、七月のソ』（駿河台出版社刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784411040404",
+      "file": "9784411040404.jpg",
+      "image": "https://cover.openbd.jp/9784411040404.jpg",
+      "publisher": "駿河台出版社",
+      "source": "https://www.hanmoto.com/bd/isbn/9784411040404",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-28",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNの書影利用可・連絡不要を確認。無加工の原画像と書名・著者・出版社の出典を本紹介に掲載。",
+      "sha256": "d76f282a1a32e34436b244952020d737bedd9ea10dc8b5e34f6fb21c51b1bbfc",
+      "width": 200,
+      "height": 294
+    },
+    "metadata": {
+      "isbn": "9784411040404",
+      "format": "単行本",
+      "published": "2021-04-09",
+      "pages": 348,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784411040404"
+    }
   }
 }
