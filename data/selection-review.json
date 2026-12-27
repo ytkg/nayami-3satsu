@@ -5883,5 +5883,115 @@
       "isbn-9784480437822",
       "isbn-9784845918010"
     ]
+  },
+  "n061-01|rest": {
+    "before": [
+      "ud-garden",
+      "e-poplar",
+      "a-eat-together"
+    ],
+    "changes": [
+      {
+        "replaced": "a-eat-together",
+        "selected": "isbn-9784904292822",
+        "source": "https://www.hanmoto.com/bd/isbn/9784904292822",
+        "reason": "親が年を重ねる姿に寂しさを感じた日に。幼い自分や親、祖父母を何重にも宿しながら年を重ねるという詩集の視点から、年齢の変化だけではない家族との時間にそっと触れたい。"
+      }
+    ],
+    "reviewed": "2026-12-28",
+    "after": [
+      "ud-garden",
+      "e-poplar",
+      "isbn-9784904292822"
+    ]
+  },
+  "n040-05|understand": {
+    "before": [
+      "isbn-9784480435637",
+      "isbn-9784480089588",
+      "isbn-9784480071545"
+    ],
+    "changes": [
+      {
+        "replaced": "isbn-9784480089588",
+        "selected": "isbn-9784904292594",
+        "source": "https://www.hanmoto.com/bd/isbn/9784904292594",
+        "reason": "誰かと親しくなると安心する一方で、自分の領域がなくなるようで怖いとき。異なる形を取る「あたし」と「あなた」の関係を言葉にした詩を読み、親密さを一つの決まった距離で捉えない見方を借りたい。"
+      }
+    ],
+    "reviewed": "2026-12-28",
+    "after": [
+      "isbn-9784480435637",
+      "isbn-9784904292594",
+      "isbn-9784480071545"
+    ]
+  },
+  "n097-01|understand": {
+    "before": [
+      "isbn-9784480062680",
+      "isbn-9784480815750",
+      "ua-happy-price"
+    ],
+    "changes": [
+      {
+        "replaced": "ua-happy-price",
+        "selected": "isbn-9784006023614",
+        "source": "https://www.hanmoto.com/bd/isbn/9784006023614",
+        "reason": "何が幸せなのか、大きな出来事や達成だけを基準にして見失ってしまったとき。「三番目の幸福」や雨を待つ日々など、暮らしの小さな出来事を見つめる文章から、自分の生活の中で心が動く瞬間を探したい。"
+      }
+    ],
+    "reviewed": "2026-12-28",
+    "after": [
+      "isbn-9784480062680",
+      "isbn-9784480815750",
+      "isbn-9784006023614"
+    ]
+  },
+  "n015-04|understand": {
+    "before": [
+      "being-read",
+      "b-creative-gene",
+      "isbn-9784480440587"
+    ],
+    "changes": [
+      {
+        "replaced": "b-creative-gene",
+        "selected": "isbn-9784000617475",
+        "source": "https://www.hanmoto.com/bd/isbn/9784000617475",
+        "reason": "作品を世に出すとき評価されることが怖い人に。受賞の前後や小説についての日々の思案が並ぶ随筆を読み、他者の評価を受ける瞬間も長い創作生活の一場面として捉えてみたい。"
+      }
+    ],
+    "reviewed": "2026-12-28",
+    "after": [
+      "being-read",
+      "isbn-9784000617475",
+      "isbn-9784480440587"
+    ]
+  },
+  "n065-09|understand": {
+    "before": [],
+    "changes": [
+      {
+        "selected": "isbn-9784000014113",
+        "source": "https://www.hanmoto.com/bd/isbn/9784000014113",
+        "reason": "亡くなった人ともう一度会えたら伝えたい約束や言葉があるとき。死と生まれ変わりをめぐる架空の物語として、姿や時間が変わっても相手を思う気持ちを見つめたい。死別の描写がつらければ読む時期を選んでよい。"
+      },
+      {
+        "selected": "isbn-9784798701318",
+        "source": "https://www.hanmoto.com/bd/isbn/9784798701318",
+        "reason": "もう果たせない約束を思い出すたびに自分を責めてしまうとき、亡くなった人との関係が、生きている人の日常や言葉の中でどう続くのかを考える視点を得たい。"
+      },
+      {
+        "selected": "isbn-9784480843340",
+        "source": "https://www.chikumashobo.co.jp/product/9784480843340/",
+        "reason": "約束を思い出す悲しみと、今の自分ができることを一度に解決しようとせず、喪失後の感情を受け止めながら少しずつ日々を過ごすための考え方を知りたい。"
+      }
+    ],
+    "reviewed": "2026-12-28",
+    "after": [
+      "isbn-9784000014113",
+      "isbn-9784798701318",
+      "isbn-9784480843340"
+    ]
   }
 }
