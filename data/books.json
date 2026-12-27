@@ -20446,5 +20446,89 @@
       "pages": 30,
       "pages_source": "https://kogumasha.co.jp/product/62/"
     }
+  },
+  "isbn-9784101253329": {
+    "title": "西の魔女が死んだ",
+    "author": "梨木香歩",
+    "url": "https://www.shinchosha.co.jp/book/125332/",
+    "amazon": "https://www.amazon.co.jp/dp/4101253323",
+    "cover": {
+      "credit": "梨木香歩『西の魔女が死んだ』（新潮文庫刊）",
+      "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+      "file": "9784101253329.jpg",
+      "image": "https://www.shinchosha.co.jp/images_v2/book/cover/125332/125332_xl.jpg",
+      "publisher": "新潮社",
+      "source": "https://www.shinchosha.co.jp/book/125332/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-27",
+      "rights_url": "https://www.shinchosha.co.jp/help/ask.html",
+      "conditions": "版元ドットコム個別ISBNで書影利用可否不明。新潮社公式の本紹介利用条件に従い、公式書影を無加工のまま、書名・著者・新潮文庫刊の出典とともに表示。",
+      "sha256": "0157be2f57c158180df036511462d243d74cef522f310358746199a1d4982627",
+      "width": 422,
+      "height": 600
+    },
+    "metadata": {
+      "isbn": "9784101253329",
+      "format": "新潮文庫",
+      "published": "2001-07-30",
+      "pages": 240,
+      "pages_source": "https://www.shinchosha.co.jp/book/125332/"
+    }
+  },
+  "isbn-9784101234175": {
+    "title": "夜のピクニック",
+    "author": "恩田陸",
+    "url": "https://www.shinchosha.co.jp/book/123417/",
+    "amazon": "https://www.amazon.co.jp/dp/4101234175",
+    "cover": {
+      "credit": "恩田陸『夜のピクニック』（新潮文庫刊）",
+      "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+      "file": "9784101234175.jpg",
+      "image": "https://www.shinchosha.co.jp/images_v2/book/cover/123417/123417_xl.jpg",
+      "publisher": "新潮社",
+      "source": "https://www.shinchosha.co.jp/book/123417/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-27",
+      "rights_url": "https://www.shinchosha.co.jp/help/ask.html",
+      "conditions": "版元ドットコム個別ISBNで書影利用可否不明。新潮社公式の本紹介利用条件に従い、公式書影を無加工のまま、書名・著者・新潮文庫刊の出典とともに表示。",
+      "sha256": "daed2fc5bae7c59aad8b850a63ab2a12fbc2a93e6442545291b2d744745f65f1",
+      "width": 422,
+      "height": 600
+    },
+    "metadata": {
+      "isbn": "9784101234175",
+      "format": "新潮文庫",
+      "published": "2006-09-07",
+      "pages": 464,
+      "pages_source": "https://www.shinchosha.co.jp/book/123417/"
+    }
+  },
+  "isbn-9784101349152": {
+    "title": "ビタミンＦ",
+    "author": "重松清",
+    "url": "https://www.shinchosha.co.jp/book/134915/",
+    "amazon": "https://www.amazon.co.jp/dp/4101349150",
+    "cover": {
+      "credit": "重松清『ビタミンＦ』（新潮文庫刊）",
+      "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+      "file": "9784101349152.jpg",
+      "image": "https://www.shinchosha.co.jp/images_v2/book/cover/134915/134915_xl.jpg",
+      "publisher": "新潮社",
+      "source": "https://www.shinchosha.co.jp/book/134915/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-27",
+      "rights_url": "https://www.shinchosha.co.jp/help/ask.html",
+      "conditions": "版元ドットコム個別ISBNで書影利用可否不明。新潮社公式の本紹介利用条件に従い、公式書影を無加工のまま、書名・著者・新潮文庫刊の出典とともに表示。",
+      "sha256": "4fa8a6de4e35b040507b0c33f6eb9f52dcf004df15419204c45888c0f56eed36",
+      "width": 422,
+      "height": 600
+    },
+    "metadata": {
+      "isbn": "9784101349152",
+      "format": "新潮文庫",
+      "published": "2003-06-28",
+      "pages": 368,
+      "pages_source": "https://www.shinchosha.co.jp/book/134915/"
+    }
   }
 }

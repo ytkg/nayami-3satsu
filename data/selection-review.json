@@ -4917,5 +4917,68 @@
       "isbn-9784893094834",
       "isbn-9784751533178"
     ]
+  },
+  "n074-09|rest": {
+    "before": [
+      "body",
+      "c-friendship",
+      "b-my-father"
+    ],
+    "changes": [
+      {
+        "replaced": "c-friendship",
+        "selected": "isbn-9784101253329",
+        "source": "https://www.shinchosha.co.jp/book/125332/",
+        "reason": "進路について先回りして口を出したくなる日に。祖母がまいに自分で判断する力を育てていく姿を読み、子どもが自分のペースで選択する時間を見守ることを考えられる。"
+      }
+    ],
+    "reviewed": "2026-12-27",
+    "after": [
+      "body",
+      "isbn-9784101253329",
+      "b-my-father"
+    ]
+  },
+  "n018-04|rest": {
+    "before": [
+      "isbn-9784480879042",
+      "isbn-9784480689245",
+      "c-friendship"
+    ],
+    "changes": [
+      {
+        "replaced": "c-friendship",
+        "selected": "isbn-9784101234175",
+        "source": "https://www.shinchosha.co.jp/book/123417/",
+        "reason": "昔の友達と話せなかったことを思い返す夜に。貴子たちが歩きながら少しずつ本音を交わす姿を読んで、言葉を交わすまでのためらいにも時間が必要だったことを思い出せる。"
+      }
+    ],
+    "reviewed": "2026-12-27",
+    "after": [
+      "isbn-9784480879042",
+      "isbn-9784480689245",
+      "isbn-9784101234175"
+    ]
+  },
+  "n063-09|understand": {
+    "before": [
+      "isbn-9784480072382",
+      "isbn-9784480684172",
+      "isbn-9784480683755"
+    ],
+    "changes": [
+      {
+        "replaced": "isbn-9784480684172",
+        "selected": "isbn-9784101349152",
+        "source": "https://www.shinchosha.co.jp/book/134915/",
+        "reason": "同じ家にいるのに子どもや配偶者との距離を感じるときに。息子とうまく話せない父親や、妻との関係に戸惑う登場人物を通じ、家族であっても相手の気持ちをすぐには理解できないことを具体的に考える。"
+      }
+    ],
+    "reviewed": "2026-12-27",
+    "after": [
+      "isbn-9784480072382",
+      "isbn-9784101349152",
+      "isbn-9784480683755"
+    ]
   }
 }
