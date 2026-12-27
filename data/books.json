@@ -20334,5 +20334,117 @@
       "pages": 20,
       "pages_source": "https://kogumasha.co.jp/product/64/"
     }
+  },
+  "isbn-9784494001033": {
+    "title": "もうねんね",
+    "author": "松谷みよ子 文／瀬川康男 絵",
+    "url": "https://www.doshinsha.co.jp/search/info.php?isbn=9784494001033",
+    "amazon": "https://www.amazon.co.jp/dp/4494001031",
+    "cover": {
+      "credit": "松谷みよ子 文／瀬川康男 絵『もうねんね』（童心社刊）",
+      "evidence": "https://www.doshinsha.co.jp/copyright/",
+      "file": "9784494001033.jpg",
+      "image": "https://www.doshinsha.co.jp/book_imgs/9784494001033.jpg",
+      "publisher": "童心社",
+      "source": "https://www.doshinsha.co.jp/search/info.php?isbn=9784494001033",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-27",
+      "rights_url": "https://www.doshinsha.co.jp/copyright/",
+      "conditions": "版元ドットコムでは個別書影利用可否不明。出版社公式の本紹介利用条件に従い公式書影を無加工で、書名・全著者・発行元とともに使用。",
+      "sha256": "9c972111a66c4d4465a980b16d3d783e4310b26a125c169abd88238943982825",
+      "width": 1500,
+      "height": 1696
+    },
+    "metadata": {
+      "isbn": "9784494001033",
+      "format": "絵本",
+      "published": "1968-01-15",
+      "pages": 20,
+      "pages_source": "https://www.doshinsha.co.jp/search/info.php?isbn=9784494001033"
+    }
+  },
+  "isbn-9784893094834": {
+    "title": "おふとん かけたら",
+    "author": "かがくいひろし 作",
+    "url": "https://www.bronze.co.jp/books/9784893094834/",
+    "amazon": "https://www.amazon.co.jp/dp/4893094831",
+    "cover": {
+      "credit": "かがくいひろし 作『おふとん かけたら』（ブロンズ新社刊）",
+      "evidence": "https://www.bronze.co.jp/copyright/",
+      "file": "9784893094834.jpg",
+      "image": "https://www.bronze.co.jp/wp-content/uploads/2026/01/9784893094834-1024x1024.jpg",
+      "publisher": "ブロンズ新社",
+      "source": "https://www.bronze.co.jp/books/9784893094834/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-27",
+      "rights_url": "https://www.bronze.co.jp/copyright/",
+      "conditions": "版元ドットコムでは個別書影利用可否不明。出版社公式の本紹介利用条件に従い公式書影を無加工で、書名・全著者・発行元とともに使用。",
+      "sha256": "5bd191fe8feefb442a39a22d6f26ed0d7ee7b900e0f90a0a50e3768a25353996",
+      "width": 1024,
+      "height": 1024
+    },
+    "metadata": {
+      "isbn": "9784893094834",
+      "format": "絵本",
+      "published": "2009-10-01",
+      "pages": 24,
+      "pages_source": "https://www.bronze.co.jp/books/9784893094834/"
+    }
+  },
+  "isbn-9784751533178": {
+    "title": "おやすみなさいのまえに",
+    "author": "クレマンティーヌ・ボヴェ 文／カミーユ・ロマネト 絵／川内有緒 訳",
+    "url": "https://www.hanmoto.com/bd/isbn/9784751533178",
+    "amazon": "https://www.amazon.co.jp/dp/4751533177",
+    "cover": {
+      "credit": "クレマンティーヌ・ボヴェ 文／カミーユ・ロマネト 絵／川内有緒 訳『おやすみなさいのまえに』（あすなろ書房刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784751533178",
+      "file": "9784751533178.jpg",
+      "image": "https://img.hanmoto.com/bd/img/9784751533178_600.jpg?lastupdated=2026-11-06T09%3A48%3A20%2B09%3A00",
+      "publisher": "あすなろ書房",
+      "source": "https://www.hanmoto.com/bd/isbn/9784751533178",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-27",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNで書影利用可・連絡不要を確認。原画像を加工せず書誌情報とともに紹介。",
+      "sha256": "4a44be275ec19e188e0e1d1274a4df2d8697336cf6182522e2507a0a788942ca",
+      "width": 600,
+      "height": 715
+    },
+    "metadata": {
+      "isbn": "9784751533178",
+      "format": "絵本",
+      "published": "2026-11-06",
+      "pages": 34,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784751533178"
+    }
+  },
+  "isbn-9784772100090": {
+    "title": "おんなじ おんなじ",
+    "author": "多田ヒロシ 作",
+    "url": "https://kogumasha.co.jp/product/62/",
+    "amazon": "https://www.amazon.co.jp/dp/4772100091",
+    "cover": {
+      "credit": "多田ヒロシ 作『おんなじ おんなじ』（こぐま社刊）",
+      "evidence": "https://www.kogumasha.co.jp/copyright",
+      "file": "9784772100090.jpg",
+      "image": "https://kogumasha.co.jp/uploads/media/4f050a31bc17222210aa985d764086099323aaa5.jpeg",
+      "publisher": "こぐま社",
+      "source": "https://kogumasha.co.jp/product/62/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-27",
+      "rights_url": "https://www.kogumasha.co.jp/copyright",
+      "conditions": "版元ドットコムでは個別書影利用可否不明。出版社公式の本紹介利用条件に従い公式書影を無加工で、書名・全著者・発行元とともに使用。",
+      "sha256": "c751c2b1a47352851c20578bae07cc2072f5b972e87ed962a21619366f15b027",
+      "width": 721,
+      "height": 852
+    },
+    "metadata": {
+      "isbn": "9784772100090",
+      "format": "絵本",
+      "published": "1968-07-25",
+      "pages": 30,
+      "pages_source": "https://kogumasha.co.jp/product/62/"
+    }
   }
 }

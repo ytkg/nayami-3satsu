@@ -491,5 +491,10 @@
     "url": "https://www.kogumasha.co.jp/copyright",
     "checked": "2026-12-27",
     "scope": "個人の本紹介で表紙画像のみ、タイトル・作者・画家・訳者・出版社名を明記し、連絡不要。"
+  },
+  "あすなろ書房": {
+    "url": "https://www.hanmoto.com/use_bibliographic_information",
+    "checked": "2026-12-27",
+    "scope": "版元ドットコムの個別ISBNで書影利用可・連絡不要が明示された本のみ。追加条件に従う。"
   }
 }
