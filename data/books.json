@@ -21594,5 +21594,145 @@
       "pages": 192,
       "pages_source": "https://www.shinchosha.co.jp/book/102001/"
     }
+  },
+  "isbn-9784560084793": {
+    "title": "台湾生まれ　日本語育ち",
+    "author": "温又柔 著",
+    "url": "https://www.hanmoto.com/bd/isbn/9784560084793",
+    "amazon": "https://www.amazon.co.jp/dp/4560084793",
+    "cover": {
+      "credit": "温又柔 著『台湾生まれ　日本語育ち』（白水社刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784560084793",
+      "file": "9784560084793.jpg",
+      "image": "https://img.hanmoto.com/bd/img/9784560084793_600.jpg?lastupdated=2015-12-28T16%3A02%3A06%2B09%3A00",
+      "publisher": "白水社",
+      "source": "https://www.hanmoto.com/bd/isbn/9784560084793",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-27",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNの書影利用可・連絡不要を確認。無加工の原画像と書名・著者・出版社の出典を本紹介に掲載。",
+      "sha256": "14bcd718a1397aa54f60a06278698c7fe2157cb9c17b04261af6ac50babb882a",
+      "width": 340,
+      "height": 500
+    },
+    "metadata": {
+      "isbn": "9784560084793",
+      "format": "単行本",
+      "published": "2015-12-23",
+      "pages": 251,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784560084793"
+    }
+  },
+  "isbn-9784865283952": {
+    "title": "かわいいピンクの竜になる",
+    "author": "川野芽生 著",
+    "url": "https://sayusha.com/books/-/isbn9784865283952",
+    "amazon": "https://www.amazon.co.jp/dp/4865283951",
+    "cover": {
+      "credit": "川野芽生 著『かわいいピンクの竜になる』（左右社刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784865283952",
+      "file": "9784865283952.jpg",
+      "image": "https://img.hanmoto.com/bd/img/9784865283952_600.jpg?lastupdated=2024-01-16T15%3A25%3A55%2B09%3A00",
+      "publisher": "左右社",
+      "source": "https://www.hanmoto.com/bd/isbn/9784865283952",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-27",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNの書影利用可・連絡不要を確認。無加工の原画像と書名・著者・出版社の出典を本紹介に掲載。",
+      "sha256": "45101f317f2cefb50e5cf7437cfd432a44ff4023e11433fc705ee291fbede116",
+      "width": 600,
+      "height": 881
+    },
+    "metadata": {
+      "isbn": "9784865283952",
+      "format": "単行本",
+      "published": "2023-12-27",
+      "pages": 256,
+      "pages_source": "https://sayusha.com/books/-/isbn9784865283952"
+    }
+  },
+  "isbn-9784759267242": {
+    "title": "牛を屠る",
+    "author": "佐川光晴 著",
+    "url": "https://www.hanmoto.com/bd/isbn/9784759267242",
+    "amazon": "https://www.amazon.co.jp/dp/4759267247",
+    "cover": {
+      "credit": "佐川光晴 著『牛を屠る』（解放出版社刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784759267242",
+      "file": "9784759267242.jpg",
+      "image": "https://cover.openbd.jp/9784759267242.jpg",
+      "publisher": "解放出版社",
+      "source": "https://www.hanmoto.com/bd/isbn/9784759267242",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-27",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNの書影利用可・連絡不要を確認。無加工の原画像と書名・著者・出版社の出典を本紹介に掲載。",
+      "sha256": "41a192c23f7e809835b9015be156be561da69dfc4ac1754808cd997eac64c848",
+      "width": 200,
+      "height": 292
+    },
+    "metadata": {
+      "isbn": "9784759267242",
+      "format": "単行本",
+      "published": "2009-07-10",
+      "pages": 140,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784759267242"
+    }
+  },
+  "isbn-9784004315964": {
+    "title": "学びとは何か ─〈探究人〉になるために",
+    "author": "今井むつみ",
+    "url": "https://www.hanmoto.com/bd/isbn/9784004315964",
+    "amazon": "https://www.amazon.co.jp/dp/4004315964",
+    "cover": {
+      "credit": "今井むつみ『学びとは何か ─〈探究人〉になるために』（岩波書店刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784004315964",
+      "file": "9784004315964.jpg",
+      "image": "https://img.hanmoto.com/bd/img/9784004315964_600.jpg?lastupdated=2024-01-24T00%3A39%3A29%2B09%3A00",
+      "publisher": "岩波書店",
+      "source": "https://www.hanmoto.com/bd/isbn/9784004315964",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-27",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNの書影利用可・連絡不要を確認。無加工の原画像と書名・著者・出版社の出典を本紹介に掲載。",
+      "sha256": "60d317b2cff1511c5d5bc72a913913edd68efb3f5a6b47ee4750f3934d14f7b0",
+      "width": 600,
+      "height": 970
+    },
+    "metadata": {
+      "isbn": "9784004315964",
+      "format": "岩波新書",
+      "published": "2016-03-18",
+      "pages": 256,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784004315964"
+    }
+  },
+  "isbn-9784845918010": {
+    "title": "プレイ・マターズ 遊び心の哲学",
+    "author": "ミゲル・シカール 著／松永伸司 訳",
+    "url": "https://www.hanmoto.com/bd/isbn/9784845918010",
+    "amazon": "https://www.amazon.co.jp/dp/4845918013",
+    "cover": {
+      "credit": "ミゲル・シカール 著／松永伸司 訳『プレイ・マターズ 遊び心の哲学』（フィルムアート社刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784845918010",
+      "file": "9784845918010.jpg",
+      "image": "https://cover.openbd.jp/9784845918010.jpg",
+      "publisher": "フィルムアート社",
+      "source": "https://www.hanmoto.com/bd/isbn/9784845918010",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-27",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNの書影利用可・連絡不要を確認。無加工の原画像と書名・著者・出版社の出典を本紹介に掲載。",
+      "sha256": "7f528d939505ee11313a153988132675def9c7fc40a2b164651087ead01d2442",
+      "width": 200,
+      "height": 289
+    },
+    "metadata": {
+      "isbn": "9784845918010",
+      "format": "単行本",
+      "published": "2019-04-26",
+      "pages": 224,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784845918010"
+    }
   }
 }
