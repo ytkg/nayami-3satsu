@@ -21482,5 +21482,117 @@
       "pages": 288,
       "pages_source": "https://www.hanmoto.com/bd/isbn/9784750515939"
     }
+  },
+  "isbn-9784909394880": {
+    "title": "桃を煮るひと",
+    "author": "くどうれいん 著",
+    "url": "https://mishimasha.com/books/9784909394880/",
+    "amazon": "https://www.amazon.co.jp/dp/4909394885",
+    "cover": {
+      "credit": "くどうれいん 著『桃を煮るひと』（ミシマ社刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784909394880",
+      "file": "9784909394880.jpg",
+      "image": "https://cover.openbd.jp/9784909394880.jpg",
+      "publisher": "ミシマ社",
+      "source": "https://www.hanmoto.com/bd/isbn/9784909394880",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-27",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコム個別ISBNの書影利用可・連絡不要を確認。無加工のまま書名・著者・出版社の出典とともに本紹介に使用。",
+      "sha256": "730fc41d19ee50ccf560b154b9c0caf971ac421bba4a5cf71d2ae32645ad018e",
+      "width": 200,
+      "height": 273
+    },
+    "metadata": {
+      "isbn": "9784909394880",
+      "format": "単行本",
+      "published": "2023-06-14",
+      "pages": 136,
+      "pages_source": "https://mishimasha.com/books/9784909394880/"
+    }
+  },
+  "isbn-9784003109090": {
+    "title": "富嶽百景・女生徒 他六篇",
+    "author": "太宰治 著・斎藤理生 注・安藤宏 解説",
+    "url": "https://www.hanmoto.com/bd/isbn/9784003109090",
+    "amazon": "https://www.amazon.co.jp/dp/4003109090",
+    "cover": {
+      "credit": "太宰治 著・斎藤理生 注・安藤宏 解説『富嶽百景・女生徒 他六篇』（岩波書店刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784003109090",
+      "file": "9784003109090.jpg",
+      "image": "https://img.hanmoto.com/bd/img/9784003109090_600.jpg?lastupdated=2024-10-11T10%3A24%3A28%2B09%3A00",
+      "publisher": "岩波書店",
+      "source": "https://www.hanmoto.com/bd/isbn/9784003109090",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-27",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコム個別ISBNの書影利用可・連絡不要を確認。無加工のまま書名・著者・出版社の出典とともに本紹介に使用。",
+      "sha256": "d23152d3683bd3e4e8a4be78e047b98d556d370c0ed5fd56b30dfc0bbdd6ce12",
+      "width": 600,
+      "height": 846
+    },
+    "metadata": {
+      "isbn": "9784003109090",
+      "format": "文庫",
+      "published": "2024-09-18",
+      "pages": 302,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784003109090"
+    }
+  },
+  "isbn-9784103565314": {
+    "title": "もうしばらくは早歩き",
+    "author": "くどうれいん",
+    "url": "https://www.shinchosha.co.jp/book/356531/",
+    "amazon": "https://www.amazon.co.jp/dp/4103565314",
+    "cover": {
+      "credit": "くどうれいん『もうしばらくは早歩き』（新潮社刊）",
+      "evidence": "https://www.shinchosha.co.jp/book/356531/",
+      "file": "9784103565314.jpg",
+      "image": "https://www.shinchosha.co.jp/images_v2/book/cover/356531/356531_xl.jpg",
+      "publisher": "新潮社",
+      "source": "https://www.shinchosha.co.jp/book/356531/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-27",
+      "rights_url": "https://www.shinchosha.co.jp/help/ask.html",
+      "conditions": "版元ドットコム個別許諾不明、出版社公式の報道・書評・本の紹介用途の書影利用条件を確認。無加工の原画像と出典を掲載。",
+      "sha256": "9a86cb10d18ed9cb2e62dc452abef8f230d355d6adf6e38d2f283225f3f7b2ec",
+      "width": 405,
+      "height": 600
+    },
+    "metadata": {
+      "isbn": "9784103565314",
+      "format": "単行本",
+      "published": "2025-11-27",
+      "pages": 208,
+      "pages_source": "https://www.shinchosha.co.jp/book/356531/"
+    }
+  },
+  "isbn-9784101020013": {
+    "title": "雁",
+    "author": "森鴎外",
+    "url": "https://www.shinchosha.co.jp/book/102001/",
+    "amazon": "https://www.amazon.co.jp/dp/4101020019",
+    "cover": {
+      "credit": "森鴎外『雁』（新潮文庫刊）",
+      "evidence": "https://www.shinchosha.co.jp/book/102001/",
+      "file": "9784101020013.jpg",
+      "image": "https://www.shinchosha.co.jp/images_v2/book/cover/102001/102001_xl.jpg",
+      "publisher": "新潮社",
+      "source": "https://www.shinchosha.co.jp/book/102001/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-27",
+      "rights_url": "https://www.shinchosha.co.jp/help/ask.html",
+      "conditions": "版元ドットコム個別許諾不明、出版社公式の報道・書評・本の紹介用途の書影利用条件を確認。無加工の原画像と出典を掲載。",
+      "sha256": "7b1532d907c20de33b370000b9371cffbc3d89f7175373bbdec375d9dbfef6af",
+      "width": 422,
+      "height": 600
+    },
+    "metadata": {
+      "isbn": "9784101020013",
+      "format": "新潮文庫",
+      "published": "1948-12-07",
+      "pages": 192,
+      "pages_source": "https://www.shinchosha.co.jp/book/102001/"
+    }
   }
 }
