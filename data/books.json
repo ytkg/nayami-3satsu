@@ -20530,5 +20530,89 @@
       "pages": 368,
       "pages_source": "https://www.shinchosha.co.jp/book/134915/"
     }
+  },
+  "isbn-9784903908106": {
+    "title": "街場の教育論",
+    "author": "内田樹",
+    "url": "https://www.hanmoto.com/bd/isbn/9784903908106",
+    "amazon": "https://www.amazon.co.jp/dp/4903908100",
+    "cover": {
+      "credit": "内田樹『街場の教育論』（ミシマ社刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784903908106",
+      "file": "9784903908106.jpg",
+      "image": "https://cover.openbd.jp/9784903908106.jpg",
+      "publisher": "ミシマ社",
+      "source": "https://www.hanmoto.com/bd/isbn/9784903908106",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-27",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコム個別ISBNの書影利用可・連絡不要を確認。無加工のまま書名・著者・出版社の出典とともに本紹介に使用。",
+      "sha256": "5e8b2fa65d586b291a3c07643d180dc29078bf7a15cd78278a17ced4c5dd8bd1",
+      "width": 200,
+      "height": 288
+    },
+    "metadata": {
+      "isbn": "9784903908106",
+      "format": "単行本",
+      "published": "2008-11-17",
+      "pages": 296,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784903908106"
+    }
+  },
+  "isbn-9784865591392": {
+    "title": "困難な結婚",
+    "author": "内田樹",
+    "url": "https://www.hanmoto.com/bd/isbn/9784865591392",
+    "amazon": "https://www.amazon.co.jp/dp/4865591397",
+    "cover": {
+      "credit": "内田樹『困難な結婚』（アルテスパブリッシング刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784865591392",
+      "file": "9784865591392.jpg",
+      "image": "https://cover.openbd.jp/9784865591392.jpg",
+      "publisher": "アルテスパブリッシング",
+      "source": "https://www.hanmoto.com/bd/isbn/9784865591392",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-27",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコム個別ISBNの書影利用可・連絡不要を確認。無加工のまま書名・著者・出版社の出典とともに本紹介に使用。",
+      "sha256": "d173bacab909eea98215bc93dcd96e0f78fd09d155fb191443dd8fc9f8504019",
+      "width": 200,
+      "height": 294
+    },
+    "metadata": {
+      "isbn": "9784865591392",
+      "format": "単行本",
+      "published": "2016-07-04",
+      "pages": 272,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784865591392"
+    }
+  },
+  "isbn-9784798701318": {
+    "title": "死者との対話",
+    "author": "若松英輔",
+    "url": "https://www.hanmoto.com/bd/isbn/9784798701318",
+    "amazon": "https://www.amazon.co.jp/dp/4798701319",
+    "cover": {
+      "credit": "若松英輔『死者との対話』（トランスビュー刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784798701318",
+      "file": "9784798701318.jpg",
+      "image": "https://cover.openbd.jp/9784798701318.jpg",
+      "publisher": "トランスビュー",
+      "source": "https://www.hanmoto.com/bd/isbn/9784798701318",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-27",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコム個別ISBNの書影利用可・連絡不要を確認。無加工のまま書名・著者・出版社の出典とともに本紹介に使用。",
+      "sha256": "57c53282c1a63e84045dd793e06afed528a5bd090e0de9199be45bbf795f2ad6",
+      "width": 200,
+      "height": 287
+    },
+    "metadata": {
+      "isbn": "9784798701318",
+      "format": "単行本",
+      "published": "2012-11-05",
+      "pages": 206,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784798701318"
+    }
   }
 }

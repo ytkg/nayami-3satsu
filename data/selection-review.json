@@ -4980,5 +4980,68 @@
       "isbn-9784101349152",
       "isbn-9784480683755"
     ]
+  },
+  "n074-01|understand": {
+    "before": [
+      "isbn-9784480684288",
+      "isbn-9784480684318",
+      "isbn-9784480684417"
+    ],
+    "changes": [
+      {
+        "replaced": "isbn-9784480684318",
+        "selected": "isbn-9784903908106",
+        "source": "https://www.hanmoto.com/bd/isbn/9784903908106",
+        "reason": "勉強を嫌がる子への働きかけが点数や効率に偏っていないか考えたいときに。教育をビジネスの論理で測らず、他者と協力して学ぶ力に目を向ける視点が得られる。"
+      }
+    ],
+    "reviewed": "2026-12-27",
+    "after": [
+      "isbn-9784480684288",
+      "isbn-9784903908106",
+      "isbn-9784480684417"
+    ]
+  },
+  "n037-07|understand": {
+    "before": [
+      "isbn-9784480076144",
+      "isbn-9784480093943",
+      "c-dialogue"
+    ],
+    "changes": [
+      {
+        "replaced": "c-dialogue",
+        "selected": "isbn-9784865591392",
+        "source": "https://www.hanmoto.com/bd/isbn/9784865591392",
+        "reason": "結婚するかしないかの二択では話が進まないときに。二人で暮らすことの意味を考え直し、互いが望む関係や暮らし方について言葉にするきっかけに。"
+      }
+    ],
+    "reviewed": "2026-12-27",
+    "after": [
+      "isbn-9784480076144",
+      "isbn-9784480093943",
+      "isbn-9784865591392"
+    ]
+  },
+  "n065-07|understand": {
+    "before": [
+      "isbn-9784480077745",
+      "isbn-9784480440839",
+      "ud-letters-family"
+    ],
+    "changes": [
+      {
+        "replaced": "ud-letters-family",
+        "selected": "isbn-9784798701318",
+        "source": "https://www.hanmoto.com/bd/isbn/9784798701318",
+        "reason": "声や顔の記憶が少しずつ薄れる不安に、死者との関係を忘却と記憶の二択で捉えず、生きている側の言葉や日常を通して考える視点を借りられる。"
+      }
+    ],
+    "reviewed": "2026-12-27",
+    "after": [
+      "isbn-9784480077745",
+      "isbn-9784480440839",
+      "isbn-9784798701318"
+    ]
   }
 }
