@@ -21230,5 +21230,117 @@
       "pages": 320,
       "pages_source": "https://www.hanmoto.com/bd/isbn/9784750516523"
     }
+  },
+  "isbn-9784904855027": {
+    "title": "菜食主義者",
+    "author": "ハン・ガン 著・きむふな 訳",
+    "url": "https://www.hanmoto.com/bd/isbn/9784904855027",
+    "amazon": "https://www.amazon.co.jp/dp/4904855027",
+    "cover": {
+      "credit": "ハン・ガン 著・きむふな 訳『菜食主義者』（クオン刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784904855027",
+      "file": "9784904855027.jpg",
+      "image": "https://img.hanmoto.com/bd/img/9784904855027_600.jpg?lastupdated=2025-02-20T13%3A16%3A10%2B09%3A00",
+      "publisher": "クオン",
+      "source": "https://www.hanmoto.com/bd/isbn/9784904855027",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-27",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコム個別ISBNの書影利用可・連絡不要を確認。無加工のまま書名・著者・出版社の出典とともに本紹介に使用。",
+      "sha256": "e4e923b291f02e071636b569f6390a97bab8bb1664590f81e3ffd8ca10329d06",
+      "width": 600,
+      "height": 849
+    },
+    "metadata": {
+      "isbn": "9784904855027",
+      "format": "単行本",
+      "published": "2011-05-25",
+      "pages": 304,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784904855027"
+    }
+  },
+  "isbn-9784794969774": {
+    "title": "ギリシャ語の時間",
+    "author": "ハン・ガン 著・斎藤真理子 訳",
+    "url": "https://www.hanmoto.com/bd/isbn/9784794969774",
+    "amazon": "https://www.amazon.co.jp/dp/4794969775",
+    "cover": {
+      "credit": "ハン・ガン 著・斎藤真理子 訳『ギリシャ語の時間』（晶文社刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784794969774",
+      "file": "9784794969774.jpg",
+      "image": "https://img.hanmoto.com/bd/img/9784794969774_600.jpg?lastupdated=2024-01-26T15%3A05%3A38%2B09%3A00",
+      "publisher": "晶文社",
+      "source": "https://www.hanmoto.com/bd/isbn/9784794969774",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-27",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコム個別ISBNの書影利用可・連絡不要を確認。無加工のまま書名・著者・出版社の出典とともに本紹介に使用。",
+      "sha256": "e276176fdf8406aa03ad3068b0e9db89c153ff8bb36a0437a9686271462c4c6a",
+      "width": 600,
+      "height": 866
+    },
+    "metadata": {
+      "isbn": "9784794969774",
+      "format": "単行本",
+      "published": "2017-10-11",
+      "pages": 240,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784794969774"
+    }
+  },
+  "isbn-9784001140125": {
+    "title": "銀河鉄道の夜",
+    "author": "宮沢賢治 著・秋山豊寛 解説",
+    "url": "https://www.hanmoto.com/bd/isbn/9784001140125",
+    "amazon": "https://www.amazon.co.jp/dp/4001140128",
+    "cover": {
+      "credit": "宮沢賢治 著・秋山豊寛 解説『銀河鉄道の夜』（岩波書店刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784001140125",
+      "file": "9784001140125.jpg",
+      "image": "https://img.hanmoto.com/bd/img/9784001140125_600.jpg?lastupdated=2016-09-11T09%3A59%3A22%2B09%3A00",
+      "publisher": "岩波書店",
+      "source": "https://www.hanmoto.com/bd/isbn/9784001140125",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-27",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコム個別ISBNの書影利用可・連絡不要を確認。無加工のまま書名・著者・出版社の出典とともに本紹介に使用。",
+      "sha256": "20e709a25c937dde67e757b10aa3b7749cdd7ee65f9e19220a83b6e61e288f6b",
+      "width": 600,
+      "height": 852
+    },
+    "metadata": {
+      "isbn": "9784001140125",
+      "format": "岩波少年文庫",
+      "published": "2000-12-18",
+      "pages": 256,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784001140125"
+    }
+  },
+  "isbn-9784560090916": {
+    "title": "別れを告げない",
+    "author": "ハン・ガン 著・斎藤真理子 訳",
+    "url": "https://www.hanmoto.com/bd/isbn/9784560090916",
+    "amazon": "https://www.amazon.co.jp/dp/4560090912",
+    "cover": {
+      "credit": "ハン・ガン 著・斎藤真理子 訳『別れを告げない』（白水社刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784560090916",
+      "file": "9784560090916.jpg",
+      "image": "https://img.hanmoto.com/bd/img/9784560090916_600.jpg?lastupdated=2026-03-30T17%3A11%3A54%2B09%3A00",
+      "publisher": "白水社",
+      "source": "https://www.hanmoto.com/bd/isbn/9784560090916",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-27",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコム個別ISBNの書影利用可・連絡不要を確認。無加工のまま書名・著者・出版社の出典とともに本紹介に使用。",
+      "sha256": "ec64e3013a0f596055332223323d9aa5e7db92839a75c63d8cb47a32848c71ad",
+      "width": 600,
+      "height": 868
+    },
+    "metadata": {
+      "isbn": "9784560090916",
+      "format": "単行本",
+      "published": "2024-04-02",
+      "pages": 304,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784560090916"
+    }
   }
 }
