@@ -21342,5 +21342,145 @@
       "pages": 304,
       "pages_source": "https://www.hanmoto.com/bd/isbn/9784560090916"
     }
+  },
+  "isbn-9784904855812": {
+    "title": "ショウコの微笑",
+    "author": "チェ・ウニョン 著・吉川凪 監修・牧野美加・横本麻矢・小林由紀 訳",
+    "url": "https://www.hanmoto.com/bd/isbn/9784904855812",
+    "amazon": "https://www.amazon.co.jp/dp/4904855817",
+    "cover": {
+      "credit": "チェ・ウニョン 著・吉川凪 監修・牧野美加・横本麻矢・小林由紀 訳『ショウコの微笑』（クオン刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784904855812",
+      "file": "9784904855812.jpg",
+      "image": "https://img.hanmoto.com/bd/img/9784904855812_600.jpg?lastupdated=2019-01-21T18%3A02%3A54%2B09%3A00",
+      "publisher": "クオン",
+      "source": "https://www.hanmoto.com/bd/isbn/9784904855812",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-27",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコム個別ISBNの書影利用可・連絡不要を確認。無加工のまま書名・著者・出版社の出典とともに本紹介に使用。",
+      "sha256": "e762f385886de8a283cb9a96c5651e00da8ae8982344b835f181986e615d69f3",
+      "width": 600,
+      "height": 843
+    },
+    "metadata": {
+      "isbn": "9784904855812",
+      "format": "単行本",
+      "published": "2018-12-25",
+      "pages": 332,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784904855812"
+    }
+  },
+  "isbn-9784750516417": {
+    "title": "わたしに無害なひと",
+    "author": "チェ・ウニョン 著・古川綾子 訳",
+    "url": "https://www.hanmoto.com/bd/isbn/9784750516417",
+    "amazon": "https://www.amazon.co.jp/dp/4750516414",
+    "cover": {
+      "credit": "チェ・ウニョン 著・古川綾子 訳『わたしに無害なひと』（亜紀書房刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784750516417",
+      "file": "9784750516417.jpg",
+      "image": "https://img.hanmoto.com/bd/img/9784750516417_600.jpg?lastupdated=2023-03-09T18%3A18%3A28%2B09%3A00",
+      "publisher": "亜紀書房",
+      "source": "https://www.hanmoto.com/bd/isbn/9784750516417",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-27",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコム個別ISBNの書影利用可・連絡不要を確認。無加工のまま書名・著者・出版社の出典とともに本紹介に使用。",
+      "sha256": "2b887ddaa7582b25579c6c77607eb2d199898ffa207d01db63e20a52e62ee345",
+      "width": 600,
+      "height": 871
+    },
+    "metadata": {
+      "isbn": "9784750516417",
+      "format": "単行本",
+      "published": "2020-04-22",
+      "pages": 344,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784750516417"
+    }
+  },
+  "isbn-9784750517803": {
+    "title": "明るい夜",
+    "author": "チェ・ウニョン 著・古川綾子 訳",
+    "url": "https://www.hanmoto.com/bd/isbn/9784750517803",
+    "amazon": "https://www.amazon.co.jp/dp/4750517801",
+    "cover": {
+      "credit": "チェ・ウニョン 著・古川綾子 訳『明るい夜』（亜紀書房刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784750517803",
+      "file": "9784750517803.jpg",
+      "image": "https://img.hanmoto.com/bd/img/9784750517803_600.jpg?lastupdated=2023-10-25T08%3A44%3A00%2B09%3A00",
+      "publisher": "亜紀書房",
+      "source": "https://www.hanmoto.com/bd/isbn/9784750517803",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-27",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコム個別ISBNの書影利用可・連絡不要を確認。無加工のまま書名・著者・出版社の出典とともに本紹介に使用。",
+      "sha256": "c500eadcd34bb5a9861d1a0ed853c727ae54094ebf700befb13065fe14ae7ea5",
+      "width": 600,
+      "height": 897
+    },
+    "metadata": {
+      "isbn": "9784750517803",
+      "format": "単行本",
+      "published": "2023-01-21",
+      "pages": 400,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784750517803"
+    }
+  },
+  "isbn-9784003107010": {
+    "title": "羅生門・鼻・芋粥・偸盗",
+    "author": "芥川龍之介 著・中村真一郎 解説",
+    "url": "https://www.hanmoto.com/bd/isbn/9784003107010",
+    "amazon": "https://www.amazon.co.jp/dp/4003107012",
+    "cover": {
+      "credit": "芥川龍之介 著・中村真一郎 解説『羅生門・鼻・芋粥・偸盗』（岩波書店刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784003107010",
+      "file": "9784003107010.jpg",
+      "image": "https://img.hanmoto.com/bd/img/9784003107010_600.jpg?lastupdated=2026-07-28T11%3A14%3A28%2B09%3A00",
+      "publisher": "岩波書店",
+      "source": "https://www.hanmoto.com/bd/isbn/9784003107010",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-27",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコム個別ISBNの書影利用可・連絡不要を確認。無加工のまま書名・著者・出版社の出典とともに本紹介に使用。",
+      "sha256": "5d4755f731db69fc9b418db00dbf72a655a24c91d3306900096fd0a066a6f81e",
+      "width": 600,
+      "height": 844
+    },
+    "metadata": {
+      "isbn": "9784003107010",
+      "format": "文庫",
+      "published": "2002-10-16",
+      "pages": 180,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784003107010"
+    }
+  },
+  "isbn-9784750515939": {
+    "title": "外は夏",
+    "author": "キム・エラン 著・古川綾子 訳",
+    "url": "https://www.hanmoto.com/bd/isbn/9784750515939",
+    "amazon": "https://www.amazon.co.jp/dp/4750515930",
+    "cover": {
+      "credit": "キム・エラン 著・古川綾子 訳『外は夏』（亜紀書房刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784750515939",
+      "file": "9784750515939.jpg",
+      "image": "https://img.hanmoto.com/bd/img/9784750515939_600.jpg?lastupdated=2026-11-18T13%3A15%3A06%2B09%3A00",
+      "publisher": "亜紀書房",
+      "source": "https://www.hanmoto.com/bd/isbn/9784750515939",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-27",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコム個別ISBNの書影利用可・連絡不要を確認。無加工のまま書名・著者・出版社の出典とともに本紹介に使用。",
+      "sha256": "14bf649a5ff570930dfebf7a8d38fedb599ab403921eb86ddc0deb8d5d4d9a0b",
+      "width": 600,
+      "height": 880
+    },
+    "metadata": {
+      "isbn": "9784750515939",
+      "format": "単行本",
+      "published": "2019-06-21",
+      "pages": 288,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784750515939"
+    }
   }
 }
