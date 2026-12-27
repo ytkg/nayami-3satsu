@@ -481,5 +481,10 @@
     "url": "https://www.bronze.co.jp/copyright/",
     "checked": "2026-12-27",
     "scope": "公式の表紙画像を無加工で利用し、書名・すべての著者名・出版社名を明記する紹介用途。"
+  },
+  "童心社": {
+    "url": "https://www.doshinsha.co.jp/copyright/",
+    "checked": "2026-12-27",
+    "scope": "おすすめ作品の紹介文と表紙を併せて掲載。公式表紙の無加工利用、著者・画家・出版社を明記すれば連絡不要。"
   }
 }
