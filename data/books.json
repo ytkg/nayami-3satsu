@@ -20222,5 +20222,117 @@
       "pages": 32,
       "pages_source": "https://www.doshinsha.co.jp/search/info.php?isbn=9784494007585"
     }
+  },
+  "isbn-9784101215235": {
+    "title": "博士の愛した数式",
+    "author": "小川洋子",
+    "url": "https://www.shinchosha.co.jp/book/121523/",
+    "amazon": "https://www.amazon.co.jp/dp/4101215235",
+    "cover": {
+      "credit": "小川洋子『博士の愛した数式』（新潮文庫刊）",
+      "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+      "file": "9784101215235.jpg",
+      "image": "https://www.shinchosha.co.jp/images_v2/book/cover/121523/121523_xl.jpg",
+      "publisher": "新潮社",
+      "source": "https://www.shinchosha.co.jp/book/121523/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-27",
+      "rights_url": "https://www.shinchosha.co.jp/help/ask.html",
+      "conditions": "版元ドットコムの個別書影利用可否は不明。出版社公式の利用条件に従い、公式書影を加工せず、書名・全著者・発行元を近接表示する本紹介に使用。",
+      "sha256": "290dc0de07abfb0d277a6d29c2f58cc4d86de376a366535091db7f07db9d40e0",
+      "width": 428,
+      "height": 600
+    },
+    "metadata": {
+      "isbn": "9784101215235",
+      "format": "新潮文庫",
+      "published": "2005-11-27",
+      "pages": 304,
+      "pages_source": "https://www.shinchosha.co.jp/book/121523/"
+    }
+  },
+  "isbn-9784101215211": {
+    "title": "薬指の標本",
+    "author": "小川洋子",
+    "url": "https://www.shinchosha.co.jp/book/121521/",
+    "amazon": "https://www.amazon.co.jp/dp/4101215219",
+    "cover": {
+      "credit": "小川洋子『薬指の標本』（新潮文庫刊）",
+      "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+      "file": "9784101215211.jpg",
+      "image": "https://www.shinchosha.co.jp/images_v2/book/cover/121521/121521_xl.jpg",
+      "publisher": "新潮社",
+      "source": "https://www.shinchosha.co.jp/book/121521/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-27",
+      "rights_url": "https://www.shinchosha.co.jp/help/ask.html",
+      "conditions": "版元ドットコムの個別書影利用可否は不明。出版社公式の利用条件に従い、公式書影を加工せず、書名・全著者・発行元を近接表示する本紹介に使用。",
+      "sha256": "e195b7f9ad175bde7e5c1157983fed40962375b663c65cf702a19d1c273ad9db",
+      "width": 421,
+      "height": 600
+    },
+    "metadata": {
+      "isbn": "9784101215211",
+      "format": "新潮文庫",
+      "published": "1997-12-24",
+      "pages": 192,
+      "pages_source": "https://www.shinchosha.co.jp/book/121521/"
+    }
+  },
+  "isbn-9784494014293": {
+    "title": "いただきます",
+    "author": "新井洋行 さく",
+    "url": "https://www.doshinsha.co.jp/search/info.php?isbn=9784494014293",
+    "amazon": "https://www.amazon.co.jp/dp/449401429X",
+    "cover": {
+      "credit": "新井洋行 さく『いただきます』（童心社刊）",
+      "evidence": "https://www.doshinsha.co.jp/copyright/",
+      "file": "9784494014293.jpg",
+      "image": "https://www.doshinsha.co.jp/book_imgs/9784494014293.jpg",
+      "publisher": "童心社",
+      "source": "https://www.doshinsha.co.jp/search/info.php?isbn=9784494014293",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-27",
+      "rights_url": "https://www.doshinsha.co.jp/copyright/",
+      "conditions": "版元ドットコムの個別書影利用可否は不明。出版社公式の利用条件に従い、公式書影を加工せず、書名・全著者・発行元を近接表示する本紹介に使用。",
+      "sha256": "78f9dd1226d68707164a445394c8c80210e4cae216e5aef25cccee953d0714f6",
+      "width": 890,
+      "height": 1000
+    },
+    "metadata": {
+      "isbn": "9784494014293",
+      "format": "絵本",
+      "published": "2018-02-09",
+      "pages": 20,
+      "pages_source": "https://www.doshinsha.co.jp/search/info.php?isbn=9784494014293"
+    }
+  },
+  "isbn-9784772100908": {
+    "title": "かおかお どんなかお",
+    "author": "柳原良平 作",
+    "url": "https://kogumasha.co.jp/product/64/",
+    "amazon": "https://www.amazon.co.jp/dp/4772100903",
+    "cover": {
+      "credit": "柳原良平 作『かおかお どんなかお』（こぐま社刊）",
+      "evidence": "https://www.kogumasha.co.jp/copyright",
+      "file": "9784772100908.jpg",
+      "image": "https://kogumasha.co.jp/uploads/media/3944d3af5b6c4726c99842af66958ec099091a67.jpeg",
+      "publisher": "こぐま社",
+      "source": "https://kogumasha.co.jp/product/64/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-27",
+      "rights_url": "https://www.kogumasha.co.jp/copyright",
+      "conditions": "版元ドットコムの個別書影利用可否は不明。出版社公式の利用条件に従い、公式書影を加工せず、書名・全著者・発行元を近接表示する本紹介に使用。",
+      "sha256": "f44d3503c977791be28ff77b22bda889f16328bd8d0449d60da1ee021dbf37c4",
+      "width": 1100,
+      "height": 1009
+    },
+    "metadata": {
+      "isbn": "9784772100908",
+      "format": "絵本",
+      "published": "1988-01-10",
+      "pages": 20,
+      "pages_source": "https://kogumasha.co.jp/product/64/"
+    }
   }
 }
