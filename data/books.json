@@ -21006,5 +21006,117 @@
       "pages": 280,
       "pages_source": "https://www.hanmoto.com/bd/isbn/9784794980236"
     }
+  },
+  "isbn-9784101069234": {
+    "title": "トリツカレ男",
+    "author": "いしいしんじ",
+    "url": "https://www.shinchosha.co.jp/book/106923/",
+    "amazon": "https://www.amazon.co.jp/dp/4101069239",
+    "cover": {
+      "credit": "いしいしんじ『トリツカレ男』（新潮文庫刊）",
+      "evidence": "https://www.shinchosha.co.jp/book/106923/",
+      "file": "9784101069234.jpg",
+      "image": "https://www.shinchosha.co.jp/images_v2/book/cover/106923/106923_xl.jpg",
+      "publisher": "新潮社",
+      "source": "https://www.shinchosha.co.jp/book/106923/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-27",
+      "rights_url": "https://www.shinchosha.co.jp/help/ask.html",
+      "conditions": "版元ドットコム個別許諾不明、出版社公式の報道・書評・本の紹介用途の書影利用条件を確認。無加工の原画像と出典を掲載。",
+      "sha256": "8f5af5594d7a5f2a9d9166133d7c15f9d8fee2c21567cc156acf0502a5addf42",
+      "width": 421,
+      "height": 600
+    },
+    "metadata": {
+      "isbn": "9784101069234",
+      "format": "新潮文庫",
+      "published": "2006-03-28",
+      "pages": 176,
+      "pages_source": "https://www.shinchosha.co.jp/book/106923/"
+    }
+  },
+  "isbn-9784909713049": {
+    "title": "みさきっちょ",
+    "author": "いしいしんじ 著・長谷川義史 画",
+    "url": "https://www.hanmoto.com/bd/isbn/9784909713049",
+    "amazon": "https://www.amazon.co.jp/dp/4909713042",
+    "cover": {
+      "credit": "いしいしんじ 著・長谷川義史 画『みさきっちょ』（アタシ社刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784909713049",
+      "file": "9784909713049.jpg",
+      "image": "https://img.hanmoto.com/bd/img/9784909713049_600.jpg?lastupdated=2019-06-25T16%3A18%3A17%2B09%3A00",
+      "publisher": "アタシ社",
+      "source": "https://www.hanmoto.com/bd/isbn/9784909713049",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-27",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコム個別ISBNの書影利用可・連絡不要を確認。無加工のまま書名・著者・出版社の出典とともに本紹介に使用。",
+      "sha256": "ea604d18a040a40d406e97fdc6836208cdef90fa246929e49c0cfe9e9d6522f1",
+      "width": 500,
+      "height": 673
+    },
+    "metadata": {
+      "isbn": "9784909713049",
+      "format": "単行本",
+      "published": "2019-06-10",
+      "pages": 198,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784909713049"
+    }
+  },
+  "isbn-9784904292990": {
+    "title": "天才による凡人のための短歌教室",
+    "author": "木下龍也",
+    "url": "https://www.hanmoto.com/bd/isbn/9784904292990",
+    "amazon": "https://www.amazon.co.jp/dp/4904292995",
+    "cover": {
+      "credit": "木下龍也『天才による凡人のための短歌教室』（ナナロク社刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784904292990",
+      "file": "9784904292990.jpg",
+      "image": "https://img.hanmoto.com/bd/img/9784904292990_600.jpg?lastupdated=2025-04-02T09%3A32%3A24%2B09%3A00",
+      "publisher": "ナナロク社",
+      "source": "https://www.hanmoto.com/bd/isbn/9784904292990",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-27",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコム個別ISBNの書影利用可・連絡不要を確認。無加工のまま書名・著者・出版社の出典とともに本紹介に使用。",
+      "sha256": "62fa0d5f6af263e9c9a87cac43d7bc808eb7af9488acc46fb44cc0f03c659b31",
+      "width": 600,
+      "height": 957
+    },
+    "metadata": {
+      "isbn": "9784904292990",
+      "format": "単行本",
+      "published": "2020-11-11",
+      "pages": 160,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784904292990"
+    }
+  },
+  "isbn-9784863852228": {
+    "title": "きみを嫌いな奴はクズだよ",
+    "author": "木下龍也",
+    "url": "https://www.hanmoto.com/bd/isbn/9784863852228",
+    "amazon": "https://www.amazon.co.jp/dp/4863852223",
+    "cover": {
+      "credit": "木下龍也『きみを嫌いな奴はクズだよ』（書肆侃侃房刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784863852228",
+      "file": "9784863852228.jpg",
+      "image": "https://img.hanmoto.com/bd/img/9784863852228_600.jpg?lastupdated=2025-02-03T16%3A48%3A53%2B09%3A00",
+      "publisher": "書肆侃侃房",
+      "source": "https://www.hanmoto.com/bd/isbn/9784863852228",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-27",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコム個別ISBNの書影利用可・連絡不要を確認。無加工のまま書名・著者・出版社の出典とともに本紹介に使用。",
+      "sha256": "ed1df5d4016d86edd835bd1e0a92630fb4473dd1d353a74463c8cc33eab047ea",
+      "width": 492,
+      "height": 800
+    },
+    "metadata": {
+      "isbn": "9784863852228",
+      "format": "単行本",
+      "published": "2016-04-29",
+      "pages": 144,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784863852228"
+    }
   }
 }
