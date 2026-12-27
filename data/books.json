@@ -22546,5 +22546,173 @@
       "pages": 480,
       "pages_source": "https://www.hanmoto.com/bd/isbn/9784003422816"
     }
+  },
+  "isbn-9784794971562": {
+    "title": "急に具合が悪くなる",
+    "author": "宮野真生子 著・磯野真穂 著",
+    "url": "https://www.hanmoto.com/bd/isbn/9784794971562",
+    "amazon": "https://www.amazon.co.jp/dp/4794971567",
+    "cover": {
+      "credit": "宮野真生子 著・磯野真穂 著『急に具合が悪くなる』（晶文社刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784794971562",
+      "file": "9784794971562.jpg",
+      "image": "https://cover.openbd.jp/9784794971562.jpg",
+      "publisher": "晶文社",
+      "source": "https://www.hanmoto.com/bd/isbn/9784794971562",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-28",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNの書影利用可・連絡不要を確認。無加工の原画像と書名・著者・出版社の出典を本紹介に掲載。",
+      "sha256": "42b221e48cbe00c5fd0b4b78157eab0097f2da9cfd1448e6283b10070ea68ca2",
+      "width": 200,
+      "height": 289
+    },
+    "metadata": {
+      "isbn": "9784794971562",
+      "format": "単行本",
+      "published": "2019-09-25",
+      "pages": 256,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784794971562"
+    }
+  },
+  "isbn-9784750517216": {
+    "title": "言の葉の森 日本の恋の歌",
+    "author": "チョン・スユン 著・吉川凪 訳",
+    "url": "https://www.hanmoto.com/bd/isbn/9784750517216",
+    "amazon": "https://www.amazon.co.jp/dp/4750517216",
+    "cover": {
+      "credit": "チョン・スユン 著・吉川凪 訳『言の葉の森 日本の恋の歌』（亜紀書房刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784750517216",
+      "file": "9784750517216.jpg",
+      "image": "https://cover.openbd.jp/9784750517216.jpg",
+      "publisher": "亜紀書房",
+      "source": "https://www.hanmoto.com/bd/isbn/9784750517216",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-28",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNの書影利用可・連絡不要を確認。無加工の原画像と書名・著者・出版社の出典を本紹介に掲載。",
+      "sha256": "225e20527f959b2811b41865aacc2a4dd03da5a599606da49db6745d69f54894",
+      "width": 200,
+      "height": 288
+    },
+    "metadata": {
+      "isbn": "9784750517216",
+      "format": "単行本",
+      "published": "2021-11-17",
+      "pages": 240,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784750517216"
+    }
+  },
+  "isbn-9784000229869": {
+    "title": "言葉の森のかくれんぼ",
+    "author": "斎藤真理子 著・チョン・スユン 著",
+    "url": "https://www.hanmoto.com/bd/isbn/9784000229869",
+    "amazon": "https://www.amazon.co.jp/dp/4000229869",
+    "cover": {
+      "credit": "斎藤真理子 著・チョン・スユン 著『言葉の森のかくれんぼ』（岩波書店刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784000229869",
+      "file": "9784000229869.jpg",
+      "image": "https://img.hanmoto.com/bd/img/9784000229869_600.jpg?lastupdated=2026-06-20T11%3A12%3A16%2B09%3A00",
+      "publisher": "岩波書店",
+      "source": "https://www.hanmoto.com/bd/isbn/9784000229869",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-28",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNの書影利用可・連絡不要を確認。無加工の原画像と書名・著者・出版社の出典を本紹介に掲載。",
+      "sha256": "c9b22a22d212f179b032690171612c7448e7a73ea2c021d93e9e390dfd3a96b8",
+      "width": 600,
+      "height": 871
+    },
+    "metadata": {
+      "isbn": "9784000229869",
+      "format": "単行本",
+      "published": "2026-06-30",
+      "pages": 262,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784000229869"
+    }
+  },
+  "isbn-9784254520330": {
+    "title": "言葉とコミュニケーション 心理学を日常に活かす",
+    "author": "邑本俊亮 著",
+    "url": "https://www.hanmoto.com/bd/isbn/9784254520330",
+    "amazon": "https://www.amazon.co.jp/dp/4254520336",
+    "cover": {
+      "credit": "邑本俊亮 著『言葉とコミュニケーション 心理学を日常に活かす』（朝倉書店刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784254520330",
+      "file": "9784254520330.jpg",
+      "image": "https://img.hanmoto.com/bd/img/9784254520330_600.jpg?lastupdated=2026-11-18T17%3A44%3A19%2B09%3A00",
+      "publisher": "朝倉書店",
+      "source": "https://www.hanmoto.com/bd/isbn/9784254520330",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-28",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNの書影利用可・連絡不要を確認。無加工の原画像と書名・著者・出版社の出典を本紹介に掲載。",
+      "sha256": "3dcf7ccffe7e7c8564cd5fb4d362236172ee3705f37e1f563d3d2527120cf83d",
+      "width": 600,
+      "height": 851
+    },
+    "metadata": {
+      "isbn": "9784254520330",
+      "format": "単行本",
+      "published": "2022-10-31",
+      "pages": 160,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784254520330"
+    }
+  },
+  "isbn-9784907623487": {
+    "title": "言葉のズレと共感幻想",
+    "author": "細谷功 著・佐渡島庸平 著",
+    "url": "https://www.hanmoto.com/bd/isbn/9784907623487",
+    "amazon": "https://www.amazon.co.jp/dp/4907623488",
+    "cover": {
+      "credit": "細谷功 著・佐渡島庸平 著『言葉のズレと共感幻想』（dZERO刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784907623487",
+      "file": "9784907623487.jpg",
+      "image": "https://cover.openbd.jp/9784907623487.jpg",
+      "publisher": "dZERO",
+      "source": "https://www.hanmoto.com/bd/isbn/9784907623487",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-28",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNの書影利用可・連絡不要を確認。無加工の原画像と書名・著者・出版社の出典を本紹介に掲載。",
+      "sha256": "3d3522911760a2bfec72ac232acba442b9104c56f887209cc8ac97ce2b584968",
+      "width": 200,
+      "height": 294
+    },
+    "metadata": {
+      "isbn": "9784907623487",
+      "format": "単行本",
+      "published": "2022-01-28",
+      "pages": 288,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784907623487"
+    }
+  },
+  "isbn-9784750518725": {
+    "title": "言葉にできない想いは、どうしたら伝えられるだろう。──悩める大人に贈る万葉集",
+    "author": "三宅香帆 著",
+    "url": "https://www.hanmoto.com/bd/isbn/9784750518725",
+    "amazon": "https://www.amazon.co.jp/dp/4750518727",
+    "cover": {
+      "credit": "三宅香帆 著『言葉にできない想いは、どうしたら伝えられるだろう。──悩める大人に贈る万葉集』（亜紀書房刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784750518725",
+      "file": "9784750518725.jpg",
+      "image": "https://cover.openbd.jp/9784750518725.jpg",
+      "publisher": "亜紀書房",
+      "source": "https://www.hanmoto.com/bd/isbn/9784750518725",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-28",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNの書影利用可・連絡不要を確認。無加工の原画像と書名・著者・出版社の出典を本紹介に掲載。",
+      "sha256": "2d9bbd10715590e880c78d638ba5f1604049389b852177c0a3619b36b925ecd2",
+      "width": 200,
+      "height": 312
+    },
+    "metadata": {
+      "isbn": "9784750518725",
+      "format": "単行本",
+      "published": "2025-03-22",
+      "pages": 256,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784750518725"
+    }
   }
 }
