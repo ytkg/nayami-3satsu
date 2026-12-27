@@ -5043,5 +5043,110 @@
       "isbn-9784480440839",
       "isbn-9784798701318"
     ]
+  },
+  "n029-03|understand": {
+    "before": [
+      "e9784781620947",
+      "isbn-9784480684912",
+      "e9784781618883"
+    ],
+    "changes": [
+      {
+        "replaced": "isbn-9784480684912",
+        "selected": "isbn-9784255008516",
+        "source": "https://www.hanmoto.com/bd/isbn/9784255008516",
+        "reason": "自分の常識からは理解しづらい振る舞いを見たときに、すぐに良し悪しを判断せず、その人がどんな生活をしてきたか想像する視点を借りられる。"
+      }
+    ],
+    "reviewed": "2026-12-27",
+    "after": [
+      "e9784781620947",
+      "isbn-9784255008516",
+      "e9784781618883"
+    ]
+  },
+  "n029-05|understand": {
+    "before": [
+      "isbn-9784480435286",
+      "isbn-9784480072597",
+      "isbn-9784480511638"
+    ],
+    "changes": [
+      {
+        "replaced": "isbn-9784480511638",
+        "selected": "isbn-9784788515628",
+        "source": "https://www.hanmoto.com/bd/isbn/9784788515628",
+        "reason": "文化の違いを単に習慣の差として扱わず、その土地の歴史や家族の経験が価値観にどう関わるかを、具体的な語りから考えられる。"
+      }
+    ],
+    "reviewed": "2026-12-27",
+    "after": [
+      "isbn-9784480435286",
+      "isbn-9784480072597",
+      "isbn-9784788515628"
+    ]
+  },
+  "n042-01|understand": {
+    "before": [
+      "h639194",
+      "isbn-9784480684981",
+      "e-own-time"
+    ],
+    "changes": [
+      {
+        "replaced": "h639194",
+        "selected": "isbn-9784865285253",
+        "source": "https://www.hanmoto.com/bd/isbn/9784865285253",
+        "reason": "恋愛を望むかどうかは人によって異なる。恋愛を当然とする周囲の言葉に戸惑うとき、登場人物の関係から、自分が望むつながりを考え直せる。"
+      }
+    ],
+    "reviewed": "2026-12-27",
+    "after": [
+      "isbn-9784865285253",
+      "isbn-9784480684981",
+      "e-own-time"
+    ]
+  },
+  "n036-02|rest": {
+    "before": [
+      "isbn-9784480441126",
+      "h678059",
+      "pa-cold-night"
+    ],
+    "changes": [
+      {
+        "replaced": "pa-cold-night",
+        "selected": "isbn-9784101003511",
+        "source": "https://www.shinchosha.co.jp/book/100351/",
+        "reason": "別れた人を忘れられないとき、無理に気持ちを切り替える代わりに、過ぎた関係を思い出す主人公のまなざしに触れられる。"
+      }
+    ],
+    "reviewed": "2026-12-27",
+    "after": [
+      "isbn-9784480441126",
+      "h678059",
+      "isbn-9784101003511"
+    ]
+  },
+  "n005-02|rest": {
+    "before": [
+      "c-friendship",
+      "pd-bright-night",
+      "uc-far-town"
+    ],
+    "changes": [
+      {
+        "replaced": "uc-far-town",
+        "selected": "isbn-9784101003542",
+        "source": "https://www.shinchosha.co.jp/book/100354/",
+        "reason": "職場の人間関係だけで自分の居場所を測ってしまう日に。仕事の外で偶然近づく人々の姿から、関係が生まれる場所は一つではないと感じられる。"
+      }
+    ],
+    "reviewed": "2026-12-27",
+    "after": [
+      "c-friendship",
+      "pd-bright-night",
+      "isbn-9784101003542"
+    ]
   }
 }
