@@ -4493,5 +4493,136 @@
       "isbn-9784911852002",
       "b-old-new-work"
     ]
+  },
+  "n027-01|understand": {
+    "before": [
+      "isbn-9784480072436",
+      "e9784781651187",
+      "s9784791631278"
+    ],
+    "changes": [
+      {
+        "replaced": "s9784791631278",
+        "selected": "isbn-9784101269313",
+        "source": "https://www.shinchosha.co.jp/book/126931/",
+        "reason": "友達の投稿を見るたびに自分だけ取り残されたように感じるなら、就活を前に互いを評価し合う若者たちの物語を読む。SNSに見せる自分と、画面の外で抱える不安は同じではないことを考えられる。"
+      }
+    ],
+    "reviewed": "2026-12-27",
+    "after": [
+      "isbn-9784480072436",
+      "e9784781651187",
+      "isbn-9784101269313"
+    ]
+  },
+  "n066-07|rest": {
+    "before": [
+      "a-eat-together",
+      "a-mukoda-home",
+      "a-chopsticks"
+    ],
+    "changes": [
+      {
+        "replaced": "a-eat-together",
+        "selected": "isbn-9784103064749",
+        "source": "https://www.shinchosha.co.jp/book/306474/",
+        "reason": "家族の料理の味を同じように作れないとき、各地で受け継がれる食の背景に触れる。調味料や手順だけでは再現できない、土地や季節、作る人の暮らしが味に残っていることに思いを寄せられる。"
+      }
+    ],
+    "reviewed": "2026-12-27",
+    "after": [
+      "isbn-9784103064749",
+      "a-mukoda-home",
+      "a-chopsticks"
+    ]
+  },
+  "n060-08|understand": {
+    "before": [
+      "ud-letters-family",
+      "b-my-father",
+      "isbn-9784480440303"
+    ],
+    "changes": [
+      {
+        "replaced": "b-my-father",
+        "selected": "isbn-9784101339160",
+        "source": "https://www.shinchosha.co.jp/book/133916/",
+        "reason": "同じ場所で育ったきょうだいと記憶が食い違うとき、幼い日の光景が味や音、匂いと結びついて残る物語を読む。思い出は出来事の記録だけではなく、その時の自分が何を感じたかにも左右されると考えられる。"
+      }
+    ],
+    "reviewed": "2026-12-27",
+    "after": [
+      "ud-letters-family",
+      "isbn-9784101339160",
+      "isbn-9784480440303"
+    ]
+  },
+  "n037-02|understand": {
+    "before": [
+      "kind-to-self",
+      "ud-less-life",
+      "isbn-9784480684981"
+    ],
+    "changes": [
+      {
+        "replaced": "ud-less-life",
+        "selected": "isbn-9784877232269",
+        "source": "https://www.hanmoto.com/bd/isbn/9784877232269",
+        "reason": "友人の結婚報告が続き焦るとき、長く一人の時間を大切にしてきたイラストレーターの経験を読む。結婚の時期を人生の唯一の進み具合とせず、自分の日々に楽しみを見つける暮らしを想像できる。"
+      }
+    ],
+    "reviewed": "2026-12-27",
+    "after": [
+      "kind-to-self",
+      "isbn-9784877232269",
+      "isbn-9784480684981"
+    ]
+  },
+  "n035-01|understand": {
+    "before": [
+      "s9784791622948",
+      "e-own-time",
+      "isbn-9784480440488"
+    ],
+    "changes": [
+      {
+        "replaced": "e-own-time",
+        "selected": "isbn-9784877232153",
+        "source": "https://www.hanmoto.com/bd/isbn/9784877232153",
+        "reason": "恋人の都合に合わせることが生活の中心になっているなら、ソローの静かな湖畔での暮らしや、自分のために時間を使う考えに触れる。相手と離れて過ごす時間も、自分の生活に必要なものとして捉えられる。"
+      }
+    ],
+    "reviewed": "2026-12-27",
+    "after": [
+      "s9784791622948",
+      "isbn-9784877232153",
+      "isbn-9784480440488"
+    ]
+  },
+  "n053-04|rest": {
+    "before": [],
+    "changes": [
+      {
+        "selected": "isbn-9784909044068",
+        "source": "https://www.hanmoto.com/bd/isbn/9784909044068",
+        "reason": "前のように読書が楽しくならないなら、著者が一冊ずつ何に心を動かされたかを語る案内を開いてみる。以前好きだったものに戻ることだけが目的ではなく、新しい興味との出会いも楽しみ方の一つだと感じられる。"
+      },
+      {
+        "selected": "isbn-9784101259611",
+        "source": "https://www.shinchosha.co.jp/book/125961/",
+        "reason": "美術や手仕事など、以前好きだったことに向かう気力が湧かない日でも、一枚の絵に隠された謎を追う物語なら、知識を増やさなければという義務から離れて楽しめる。何かに夢中になる時間を、まず物語の中で味わえる。"
+      },
+      {
+        "selected": "isbn-9784480440655",
+        "source": "https://www.chikumashobo.co.jp/product/9784480440655/",
+        "reason": "趣味の上達や継続を気にするあまり楽しいと思えなくなったら、言葉の音やリズムを自由に遊ぶ詩を少しずつ読む。完成品や成果を求めず、面白いと感じた瞬間そのものを楽しむ時間を持てる。"
+      }
+    ],
+    "reviewed": "2026-12-27",
+    "after": [
+      "isbn-9784909044068",
+      "isbn-9784101259611",
+      "isbn-9784480440655"
+    ]
   }
 }

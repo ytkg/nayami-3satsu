@@ -19858,5 +19858,145 @@
       "pages": 236,
       "pages_source": "https://www.hanmoto.com/bd/isbn/9784004317951"
     }
+  },
+  "isbn-9784101269313": {
+    "title": "何者",
+    "author": "朝井リョウ",
+    "url": "https://www.shinchosha.co.jp/book/126931/",
+    "amazon": "https://www.amazon.co.jp/dp/4101269319",
+    "cover": {
+      "credit": "朝井リョウ『何者』（新潮文庫刊）",
+      "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+      "file": "9784101269313.jpg",
+      "image": "https://www.shinchosha.co.jp/images_v2/book/cover/126931/126931_xl.jpg",
+      "publisher": "新潮社",
+      "source": "https://www.shinchosha.co.jp/book/126931/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-27",
+      "rights_url": "https://www.shinchosha.co.jp/help/ask.html",
+      "conditions": "公式書影を加工せず、書名・著者名・発行元を近接表示する本の紹介用途。",
+      "sha256": "5ad8d4b84019b6caa0ab8023a873a38b71d620e79a56ef331e87ddb79de5452d",
+      "width": 421,
+      "height": 600
+    },
+    "metadata": {
+      "isbn": "9784101269313",
+      "format": "新潮文庫",
+      "published": "2015-06-26",
+      "pages": 352,
+      "pages_source": "https://www.shinchosha.co.jp/book/126931/"
+    }
+  },
+  "isbn-9784103064749": {
+    "title": "日本のすごい味―土地の記憶を食べる―",
+    "author": "平松洋子",
+    "url": "https://www.shinchosha.co.jp/book/306474/",
+    "amazon": "https://www.amazon.co.jp/dp/4103064749",
+    "cover": {
+      "credit": "平松洋子『日本のすごい味―土地の記憶を食べる―』（新潮社刊）",
+      "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+      "file": "9784103064749.jpg",
+      "image": "https://www.shinchosha.co.jp/images_v2/book/cover/306474/306474_xl.jpg",
+      "publisher": "新潮社",
+      "source": "https://www.shinchosha.co.jp/book/306474/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-27",
+      "rights_url": "https://www.shinchosha.co.jp/help/ask.html",
+      "conditions": "公式書影を加工せず、書名・著者名・発行元を近接表示する本の紹介用途。",
+      "sha256": "0a0bbb3458a0e5ad8a979edc2e0144481e03e1617dbdca698c2c4fe309b1a2fb",
+      "width": 354,
+      "height": 500
+    },
+    "metadata": {
+      "isbn": "9784103064749",
+      "format": "A5判",
+      "published": "2017-09-29",
+      "pages": 176,
+      "pages_source": "https://www.shinchosha.co.jp/book/306474/"
+    }
+  },
+  "isbn-9784101339160": {
+    "title": "すいかの匂い",
+    "author": "江國香織",
+    "url": "https://www.shinchosha.co.jp/book/133916/",
+    "amazon": "https://www.amazon.co.jp/dp/4101339163",
+    "cover": {
+      "credit": "江國香織『すいかの匂い』（新潮文庫刊）",
+      "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+      "file": "9784101339160.jpg",
+      "image": "https://www.shinchosha.co.jp/images_v2/book/cover/133916/133916_xl.jpg",
+      "publisher": "新潮社",
+      "source": "https://www.shinchosha.co.jp/book/133916/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-27",
+      "rights_url": "https://www.shinchosha.co.jp/help/ask.html",
+      "conditions": "公式書影を加工せず、書名・著者名・発行元を近接表示する本の紹介用途。",
+      "sha256": "98f37de2eddc31df05f7204d8e34aec8989b2d852e92624ddc4e8a9b85bf6a28",
+      "width": 422,
+      "height": 600
+    },
+    "metadata": {
+      "isbn": "9784101339160",
+      "format": "新潮文庫",
+      "published": "2000-06-28",
+      "pages": 240,
+      "pages_source": "https://www.shinchosha.co.jp/book/133916/"
+    }
+  },
+  "isbn-9784101259611": {
+    "title": "楽園のカンヴァス",
+    "author": "原田マハ",
+    "url": "https://www.shinchosha.co.jp/book/125961/",
+    "amazon": "https://www.amazon.co.jp/dp/4101259615",
+    "cover": {
+      "credit": "原田マハ『楽園のカンヴァス』（新潮文庫刊）",
+      "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+      "file": "9784101259611.jpg",
+      "image": "https://www.shinchosha.co.jp/images_v2/book/cover/125961/125961_xl.jpg",
+      "publisher": "新潮社",
+      "source": "https://www.shinchosha.co.jp/book/125961/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-27",
+      "rights_url": "https://www.shinchosha.co.jp/help/ask.html",
+      "conditions": "公式書影を加工せず、書名・著者名・発行元を近接表示する本の紹介用途。",
+      "sha256": "d19395c408f60b9c979cb012cdd43972512754517332023b455ca2f7993bb73b",
+      "width": 351,
+      "height": 500
+    },
+    "metadata": {
+      "isbn": "9784101259611",
+      "format": "新潮文庫",
+      "published": "2014-06-27",
+      "pages": 448,
+      "pages_source": "https://www.shinchosha.co.jp/book/125961/"
+    }
+  },
+  "isbn-9784909044068": {
+    "title": "人生を狂わす名著50",
+    "author": "三宅香帆 著・今日マチ子 絵",
+    "url": "https://www.hanmoto.com/bd/isbn/9784909044068",
+    "amazon": "https://www.amazon.co.jp/dp/490904406X",
+    "cover": {
+      "credit": "三宅香帆 著・今日マチ子 絵『人生を狂わす名著50』（ライツ社刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784909044068",
+      "file": "9784909044068.jpg",
+      "image": "https://img.hanmoto.com/bd/img/9784909044068_600.jpg?lastupdated=2024-06-10T16%3A08%3A32%2B09%3A00",
+      "publisher": "ライツ社",
+      "source": "https://www.hanmoto.com/bd/isbn/9784909044068",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-27",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "ISBN詳細の【書影利用可】（連絡不要）確認。原画像を加工せず書名・著者・発行元を近接表示。",
+      "sha256": "9f567709724de0f24c2a8508c1ea3eb910e834c355b0a55b16676967976678d7",
+      "width": 600,
+      "height": 881
+    },
+    "metadata": {
+      "isbn": "9784909044068",
+      "format": "単行本",
+      "published": "2017-09-29",
+      "pages": 392,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784909044068"
+    }
   }
 }
