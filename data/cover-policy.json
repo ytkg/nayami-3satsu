@@ -476,5 +476,10 @@
     "url": "https://www.hanmoto.com/use_bibliographic_information",
     "checked": "2026-12-27",
     "scope": "版元ドットコムで個別ISBNの書影利用可（連絡不要）を確認した本のみ。書影を加工せず本紹介に使用。"
+  },
+  "ブロンズ新社": {
+    "url": "https://www.bronze.co.jp/copyright/",
+    "checked": "2026-12-27",
+    "scope": "公式の表紙画像を無加工で利用し、書名・すべての著者名・出版社名を明記する紹介用途。"
   }
 }

@@ -19998,5 +19998,117 @@
       "pages": 392,
       "pages_source": "https://www.hanmoto.com/bd/isbn/9784909044068"
     }
+  },
+  "isbn-9784893095916": {
+    "title": "ぼくのニセモノをつくるには",
+    "author": "ヨシタケシンスケ",
+    "url": "https://www.bronze.co.jp/books/9784893095916/",
+    "amazon": "https://www.amazon.co.jp/dp/4893095919",
+    "cover": {
+      "credit": "ヨシタケシンスケ『ぼくのニセモノをつくるには』（ブロンズ新社刊）",
+      "evidence": "https://www.bronze.co.jp/copyright/",
+      "file": "9784893095916.jpg",
+      "image": "https://www.bronze.co.jp/wp-content/uploads/2026/01/9784893095916-817x1024.jpg",
+      "publisher": "ブロンズ新社",
+      "source": "https://www.bronze.co.jp/books/9784893095916/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-27",
+      "rights_url": "https://www.bronze.co.jp/copyright/",
+      "conditions": "版元ドットコムの個別書影利用可否は不明。出版社公式の利用条件に従い、公式書影を加工せず、書名・全著者・発行元を近接表示する本紹介に使用。",
+      "sha256": "2b03cf803c779f7e9cfbede57badab78d8ddf3285234a7c021ae9eb0e2504c46",
+      "width": 817,
+      "height": 1024
+    },
+    "metadata": {
+      "isbn": "9784893095916",
+      "format": "絵本",
+      "published": "2014-09",
+      "pages": 32,
+      "pages_source": "https://www.bronze.co.jp/books/9784893095916/"
+    }
+  },
+  "isbn-9784893096609": {
+    "title": "ころべばいいのに",
+    "author": "ヨシタケシンスケ",
+    "url": "https://www.bronze.co.jp/books/9784893096609/",
+    "amazon": "https://www.amazon.co.jp/dp/4893096605",
+    "cover": {
+      "credit": "ヨシタケシンスケ『ころべばいいのに』（ブロンズ新社刊）",
+      "evidence": "https://www.bronze.co.jp/copyright/",
+      "file": "9784893096609.jpg",
+      "image": "https://www.bronze.co.jp/wp-content/uploads/2026/01/9784893096609-817x1024.jpg",
+      "publisher": "ブロンズ新社",
+      "source": "https://www.bronze.co.jp/books/9784893096609/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-27",
+      "rights_url": "https://www.bronze.co.jp/copyright/",
+      "conditions": "版元ドットコムの個別書影利用可否は不明。出版社公式の利用条件に従い、公式書影を加工せず、書名・全著者・発行元を近接表示する本紹介に使用。",
+      "sha256": "7d2471398b8b558d92032a9e80863ee5ce231a152b34184fd85b9ceeeae5fafc",
+      "width": 817,
+      "height": 1024
+    },
+    "metadata": {
+      "isbn": "9784893096609",
+      "format": "絵本",
+      "published": "2019-06",
+      "pages": 32,
+      "pages_source": "https://www.bronze.co.jp/books/9784893096609/"
+    }
+  },
+  "isbn-9784101269337": {
+    "title": "正欲",
+    "author": "朝井リョウ",
+    "url": "https://www.shinchosha.co.jp/book/126933/",
+    "amazon": "https://www.amazon.co.jp/dp/4101269335",
+    "cover": {
+      "credit": "朝井リョウ『正欲』（新潮文庫刊）",
+      "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+      "file": "9784101269337.jpg",
+      "image": "https://www.shinchosha.co.jp/images_v2/book/cover/126933/126933_xl.jpg",
+      "publisher": "新潮社",
+      "source": "https://www.shinchosha.co.jp/book/126933/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-27",
+      "rights_url": "https://www.shinchosha.co.jp/help/ask.html",
+      "conditions": "版元ドットコムの個別書影利用可否は不明。出版社公式の利用条件に従い、公式書影を加工せず、書名・全著者・発行元を近接表示する本紹介に使用。",
+      "sha256": "cd16a531cb0b7f780e380ba087bff20e2f8c2f369b11dc0ae3edac51d0d8cdc4",
+      "width": 422,
+      "height": 600
+    },
+    "metadata": {
+      "isbn": "9784101269337",
+      "format": "新潮文庫",
+      "published": "2023-05-29",
+      "pages": 528,
+      "pages_source": "https://www.shinchosha.co.jp/book/126933/"
+    }
+  },
+  "isbn-9784106111013": {
+    "title": "「話が面白い人」は何をどう読んでいるのか",
+    "author": "三宅香帆",
+    "url": "https://www.shinchosha.co.jp/book/611101/",
+    "amazon": "https://www.amazon.co.jp/dp/4106111012",
+    "cover": {
+      "credit": "三宅香帆『「話が面白い人」は何をどう読んでいるのか』（新潮社刊）",
+      "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+      "file": "9784106111013.jpg",
+      "image": "https://www.shinchosha.co.jp/images_v2/book/cover/611101/611101_xl.jpg",
+      "publisher": "新潮社",
+      "source": "https://www.shinchosha.co.jp/book/611101/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-27",
+      "rights_url": "https://www.shinchosha.co.jp/help/ask.html",
+      "conditions": "版元ドットコムの個別書影利用可否は不明。出版社公式の利用条件に従い、公式書影を加工せず、書名・全著者・発行元を近接表示する本紹介に使用。",
+      "sha256": "77b4462f498dc6b7e1db75a4fe83cf56e1414abae7d664d656fbaed87497903a",
+      "width": 375,
+      "height": 600
+    },
+    "metadata": {
+      "isbn": "9784106111013",
+      "format": "新潮新書",
+      "published": "2025-09-18",
+      "pages": 272,
+      "pages_source": "https://www.shinchosha.co.jp/book/611101/"
+    }
   }
 }
