@@ -10400,33 +10400,6 @@
       "pages": 128
     }
   },
-  "isbn-9784480439055": {
-    "title": "娘の学校",
-    "author": "なだいなだ",
-    "url": "https://www.chikumashobo.co.jp/product/9784480439055/",
-    "amazon": "https://www.amazon.co.jp/dp/4480439056",
-    "cover": {
-      "credit": "なだいなだ『娘の学校』（筑摩書房刊）",
-      "evidence": "https://www.chikumashobo.co.jp/contact/",
-      "file": "9784480439055.jpg",
-      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480439055.jpg",
-      "publisher": "筑摩書房",
-      "source": "https://www.chikumashobo.co.jp/product/9784480439055/",
-      "review_status": "allowed-book-introduction",
-      "checked": "2026-12-25",
-      "rights_url": "https://www.chikumashobo.co.jp/contact/",
-      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途",
-      "sha256": "5d7f3572d652e2f1cdcfaaee48b565ce39de4a3b6e89f0fad284d4b649f502de",
-      "width": 852,
-      "height": 1200
-    },
-    "metadata": {
-      "isbn": "978-4-480-43905-5",
-      "format": "文庫判",
-      "published": "2023-09-07",
-      "pages": 304
-    }
-  },
   "isbn-9784480878779": {
     "title": "この野菜にこの料理 ——大好きな素材を３倍おいしく",
     "author": "有元葉子",
@@ -26806,6 +26779,202 @@
       "published": "2022-08-29",
       "pages": 298,
       "pages_source": "https://www.hanmoto.com/bd/isbn/9784794973269"
+    }
+  },
+  "isbn-9784037274009": {
+    "title": "つる子さんからの奨学金",
+    "author": "まはら三桃 作",
+    "url": "https://www.hanmoto.com/bd/isbn/9784037274009",
+    "amazon": "https://www.amazon.co.jp/dp/4037274000",
+    "cover": {
+      "credit": "まはら三桃 作『つる子さんからの奨学金』（偕成社刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784037274009",
+      "file": "9784037274009.jpg",
+      "image": "https://cover.openbd.jp/9784037274009.jpg",
+      "publisher": "偕成社",
+      "source": "https://www.hanmoto.com/bd/isbn/9784037274009",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNで書影利用可・連絡不要を確認。無加工の原画像と書名・全著訳者・出版社の出典を本紹介に掲載。",
+      "sha256": "94aaea8987c370815a96fa03738b9da3401474216e7a3ad3913ca19485eeb661",
+      "width": 200,
+      "height": 293
+    },
+    "metadata": {
+      "isbn": "9784037274009",
+      "format": "単行本",
+      "published": "2023-02-22",
+      "pages": 206,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784037274009"
+    }
+  },
+  "isbn-9784251099594": {
+    "title": "じぶんのきもち みんなのきもち",
+    "author": "サラ・オレアリー 著・チィン・レン 絵・おおつかのりこ 訳",
+    "url": "https://www.hanmoto.com/bd/isbn/9784251099594",
+    "amazon": "https://www.amazon.co.jp/dp/4251099591",
+    "cover": {
+      "credit": "サラ・オレアリー 著・チィン・レン 絵・おおつかのりこ 訳『じぶんのきもち みんなのきもち』（あかね書房刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784251099594",
+      "file": "9784251099594.jpg",
+      "image": "https://img.hanmoto.com/bd/img/9784251099594_600.jpg?lastupdated=2022-09-08T16%3A11%3A35%2B09%3A00",
+      "publisher": "あかね書房",
+      "source": "https://www.hanmoto.com/bd/isbn/9784251099594",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNで書影利用可・連絡不要を確認。無加工の原画像と書名・全著訳者・出版社の出典を本紹介に掲載。",
+      "sha256": "259dc4de4b1d2effbe6cf9e82e238e8385bdc9b3aff482919997bedfb134c883",
+      "width": 600,
+      "height": 703
+    },
+    "metadata": {
+      "isbn": "9784251099594",
+      "format": "単行本",
+      "published": "2022-09-12",
+      "pages": 32,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784251099594"
+    }
+  },
+  "isbn-9784491065342": {
+    "title": "その子どもたちはなぜ主体的に学ぶのか 学びの自覚によって育まれる「観」",
+    "author": "静岡大学教育学部附属静岡中学校 著",
+    "url": "https://www.hanmoto.com/bd/isbn/9784491065342",
+    "amazon": "https://www.amazon.co.jp/dp/4491065349",
+    "cover": {
+      "credit": "静岡大学教育学部附属静岡中学校 著『その子どもたちはなぜ主体的に学ぶのか 学びの自覚によって育まれる「観」』（東洋館出版社刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784491065342",
+      "file": "9784491065342.jpg",
+      "image": "https://img.hanmoto.com/bd/img/9784491065342_600.jpg?lastupdated=2026-10-22T11%3A12%3A26%2B09%3A00",
+      "publisher": "東洋館出版社",
+      "source": "https://www.hanmoto.com/bd/isbn/9784491065342",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNで書影利用可・連絡不要を確認。無加工の原画像と書名・全著訳者・出版社の出典を本紹介に掲載。",
+      "sha256": "4a00e68a4d4584c057b031c08f2855718230d1e9fccd0223cace3a5960a19eef",
+      "width": 600,
+      "height": 852
+    },
+    "metadata": {
+      "isbn": "9784491065342",
+      "format": "単行本",
+      "published": "2026-11-09",
+      "pages": 148,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784491065342"
+    }
+  },
+  "isbn-9784751532225": {
+    "title": "みることば さわれることば 手話えほん ②ともだち",
+    "author": "スギヤマカナヨ 作・吉岡昌子 手話監修",
+    "url": "https://www.hanmoto.com/bd/isbn/9784751532225",
+    "amazon": "https://www.amazon.co.jp/dp/4751532227",
+    "cover": {
+      "credit": "スギヤマカナヨ 作・吉岡昌子 手話監修『みることば さわれることば 手話えほん ②ともだち』（あすなろ書房刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784751532225",
+      "file": "9784751532225.jpg",
+      "image": "https://cover.openbd.jp/9784751532225.jpg",
+      "publisher": "あすなろ書房",
+      "source": "https://www.hanmoto.com/bd/isbn/9784751532225",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNで書影利用可・連絡不要を確認。無加工の原画像と書名・全著訳者・出版社の出典を本紹介に掲載。",
+      "sha256": "800dbc7c6edcebdb31a6fb27b901dc3f71e9d005e1ef61e11baa19247e370386",
+      "width": 200,
+      "height": 207
+    },
+    "metadata": {
+      "isbn": "9784751532225",
+      "format": "単行本",
+      "published": "2024-10-22",
+      "pages": 60,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784751532225"
+    }
+  },
+  "isbn-9784773503036": {
+    "title": "あさ",
+    "author": "扇野剛 文・羽尻利門 絵",
+    "url": "https://www.hanmoto.com/bd/isbn/9784773503036",
+    "amazon": "https://www.amazon.co.jp/dp/4773503033",
+    "cover": {
+      "credit": "扇野剛 文・羽尻利門 絵『あさ』（仮説社刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784773503036",
+      "file": "9784773503036.jpg",
+      "image": "https://cover.openbd.jp/9784773503036.jpg",
+      "publisher": "仮説社",
+      "source": "https://www.hanmoto.com/bd/isbn/9784773503036",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNで書影利用可・連絡不要を確認。無加工の原画像と書名・全著訳者・出版社の出典を本紹介に掲載。",
+      "sha256": "52b2558e95a61b8f682509d897206b3e62f61fde7094ebda3edc59da32b70a77",
+      "width": 200,
+      "height": 201
+    },
+    "metadata": {
+      "isbn": "9784773503036",
+      "format": "単行本",
+      "published": "2020-08-18",
+      "pages": 42,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784773503036"
+    }
+  },
+  "isbn-9784844138204": {
+    "title": "サワ☆博士の数楽たいそう",
+    "author": "澤宏司 著",
+    "url": "https://www.hanmoto.com/bd/isbn/9784844138204",
+    "amazon": "https://www.amazon.co.jp/dp/4844138200",
+    "cover": {
+      "credit": "澤宏司 著『サワ☆博士の数楽たいそう』（雷鳥社刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784844138204",
+      "file": "9784844138204.jpg",
+      "image": "https://cover.openbd.jp/9784844138204.jpg",
+      "publisher": "雷鳥社",
+      "source": "https://www.hanmoto.com/bd/isbn/9784844138204",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNで書影利用可・連絡不要を確認。無加工の原画像と書名・全著訳者・出版社の出典を本紹介に掲載。",
+      "sha256": "6988e18c22b879e7192ff92ba7755a057de6c71c4497146a08bb2d5fe6349822",
+      "width": 200,
+      "height": 333
+    },
+    "metadata": {
+      "isbn": "9784844138204",
+      "format": "単行本",
+      "published": "2026-03-25",
+      "pages": 176,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784844138204"
+    }
+  },
+  "isbn-9784908957383": {
+    "title": "あかりの燈るハロー",
+    "author": "虹乃ノラン 著",
+    "url": "https://www.hanmoto.com/bd/isbn/9784908957383",
+    "amazon": "https://www.amazon.co.jp/dp/490895738X",
+    "cover": {
+      "credit": "虹乃ノラン 著『あかりの燈るハロー』（桜山社刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784908957383",
+      "file": "9784908957383.jpg",
+      "image": "https://cover.openbd.jp/9784908957383.jpg",
+      "publisher": "桜山社",
+      "source": "https://www.hanmoto.com/bd/isbn/9784908957383",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNで書影利用可・連絡不要を確認。無加工の原画像と書名・全著訳者・出版社の出典を本紹介に掲載。",
+      "sha256": "dc32db4a77dab6c21387b936f9a36600ca8fbabd4d10a086eb9d99673a008823",
+      "width": 200,
+      "height": 291
+    },
+    "metadata": {
+      "isbn": "9784908957383",
+      "format": "単行本",
+      "published": "2026-07-20",
+      "pages": 232,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784908957383"
     }
   }
 }
