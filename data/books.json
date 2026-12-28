@@ -23246,5 +23246,145 @@
       "pages": 304,
       "pages_source": "https://www.hanmoto.com/bd/isbn/9784003279212"
     }
+  },
+  "isbn-9784910534121": {
+    "title": "「らしさ」について考えた",
+    "author": "畑中章宏 著",
+    "url": "https://www.hanmoto.com/bd/isbn/9784910534121",
+    "amazon": "https://www.amazon.co.jp/dp/4910534121",
+    "cover": {
+      "credit": "畑中章宏 著『「らしさ」について考えた』（どく社刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784910534121",
+      "file": "9784910534121.jpg",
+      "image": "https://img.hanmoto.com/bd/img/9784910534121_600.jpg?lastupdated=2026-12-18T12%3A49%3A59%2B09%3A00",
+      "publisher": "どく社",
+      "source": "https://www.hanmoto.com/bd/isbn/9784910534121",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-28",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNの書影利用可・連絡不要を確認。無加工の原画像と書名・著者・出版社の出典を本紹介に掲載。",
+      "sha256": "e51bfc1411b23fab9e1b21b631c73f4a6d3eec607d8d3887f1586e8a345ef7a6",
+      "width": 600,
+      "height": 864
+    },
+    "metadata": {
+      "isbn": "9784910534121",
+      "format": "単行本",
+      "published": "2026-09-03",
+      "pages": 208,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784910534121"
+    }
+  },
+  "isbn-9784903238326": {
+    "title": "考える衣服",
+    "author": "眞田岳彦 著",
+    "url": "https://www.hanmoto.com/bd/isbn/9784903238326",
+    "amazon": "https://www.amazon.co.jp/dp/4903238326",
+    "cover": {
+      "credit": "眞田岳彦 著『考える衣服』（スタイルノート刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784903238326",
+      "file": "9784903238326.jpg",
+      "image": "https://img.hanmoto.com/bd/img/9784903238326_600.jpg?lastupdated=2017-08-04T17%3A29%3A29%2B09%3A00",
+      "publisher": "スタイルノート",
+      "source": "https://www.hanmoto.com/bd/isbn/9784903238326",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-28",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNの書影利用可・連絡不要を確認。無加工の原画像と書名・著者・出版社の出典を本紹介に掲載。",
+      "sha256": "640b018b771269d9b72997bb2f8184d9e4dbe71d7f9bdf9e088d1d138d7774fd",
+      "width": 600,
+      "height": 818
+    },
+    "metadata": {
+      "isbn": "9784903238326",
+      "format": "単行本",
+      "published": "2009-07-24",
+      "pages": 160,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784903238326"
+    }
+  },
+  "isbn-9784003369012": {
+    "title": "自由と社会的抑圧",
+    "author": "シモーヌ・ヴェイユ 著・冨原眞弓 訳",
+    "url": "https://www.hanmoto.com/bd/isbn/9784003369012",
+    "amazon": "https://www.amazon.co.jp/dp/4003369017",
+    "cover": {
+      "credit": "シモーヌ・ヴェイユ 著・冨原眞弓 訳『自由と社会的抑圧』（岩波書店刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784003369012",
+      "file": "9784003369012.jpg",
+      "image": "https://img.hanmoto.com/bd/img/9784003369012_600.jpg?lastupdated=2025-08-07T11%3A28%3A09%2B09%3A00",
+      "publisher": "岩波書店",
+      "source": "https://www.hanmoto.com/bd/isbn/9784003369012",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-28",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNの書影利用可・連絡不要を確認。無加工の原画像と書名・著者・出版社の出典を本紹介に掲載。",
+      "sha256": "1a4713ce94e540dbcafe2d8ddae56377fe86ebef91cdf39743684907939cc88a",
+      "width": 332,
+      "height": 465
+    },
+    "metadata": {
+      "isbn": "9784003369012",
+      "format": "岩波文庫",
+      "published": "2005-03-16",
+      "pages": 192,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784003369012"
+    }
+  },
+  "isbn-9784622088172": {
+    "title": "工場日記",
+    "author": "シモーヌ・ヴェイユ 著・冨原眞弓 訳・佐藤紀子 解説",
+    "url": "https://www.hanmoto.com/bd/isbn/9784622088172",
+    "amazon": "https://www.amazon.co.jp/dp/4622088177",
+    "cover": {
+      "credit": "シモーヌ・ヴェイユ 著・冨原眞弓 訳・佐藤紀子 解説『工場日記』（みすず書房刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784622088172",
+      "file": "9784622088172.jpg",
+      "image": "https://img.hanmoto.com/bd/img/9784622088172_600.jpg?lastupdated=2019-07-05T16%3A14%3A52%2B09%3A00",
+      "publisher": "みすず書房",
+      "source": "https://www.hanmoto.com/bd/isbn/9784622088172",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-28",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNの書影利用可・連絡不要を確認。無加工の原画像と書名・著者・出版社の出典を本紹介に掲載。",
+      "sha256": "0942bc5f9f67384705fa99d56652359b56d5e5cc588bfceb4e747b42bb14db4e",
+      "width": 600,
+      "height": 894
+    },
+    "metadata": {
+      "isbn": "9784622088172",
+      "format": "単行本",
+      "published": "2019-07-11",
+      "pages": 264,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784622088172"
+    }
+  },
+  "isbn-9784004315001": {
+    "title": "哲学の使い方",
+    "author": "鷲田清一 著",
+    "url": "https://www.hanmoto.com/bd/isbn/9784004315001",
+    "amazon": "https://www.amazon.co.jp/dp/400431500X",
+    "cover": {
+      "credit": "鷲田清一 著『哲学の使い方』（岩波書店刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784004315001",
+      "file": "9784004315001.jpg",
+      "image": "https://img.hanmoto.com/bd/img/9784004315001_600.jpg?lastupdated=2024-08-28T10%3A08%3A14%2B09%3A00",
+      "publisher": "岩波書店",
+      "source": "https://www.hanmoto.com/bd/isbn/9784004315001",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-28",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNの書影利用可・連絡不要を確認。無加工の原画像と書名・著者・出版社の出典を本紹介に掲載。",
+      "sha256": "acff07138ff300c1dff7f46b387e801342fabc30e2bf8614cc56e70611907c85",
+      "width": 600,
+      "height": 971
+    },
+    "metadata": {
+      "isbn": "9784004315001",
+      "format": "岩波新書",
+      "published": "2014-09-19",
+      "pages": 224,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784004315001"
+    }
   }
 }
