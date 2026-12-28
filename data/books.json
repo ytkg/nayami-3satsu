@@ -24338,5 +24338,173 @@
       "pages": 183,
       "pages_source": "https://www.lib.city.itabashi.tokyo.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1000050773342"
     }
+  },
+  "isbn-9784003243527": {
+    "title": "車輪の下",
+    "author": "ヘルマン・ヘッセ 著・実吉捷郎 訳",
+    "url": "https://www.hanmoto.com/bd/isbn/9784003243527",
+    "amazon": "https://www.amazon.co.jp/dp/4003243528",
+    "cover": {
+      "credit": "ヘルマン・ヘッセ 著・実吉捷郎 訳『車輪の下』（岩波書店刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784003243527",
+      "file": "9784003243527.jpg",
+      "image": "https://img.hanmoto.com/bd/img/9784003243527_600.jpg?lastupdated=2026-11-26T11%3A12%3A34%2B09%3A00",
+      "publisher": "岩波書店",
+      "source": "https://www.hanmoto.com/bd/isbn/9784003243527",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-28",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNで書影利用可・連絡不要を確認。無加工の原画像と書名・全著訳者・出版社の出典を本紹介に掲載。",
+      "sha256": "0f9909b5fa00a17b362a75a2dd55b1cb61ce060ed0cfe20298bd3d96e2b3975e",
+      "width": 358,
+      "height": 510
+    },
+    "metadata": {
+      "isbn": "9784003243527",
+      "format": "岩波文庫",
+      "published": "1958-01-07",
+      "pages": 234,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784003243527"
+    }
+  },
+  "isbn-9784003243558": {
+    "title": "デミアン",
+    "author": "ヘルマン・ヘッセ 著・実吉捷郎 訳",
+    "url": "https://www.hanmoto.com/bd/isbn/9784003243558",
+    "amazon": "https://www.amazon.co.jp/dp/4003243552",
+    "cover": {
+      "credit": "ヘルマン・ヘッセ 著・実吉捷郎 訳『デミアン』（岩波書店刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784003243558",
+      "file": "9784003243558.jpg",
+      "image": "https://img.hanmoto.com/bd/img/9784003243558_600.jpg?lastupdated=2026-04-11T11%3A12%3A05%2B09%3A00",
+      "publisher": "岩波書店",
+      "source": "https://www.hanmoto.com/bd/isbn/9784003243558",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-28",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNで書影利用可・連絡不要を確認。無加工の原画像と書名・全著訳者・出版社の出典を本紹介に掲載。",
+      "sha256": "959146eed5637a22d4f46b46172544aef19f3f5f91bb873020d39443fffe998c",
+      "width": 600,
+      "height": 841
+    },
+    "metadata": {
+      "isbn": "9784003243558",
+      "format": "岩波文庫",
+      "published": "1959-04-05",
+      "pages": 228,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784003243558"
+    }
+  },
+  "isbn-9784102001110": {
+    "title": "シッダールタ",
+    "author": "ヘルマン・ヘッセ 著・高橋健二 訳",
+    "url": "https://www.shinchosha.co.jp/book/200111/",
+    "amazon": "https://www.amazon.co.jp/dp/4102001115",
+    "cover": {
+      "credit": "ヘルマン・ヘッセ 著・高橋健二 訳『シッダールタ』（新潮文庫刊）",
+      "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+      "file": "9784102001110.jpg",
+      "image": "https://www.shinchosha.co.jp/images_v2/book/cover/200111/200111_xl.jpg",
+      "publisher": "新潮社",
+      "source": "https://www.shinchosha.co.jp/book/200111/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-28",
+      "rights_url": "https://www.shinchosha.co.jp/help/ask.html",
+      "conditions": "新潮社公式の本紹介利用条件に従い、公式書影を無加工のまま、書名・全著訳者名・新潮文庫刊の出典とともに表示。",
+      "sha256": "1afc1f04c2bcca697d859c89e1f3c501ba46011b4d0ecb9394069be32606c7b5",
+      "width": 422,
+      "height": 600
+    },
+    "metadata": {
+      "isbn": "9784102001110",
+      "format": "新潮文庫",
+      "published": "1959-05-04",
+      "pages": 208,
+      "pages_source": "https://www.shinchosha.co.jp/book/200111/"
+    }
+  },
+  "isbn-9784006031992": {
+    "title": "教育再定義への試み",
+    "author": "鶴見俊輔",
+    "url": "https://www.hanmoto.com/bd/isbn/9784006031992",
+    "amazon": "https://www.amazon.co.jp/dp/4006031998",
+    "cover": {
+      "credit": "鶴見俊輔『教育再定義への試み』（岩波書店刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784006031992",
+      "file": "9784006031992.jpg",
+      "image": "https://img.hanmoto.com/bd/img/9784006031992_600.jpg?lastupdated=2024-06-07T16%3A09%3A19%2B09%3A00",
+      "publisher": "岩波書店",
+      "source": "https://www.hanmoto.com/bd/isbn/9784006031992",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-28",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNで書影利用可・連絡不要を確認。無加工の原画像と書名・全著訳者・出版社の出典を本紹介に掲載。",
+      "sha256": "38886b2939b3c5eb6c1f8ae861a9f5f08ef01fdec984f9b6b799b7d1b7a4770d",
+      "width": 600,
+      "height": 842
+    },
+    "metadata": {
+      "isbn": "9784006031992",
+      "format": "岩波現代文庫",
+      "published": "2010-03-16",
+      "pages": 200,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784006031992"
+    }
+  },
+  "isbn-9784865780505": {
+    "title": "まなざし",
+    "author": "鶴見俊輔",
+    "url": "https://www.hanmoto.com/bd/isbn/9784865780505",
+    "amazon": "https://www.amazon.co.jp/dp/4865780505",
+    "cover": {
+      "credit": "鶴見俊輔『まなざし』（藤原書店刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784865780505",
+      "file": "9784865780505.jpg",
+      "image": "https://img.hanmoto.com/bd/img/9784865780505_600.jpg?lastupdated=2015-11-25T10%3A02%3A25%2B09%3A00",
+      "publisher": "藤原書店",
+      "source": "https://www.hanmoto.com/bd/isbn/9784865780505",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-28",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNで書影利用可・連絡不要を確認。無加工の原画像と書名・全著訳者・出版社の出典を本紹介に掲載。",
+      "sha256": "269d3a6ef624c7af0cc544acee78e7265bbdf1c43c730a3294c37608c8521703",
+      "width": 317,
+      "height": 500
+    },
+    "metadata": {
+      "isbn": "9784865780505",
+      "format": "単行本",
+      "published": "2015-11-24",
+      "pages": 272,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784865780505"
+    }
+  },
+  "isbn-9784480437921": {
+    "title": "期待と回想",
+    "author": "鶴見俊輔 著・黒川創 解説",
+    "url": "https://www.chikumashobo.co.jp/product/9784480437921/",
+    "amazon": "https://www.amazon.co.jp/dp/4480437924",
+    "cover": {
+      "credit": "鶴見俊輔 著・黒川創 解説『期待と回想』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480437921.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480437921.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480437921/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-28",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途。",
+      "sha256": "4ac1548d0f87a08c05d4fa66201f0847dae40648e84d7c283ea5ea0b631e84e3",
+      "width": 852,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "9784480437921",
+      "format": "ちくま文庫",
+      "published": "2022-02-09",
+      "pages": 672,
+      "pages_source": "https://www.chikumashobo.co.jp/product/9784480437921/"
+    }
   }
 }
