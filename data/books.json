@@ -23554,5 +23554,173 @@
       "pages": 224,
       "pages_source": "https://www.chikumashobo.co.jp/product/9784480422484/"
     }
+  },
+  "isbn-9784865860320": {
+    "title": "時間差ごはん読本 あとで食べる家族のために、時間がたってもおいしいおかず61品",
+    "author": "ベターホーム協会 編",
+    "url": "https://www.hanmoto.com/bd/isbn/9784865860320",
+    "amazon": "https://www.amazon.co.jp/dp/4865860320",
+    "cover": {
+      "credit": "ベターホーム協会 編『時間差ごはん読本 あとで食べる家族のために、時間がたってもおいしいおかず61品』（ベターホーム協会刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784865860320",
+      "file": "9784865860320.jpg",
+      "image": "https://img.hanmoto.com/bd/img/9784865860320_600.jpg?lastupdated=2017-11-15T09%3A59%3A42%2B09%3A00",
+      "publisher": "ベターホーム協会",
+      "source": "https://www.hanmoto.com/bd/isbn/9784865860320",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-28",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNの書影利用可・連絡不要を確認。無加工の原画像と書名・著者・出版社の出典を本紹介に掲載。",
+      "sha256": "ca8e20d875c3f79c4f1c779f09deeef6478a9ac42bfd98759c003645cf83895e",
+      "width": 600,
+      "height": 854
+    },
+    "metadata": {
+      "isbn": "9784865860320",
+      "format": "単行本",
+      "published": "2017-06-26",
+      "pages": 80,
+      "pages_source": "https://www.amazon.co.jp/dp/4865860320"
+    }
+  },
+  "isbn-9784594624514": {
+    "title": "暮らしのまんなか vol.42",
+    "author": "扶桑社",
+    "url": "https://www.hanmoto.com/bd/isbn/9784594624514",
+    "amazon": "https://www.amazon.co.jp/dp/4594624510",
+    "cover": {
+      "credit": "扶桑社『暮らしのまんなか vol.42』（扶桑社刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784594624514",
+      "file": "9784594624514.jpg",
+      "image": "https://img.hanmoto.com/bd/img/9784594624514_600.jpg?lastupdated=2025-12-05T11%3A20%3A39%2B09%3A00",
+      "publisher": "扶桑社",
+      "source": "https://www.hanmoto.com/bd/isbn/9784594624514",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-28",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNの書影利用可・連絡不要を確認。無加工の原画像と書名・著者・出版社の出典を本紹介に掲載。",
+      "sha256": "09d4de3448eedec580286d5334a86ac876d2ed0a0fac8936b9a45e7e4e9915ed",
+      "width": 600,
+      "height": 839
+    },
+    "metadata": {
+      "isbn": "9784594624514",
+      "format": "ムック",
+      "published": "2026-01-21",
+      "pages": 80,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784594624514"
+    }
+  },
+  "isbn-9784910686066": {
+    "title": "キッチンからはじめるSDGs",
+    "author": "サカイ優佳子 著・田平恵美 著",
+    "url": "https://www.hanmoto.com/bd/isbn/9784910686066",
+    "amazon": "https://www.amazon.co.jp/dp/4910686061",
+    "cover": {
+      "credit": "サカイ優佳子 著・田平恵美 著『キッチンからはじめるSDGs』（実生社刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784910686066",
+      "file": "9784910686066.jpg",
+      "image": "https://cover.openbd.jp/9784910686066.jpg",
+      "publisher": "実生社",
+      "source": "https://www.hanmoto.com/bd/isbn/9784910686066",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-28",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "ISBN詳細【書影利用可】（連絡不要）確認。原画像の内容を加工せず、書名・著者・出版社を明記し本紹介に使用。",
+      "sha256": "9df4c730943916db82a64eda4cd7f1eec37238168b794fe2360d3f7afa6db283",
+      "width": 200,
+      "height": 304
+    },
+    "metadata": {
+      "isbn": "9784910686066",
+      "format": "単行本",
+      "published": "2023-04-19",
+      "pages": 144,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784910686066"
+    }
+  },
+  "isbn-9784105901592": {
+    "title": "わたしのいるところ",
+    "author": "ジュンパ・ラヒリ 著・中嶋浩郎 訳",
+    "url": "https://www.shinchosha.co.jp/book/590159/",
+    "amazon": "https://www.amazon.co.jp/dp/4105901591",
+    "cover": {
+      "credit": "ジュンパ・ラヒリ 著・中嶋浩郎 訳『わたしのいるところ』（新潮社刊）",
+      "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+      "file": "9784105901592.jpg",
+      "image": "https://www.shinchosha.co.jp/images_v2/book/cover/590159/590159_xl.jpg",
+      "publisher": "新潮社",
+      "source": "https://www.shinchosha.co.jp/book/590159/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-28",
+      "rights_url": "https://www.shinchosha.co.jp/help/ask.html",
+      "conditions": "新潮社公式サイトの本紹介目的での書影使用条件を確認。無加工の原画像と書名・著者・出版社の出典を本紹介に掲載。",
+      "sha256": "6a16409877f43558b8cbd17447186853031b1518a98135c4a1eeb33d6af41a51",
+      "width": 410,
+      "height": 600
+    },
+    "metadata": {
+      "isbn": "9784105901592",
+      "format": "単行本",
+      "published": "2019-08-23",
+      "pages": 168,
+      "pages_source": "https://www.shinchosha.co.jp/book/590159/"
+    }
+  },
+  "isbn-9784105902100": {
+    "title": "ローマ物語",
+    "author": "ジュンパ・ラヒリ 著・中嶋浩郎 訳",
+    "url": "https://www.shinchosha.co.jp/book/590210/",
+    "amazon": "https://www.amazon.co.jp/dp/4105902105",
+    "cover": {
+      "credit": "ジュンパ・ラヒリ 著・中嶋浩郎 訳『ローマ物語』（新潮社刊）",
+      "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+      "file": "9784105902100.jpg",
+      "image": "https://www.shinchosha.co.jp/images_v2/book/cover/590210/590210_xl.jpg",
+      "publisher": "新潮社",
+      "source": "https://www.shinchosha.co.jp/book/590210/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-28",
+      "rights_url": "https://www.shinchosha.co.jp/help/ask.html",
+      "conditions": "新潮社公式サイトの本紹介目的での書影使用条件を確認。無加工の原画像と書名・著者・出版社の出典を本紹介に掲載。",
+      "sha256": "f32341edcc25e8a5536127acb21a31f919f19ae6224f704f6ffb94b80b80d792",
+      "width": 406,
+      "height": 600
+    },
+    "metadata": {
+      "isbn": "9784105902100",
+      "format": "単行本",
+      "published": "2026-07-29",
+      "pages": 232,
+      "pages_source": "https://www.shinchosha.co.jp/book/590210/"
+    }
+  },
+  "isbn-9784105901998": {
+    "title": "翻訳する私",
+    "author": "ジュンパ・ラヒリ 著・小川高義 訳",
+    "url": "https://www.shinchosha.co.jp/book/590199/",
+    "amazon": "https://www.amazon.co.jp/dp/4105901990",
+    "cover": {
+      "credit": "ジュンパ・ラヒリ 著・小川高義 訳『翻訳する私』（新潮社刊）",
+      "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+      "file": "9784105901998.jpg",
+      "image": "https://www.shinchosha.co.jp/images_v2/book/cover/590199/590199_xl.jpg",
+      "publisher": "新潮社",
+      "source": "https://www.shinchosha.co.jp/book/590199/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-28",
+      "rights_url": "https://www.shinchosha.co.jp/help/ask.html",
+      "conditions": "新潮社公式サイトの本紹介目的での書影使用条件を確認。無加工の原画像と書名・著者・出版社の出典を本紹介に掲載。",
+      "sha256": "631b4a46589ac9cb70ef3885e3a97448fc8a667d8eefc178b205a4f5a2bae074",
+      "width": 406,
+      "height": 600
+    },
+    "metadata": {
+      "isbn": "9784105901998",
+      "format": "単行本",
+      "published": "2025-04-24",
+      "pages": 192,
+      "pages_source": "https://www.shinchosha.co.jp/book/590199/"
+    }
   }
 }

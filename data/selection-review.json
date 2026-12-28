@@ -7314,5 +7314,172 @@
       "e-own-time",
       "ua-daywalk"
     ]
+  },
+  "n082-08|change": {
+    "before": [
+      "isbn-9784480873712",
+      "s9784791633128",
+      "ua-rice"
+    ],
+    "changes": [
+      {
+        "replaced": "s9784791633128",
+        "selected": "isbn-9784865860320",
+        "source": "https://www.hanmoto.com/bd/isbn/9784865860320",
+        "reason": "何度も家族の食事を準備するのが負担なら、冷めてもおいしいおかずや食べる時に仕上げる献立を使い、台所に立つ回数を少なくしたい。"
+      }
+    ],
+    "reviewed": "2026-12-28",
+    "after": [
+      "isbn-9784480873712",
+      "isbn-9784865860320",
+      "ua-rice"
+    ]
+  },
+  "n082-09|change": {
+    "before": [
+      "ua-rice",
+      "s9784791632374",
+      "s9784791633128"
+    ],
+    "changes": [
+      {
+        "replaced": "s9784791633128",
+        "selected": "isbn-9784910686066",
+        "source": "https://www.hanmoto.com/bd/isbn/9784910686066",
+        "reason": "一人分の食事を作ると食材が残り、買い物から面倒になるとき、食品ロスを減らす台所の工夫から使い切れる量と献立を考えたい。"
+      }
+    ],
+    "reviewed": "2026-12-28",
+    "after": [
+      "ua-rice",
+      "s9784791632374",
+      "isbn-9784910686066"
+    ]
+  },
+  "n017-10|understand": {
+    "before": [
+      "isbn-9784480688606",
+      "isbn-9784480685308",
+      "isbn-9784480683755"
+    ],
+    "changes": [
+      {
+        "replaced": "isbn-9784480685308",
+        "selected": "isbn-9784105901592",
+        "source": "https://www.shinchosha.co.jp/book/590159/",
+        "reason": "友達の数が少ないことを気にするとき、街を一人で歩きながらさまざまな人との距離を感じる女性の小説を読み、一人でいる時間の豊かさを考えたい。"
+      }
+    ],
+    "reviewed": "2026-12-28",
+    "after": [
+      "isbn-9784480688606",
+      "isbn-9784105901592",
+      "isbn-9784480683755"
+    ]
+  },
+  "n014-03|change": {
+    "before": [],
+    "changes": [
+      {
+        "selected": "isbn-9784865860320",
+        "source": "https://www.hanmoto.com/bd/isbn/9784865860320",
+        "reason": "帰宅時刻の違いで毎晩食事を待つことに疲れたら、別々の時刻でもおいしく食べられる献立を考えて、無理に同じ時間に合わせない方法を試したい。"
+      },
+      {
+        "selected": "isbn-9784594624514",
+        "source": "https://www.hanmoto.com/bd/isbn/9784594624514",
+        "reason": "生活の時間がずれると二人の暮らし方が間違っていると思うとき、さまざまな家庭の大切にする時間を知り、二人に合う形を考えたい。"
+      },
+      {
+        "selected": "isbn-9784480843180",
+        "source": "https://www.chikumashobo.co.jp/product/9784480843180/",
+        "reason": "生活時間が違う相手を変えようとして疲れてしまうとき、自分の気持ちと行動の選び方に目を向け、共有できる時間を相談する準備をしたい。"
+      }
+    ],
+    "reviewed": "2026-12-28",
+    "after": [
+      "isbn-9784865860320",
+      "isbn-9784594624514",
+      "isbn-9784480843180"
+    ]
+  },
+  "n082-06|change": {
+    "before": [],
+    "changes": [
+      {
+        "selected": "isbn-9784594624514",
+        "source": "https://www.hanmoto.com/bd/isbn/9784594624514",
+        "reason": "家事も仕事も自分の休息も全部必要に思えて困るとき、暮らしの実例を見ながら今一番大切にしたいことを先に決めたい。"
+      },
+      {
+        "selected": "isbn-9784910686066",
+        "source": "https://www.hanmoto.com/bd/isbn/9784910686066",
+        "reason": "冷蔵庫の整理と料理で何から手をつけるか迷うとき、食材を使い切る工夫を手がかりに、買い物と献立を一緒に考えたい。"
+      },
+      {
+        "selected": "isbn-9784480873712",
+        "source": "https://www.chikumashobo.co.jp/product/9784480873712/",
+        "reason": "家事の量が多くてどれも手をつけられないと感じるとき、一つの作業を小さく分けて、今やる工程と後回しにできる工程を整理したい。"
+      }
+    ],
+    "reviewed": "2026-12-28",
+    "after": [
+      "isbn-9784594624514",
+      "isbn-9784910686066",
+      "isbn-9784480873712"
+    ]
+  },
+  "n096-09|rest": {
+    "before": [],
+    "changes": [
+      {
+        "selected": "isbn-9784105902100",
+        "source": "https://www.shinchosha.co.jp/book/590210/",
+        "reason": "知らない土地や集団の中で自分だけ浮いていると感じるとき、同じ街にいながらそれぞれ違う経験を抱えて暮らす人々の物語に触れたい。"
+      },
+      {
+        "selected": "isbn-9784877232153",
+        "source": "https://www.hanmoto.com/bd/isbn/9784877232153",
+        "reason": "周りに馴染むまで一人で過ごす日が増えて落ち込むとき、一人の時間に小さな楽しみを持つという見方に触れたい。"
+      },
+      {
+        "selected": "ua-daywalk",
+        "source": "https://www.shinchosha.co.jp/book/105831/",
+        "reason": "周囲に馴染もうと頑張って疲れた日は、散歩や何気ない日常の出来事を綴る文章で、目の前の小さな発見を楽しみたい。"
+      }
+    ],
+    "reviewed": "2026-12-28",
+    "after": [
+      "isbn-9784105902100",
+      "isbn-9784877232153",
+      "ua-daywalk"
+    ]
+  },
+  "n048-04|understand": {
+    "before": [],
+    "changes": [
+      {
+        "selected": "isbn-9784105901998",
+        "source": "https://www.shinchosha.co.jp/book/590199/",
+        "reason": "昔は自然だった言葉や考え方が今の自分に合わなくなったとき、言語を変えて書く著者の経験から、自分を表現する方法が変わっていくことを考えたい。"
+      },
+      {
+        "selected": "isbn-9784480684912",
+        "source": "https://www.chikumashobo.co.jp/product/9784480684912/",
+        "reason": "以前の自分と今の自分のどちらが本当なのか迷うとき、当たり前だと思っていた人間関係や暮らしの前提を問い直す視点を持ちたい。"
+      },
+      {
+        "selected": "isbn-9784480685308",
+        "source": "https://www.chikumashobo.co.jp/product/9784480685308/",
+        "reason": "変わってしまった自分を受け入れられず、一つの正しい人生を選ぼうとするとき、自己決定を重荷にしてしまう考え方を整理したい。"
+      }
+    ],
+    "reviewed": "2026-12-28",
+    "after": [
+      "isbn-9784105901998",
+      "isbn-9784480684912",
+      "isbn-9784480685308"
+    ]
   }
 }
