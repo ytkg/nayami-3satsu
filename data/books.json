@@ -24927,5 +24927,369 @@
       "pages": 256,
       "pages_source": "https://www.shinchosha.co.jp/book/102231/"
     }
+  },
+  "isbn-9784101167589": {
+    "title": "風が強く吹いている",
+    "author": "三浦しをん",
+    "url": "https://www.shinchosha.co.jp/book/116758/",
+    "amazon": "https://www.amazon.co.jp/dp/4101167583",
+    "cover": {
+      "credit": "三浦しをん『風が強く吹いている』（新潮社刊）",
+      "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+      "file": "9784101167589.jpg",
+      "image": "https://www.shinchosha.co.jp/images_v2/book/cover/116758/116758_xl.jpg",
+      "publisher": "新潮社",
+      "source": "https://www.shinchosha.co.jp/book/116758/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-28",
+      "rights_url": "https://www.shinchosha.co.jp/help/ask.html",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・新潮文庫刊の出典を近接表示する本の紹介用途。",
+      "sha256": "c341c3357535a62ba5835d387ee1cbf6ed463b35165a7c3e1d8451fe16a4335c",
+      "width": 350,
+      "height": 500
+    },
+    "metadata": {
+      "isbn": "9784101167589",
+      "format": "文庫",
+      "published": "2009-06-29",
+      "pages": 672,
+      "pages_source": "https://www.shinchosha.co.jp/book/116758/"
+    }
+  },
+  "isbn-9784101292373": {
+    "title": "古道具 中野商店",
+    "author": "川上弘美 著",
+    "url": "https://www.shinchosha.co.jp/book/129237/",
+    "amazon": "https://www.amazon.co.jp/dp/410129237X",
+    "cover": {
+      "credit": "川上弘美 著『古道具 中野商店』（新潮文庫刊）",
+      "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+      "file": "9784101292373.jpg",
+      "image": "https://www.shinchosha.co.jp/images_v2/book/cover/129237/129237_xl.jpg",
+      "publisher": "新潮社",
+      "source": "https://www.shinchosha.co.jp/book/129237/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-28",
+      "rights_url": "https://www.shinchosha.co.jp/help/ask.html",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・新潮文庫刊の出典を近接表示する本の紹介用途。",
+      "sha256": "a8296627aa2f5d327a6677cfda7430be4454eebc5ec96a538092595e899b5f2d",
+      "width": 351,
+      "height": 500
+    },
+    "metadata": {
+      "isbn": "9784101292373",
+      "format": "新潮文庫",
+      "published": "2008-02-28",
+      "pages": 352,
+      "pages_source": "https://www.shinchosha.co.jp/book/129237/"
+    }
+  },
+  "isbn-9784622086031": {
+    "title": "子どもたちの階級闘争",
+    "author": "ブレイディみかこ 著",
+    "url": "https://www.hanmoto.com/bd/isbn/9784622086031",
+    "amazon": "https://www.amazon.co.jp/dp/4622086034",
+    "cover": {
+      "credit": "ブレイディみかこ 著『子どもたちの階級闘争』（みすず書房刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784622086031",
+      "file": "9784622086031.jpg",
+      "image": "https://img.hanmoto.com/bd/img/9784622086031_600.jpg?lastupdated=2017-04-19T16%3A27%3A42%2B09%3A00",
+      "publisher": "みすず書房",
+      "source": "https://www.hanmoto.com/bd/isbn/9784622086031",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-28",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNで書影利用可・連絡不要を確認。無加工の原画像と書名・全著訳者・出版社の出典を本紹介に掲載。",
+      "sha256": "c51621964e850159dd1baf5c3b58a10997d3e87e1be57465108cd88daa72314a",
+      "width": 600,
+      "height": 868
+    },
+    "metadata": {
+      "isbn": "9784622086031",
+      "format": "単行本",
+      "published": "2017-04-19",
+      "pages": 296,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784622086031"
+    }
+  },
+  "isbn-9784101167640": {
+    "title": "ビロウな話で恐縮です日記",
+    "author": "三浦しをん",
+    "url": "https://www.shinchosha.co.jp/book/116764/",
+    "amazon": "https://www.amazon.co.jp/dp/4101167648",
+    "cover": {
+      "credit": "三浦しをん『ビロウな話で恐縮です日記』（新潮社刊）",
+      "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+      "file": "9784101167640.jpg",
+      "image": "https://www.shinchosha.co.jp/images_v2/book/cover/116764/116764_xl.jpg",
+      "publisher": "新潮社",
+      "source": "https://www.shinchosha.co.jp/book/116764/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-28",
+      "rights_url": "https://www.shinchosha.co.jp/help/ask.html",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・新潮文庫刊の出典を近接表示する本の紹介用途。",
+      "sha256": "5dc0845bee12f8abfede6be38fb3dddb38343ea10ca6cddae0b47e83481b1c27",
+      "width": 351,
+      "height": 500
+    },
+    "metadata": {
+      "isbn": "9784101167640",
+      "format": "文庫",
+      "published": "2018-05-29",
+      "pages": 400,
+      "pages_source": "https://www.shinchosha.co.jp/book/116764/"
+    }
+  },
+  "isbn-9784480435866": {
+    "title": "パスティス 大人のアリスと三月兎のお茶会",
+    "author": "中島京子 著",
+    "url": "https://www.chikumashobo.co.jp/product/9784480435866/",
+    "amazon": "https://www.amazon.co.jp/dp/4480435867",
+    "cover": {
+      "credit": "中島京子 著『パスティス 大人のアリスと三月兎のお茶会』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480435866.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480435866.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480435866/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-28",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途。",
+      "sha256": "ccae58ca14048426d48d5711aab11756e068aefbd87dc3f1347a5d84799b0f33",
+      "width": 852,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "9784480435866",
+      "format": "ちくま文庫",
+      "published": "2019-04-09",
+      "pages": 240,
+      "pages_source": "https://www.chikumashobo.co.jp/product/9784480435866/"
+    }
+  },
+  "isbn-9784101294728": {
+    "title": "雪沼とその周辺",
+    "author": "堀江敏幸 著",
+    "url": "https://www.shinchosha.co.jp/book/129472/",
+    "amazon": "https://www.amazon.co.jp/dp/4101294720",
+    "cover": {
+      "credit": "堀江敏幸 著『雪沼とその周辺』（新潮文庫刊）",
+      "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+      "file": "9784101294728.jpg",
+      "image": "https://www.shinchosha.co.jp/images_v2/book/cover/129472/129472_xl.jpg",
+      "publisher": "新潮社",
+      "source": "https://www.shinchosha.co.jp/book/129472/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-28",
+      "rights_url": "https://www.shinchosha.co.jp/help/ask.html",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・新潮文庫刊の出典を近接表示する本の紹介用途。",
+      "sha256": "1b6641aa53536dd9dfd0a025258943ce427699dbe17cfb51ffc4813add5c9c50",
+      "width": 351,
+      "height": 500
+    },
+    "metadata": {
+      "isbn": "9784101294728",
+      "format": "新潮文庫",
+      "published": "2007-07-30",
+      "pages": 208,
+      "pages_source": "https://www.shinchosha.co.jp/book/129472/"
+    }
+  },
+  "isbn-9784006022112": {
+    "title": "エクソフォニー 母語の外へ出る旅",
+    "author": "多和田葉子 著",
+    "url": "https://www.hanmoto.com/bd/isbn/9784006022112",
+    "amazon": "https://www.amazon.co.jp/dp/4006022115",
+    "cover": {
+      "credit": "多和田葉子 著『エクソフォニー 母語の外へ出る旅』（岩波書店刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784006022112",
+      "file": "9784006022112.jpg",
+      "image": "https://img.hanmoto.com/bd/img/9784006022112_600.jpg?lastupdated=2024-05-31T16%3A10%3A26%2B09%3A00",
+      "publisher": "岩波書店",
+      "source": "https://www.hanmoto.com/bd/isbn/9784006022112",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-28",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNで書影利用可・連絡不要を確認。無加工の原画像と書名・全著訳者・出版社の出典を本紹介に掲載。",
+      "sha256": "bb1f77df281a1c5a569164a4f416b0228c1266ce84695890a137261c861ff9be",
+      "width": 600,
+      "height": 838
+    },
+    "metadata": {
+      "isbn": "9784006022112",
+      "format": "岩波現代文庫",
+      "published": "2012-10-16",
+      "pages": 288,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784006022112"
+    }
+  },
+  "isbn-9784480434524": {
+    "title": "花の命はノー・フューチャー ——ＤＥＬＵＸＥ　ＥＤＩＴＩＯＮ",
+    "author": "ブレイディみかこ 著・栗原康 解説",
+    "url": "https://www.chikumashobo.co.jp/product/9784480434524/",
+    "amazon": "https://www.amazon.co.jp/dp/4480434526",
+    "cover": {
+      "credit": "ブレイディみかこ 著・栗原康 解説『花の命はノー・フューチャー ——ＤＥＬＵＸＥ　ＥＤＩＴＩＯＮ』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480434524.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480434524.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480434524/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-28",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途。",
+      "sha256": "cb1ef222cc18bbf01cfd457e8ced419045283a9b80119810792d483af642a992",
+      "width": 852,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "9784480434524",
+      "format": "ちくま文庫",
+      "published": "2017-06-06",
+      "pages": 320,
+      "pages_source": "https://www.chikumashobo.co.jp/product/9784480434524/"
+    }
+  },
+  "isbn-9784480438409": {
+    "title": "高峰秀子ベスト・エッセイ",
+    "author": "高峰秀子 著・斎藤明美 編",
+    "url": "https://www.chikumashobo.co.jp/product/9784480438409/",
+    "amazon": "https://www.amazon.co.jp/dp/4480438408",
+    "cover": {
+      "credit": "高峰秀子 著・斎藤明美 編『高峰秀子ベスト・エッセイ』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480438409.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480438409.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480438409/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-28",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途。",
+      "sha256": "e64701fc1b2c7710682379f61eaf983782e31df5c6d00d0e561eeb659129a475",
+      "width": 851,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "9784480438409",
+      "format": "文庫",
+      "published": "2022-10-11",
+      "pages": 336,
+      "pages_source": "https://www.chikumashobo.co.jp/product/9784480438409/"
+    }
+  },
+  "isbn-9784907623104": {
+    "title": "具体と抽象",
+    "author": "細谷功",
+    "url": "https://www.hanmoto.com/bd/isbn/9784907623104",
+    "amazon": "https://www.amazon.co.jp/dp/4907623100",
+    "cover": {
+      "credit": "細谷功『具体と抽象』（dZERO刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784907623104",
+      "file": "9784907623104.jpg",
+      "image": "https://cover.openbd.jp/9784907623104.jpg",
+      "publisher": "dZERO",
+      "source": "https://www.hanmoto.com/bd/isbn/9784907623104",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-28",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNで書影利用可・連絡不要を確認。無加工の原画像と書名・全著訳者・出版社の出典を本紹介に掲載。",
+      "sha256": "2aefd15b6e986e39332deaab6ad45e8e42827227889ae93127581728320d4f5e",
+      "width": 200,
+      "height": 265
+    },
+    "metadata": {
+      "isbn": "9784907623104",
+      "format": "単行本（ソフトカバー）",
+      "published": "2014-11-27",
+      "pages": 136,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784907623104"
+    }
+  },
+  "isbn-9784480082442": {
+    "title": "モードの迷宮",
+    "author": "鷲田清一 著・植島啓司 解説",
+    "url": "https://www.chikumashobo.co.jp/product/9784480082442/",
+    "amazon": "https://www.amazon.co.jp/dp/4480082441",
+    "cover": {
+      "credit": "鷲田清一 著・植島啓司 解説『モードの迷宮』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480082442.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480082442.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480082442/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-28",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途。",
+      "sha256": "488518bb4ed95f5578f988fa406fa9756cf871b462fa4555c715d88c5c21363d",
+      "width": 845,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "9784480082442",
+      "format": "ちくま学芸文庫",
+      "published": "1996-01-10",
+      "pages": 240,
+      "pages_source": "https://www.chikumashobo.co.jp/product/9784480082442/"
+    }
+  },
+  "isbn-9784101167602": {
+    "title": "きみはポラリス",
+    "author": "三浦しをん",
+    "url": "https://www.shinchosha.co.jp/book/116760/",
+    "amazon": "https://www.amazon.co.jp/dp/4101167605",
+    "cover": {
+      "credit": "三浦しをん『きみはポラリス』（新潮社刊）",
+      "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+      "file": "9784101167602.jpg",
+      "image": "https://www.shinchosha.co.jp/images_v2/book/cover/116760/116760_xl.jpg",
+      "publisher": "新潮社",
+      "source": "https://www.shinchosha.co.jp/book/116760/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-28",
+      "rights_url": "https://www.shinchosha.co.jp/help/ask.html",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・新潮文庫刊の出典を近接表示する本の紹介用途。",
+      "sha256": "17531d92cf095e1f4c37f69c044b37267c9abb846126aa6213adf72ceb50ca52",
+      "width": 351,
+      "height": 500
+    },
+    "metadata": {
+      "isbn": "9784101167602",
+      "format": "文庫",
+      "published": "2011-02-28",
+      "pages": 400,
+      "pages_source": "https://www.shinchosha.co.jp/book/116760/"
+    }
+  },
+  "isbn-9784101292359": {
+    "title": "センセイの鞄",
+    "author": "川上弘美 著",
+    "url": "https://www.shinchosha.co.jp/book/129235/",
+    "amazon": "https://www.amazon.co.jp/dp/4101292353",
+    "cover": {
+      "credit": "川上弘美 著『センセイの鞄』（新潮文庫刊）",
+      "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+      "file": "9784101292359.jpg",
+      "image": "https://www.shinchosha.co.jp/images_v2/book/cover/129235/129235_xl.jpg",
+      "publisher": "新潮社",
+      "source": "https://www.shinchosha.co.jp/book/129235/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-28",
+      "rights_url": "https://www.shinchosha.co.jp/help/ask.html",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・新潮文庫刊の出典を近接表示する本の紹介用途。",
+      "sha256": "1f1d919840c0ce2289b827a60a5661f66c67f4cd1f924fbd74dd36c5e9e88c97",
+      "width": 351,
+      "height": 500
+    },
+    "metadata": {
+      "isbn": "9784101292359",
+      "format": "新潮文庫",
+      "published": "2007-09-28",
+      "pages": 304,
+      "pages_source": "https://www.shinchosha.co.jp/book/129235/"
+    }
   }
 }
