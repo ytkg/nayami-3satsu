@@ -23386,5 +23386,173 @@
       "pages": 224,
       "pages_source": "https://www.hanmoto.com/bd/isbn/9784004315001"
     }
+  },
+  "isbn-9784560090213": {
+    "title": "ティンカーズ",
+    "author": "ポール・ハーディング 著・小竹由美子 訳",
+    "url": "https://www.hanmoto.com/bd/isbn/9784560090213",
+    "amazon": "https://www.amazon.co.jp/dp/4560090211",
+    "cover": {
+      "credit": "ポール・ハーディング 著・小竹由美子 訳『ティンカーズ』（白水社刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784560090213",
+      "file": "9784560090213.jpg",
+      "image": "https://img.hanmoto.com/bd/img/9784560090213_600.jpg?lastupdated=2015-08-20T05%3A26%3A19%2B09%3A00",
+      "publisher": "白水社",
+      "source": "https://www.hanmoto.com/bd/isbn/9784560090213",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-28",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNの書影利用可・連絡不要を確認。無加工の原画像と書名・著者・出版社の出典を本紹介に掲載。",
+      "sha256": "d3b04d851f3e88a131b386e525d806c0b5abc02aab002302503740b4f0ca4966",
+      "width": 274,
+      "height": 400
+    },
+    "metadata": {
+      "isbn": "9784560090213",
+      "format": "単行本",
+      "published": "2012-04-13",
+      "pages": 208,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784560090213"
+    }
+  },
+  "isbn-9784594623265": {
+    "title": "オトナ世代の今度こそ捨てる！ コンパクト版",
+    "author": "扶桑社",
+    "url": "https://www.hanmoto.com/bd/isbn/9784594623265",
+    "amazon": "https://www.amazon.co.jp/dp/4594623263",
+    "cover": {
+      "credit": "扶桑社『オトナ世代の今度こそ捨てる！ コンパクト版』（扶桑社刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784594623265",
+      "file": "9784594623265.jpg",
+      "image": "https://img.hanmoto.com/bd/img/9784594623265_600.jpg?lastupdated=2025-01-14T17%3A19%3A22%2B09%3A00",
+      "publisher": "扶桑社",
+      "source": "https://www.hanmoto.com/bd/isbn/9784594623265",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-28",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNの書影利用可・連絡不要を確認。無加工の原画像と書名・著者・出版社の出典を本紹介に掲載。",
+      "sha256": "5c2580b594ee234209f94f90d99f48c42521baa06e27c08870ad3989d795950c",
+      "width": 600,
+      "height": 847
+    },
+    "metadata": {
+      "isbn": "9784594623265",
+      "format": "ムック",
+      "published": "2025-02-13",
+      "pages": 64,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784594623265"
+    }
+  },
+  "isbn-9784781417226": {
+    "title": "帰る場所",
+    "author": "竹岡佐緒理 著",
+    "url": "https://www.hanmoto.com/bd/isbn/9784781417226",
+    "amazon": "https://www.amazon.co.jp/dp/4781417221",
+    "cover": {
+      "credit": "竹岡佐緒理 著『帰る場所』（ふらんす堂刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784781417226",
+      "file": "9784781417226.jpg",
+      "image": "https://img.hanmoto.com/bd/img/9784781417226_600.jpg?lastupdated=2025-01-31T11%3A02%3A18%2B09%3A00",
+      "publisher": "ふらんす堂",
+      "source": "https://www.hanmoto.com/bd/isbn/9784781417226",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-28",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNの書影利用可・連絡不要を確認。無加工の原画像と書名・著者・出版社の出典を本紹介に掲載。",
+      "sha256": "cc7fafd7544715a16d1414fcb0de692cd598b47d5958a8f32de693b6f7abee24",
+      "width": 600,
+      "height": 892
+    },
+    "metadata": {
+      "isbn": "9784781417226",
+      "format": "単行本",
+      "published": "2025-02-07",
+      "pages": 182,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784781417226"
+    }
+  },
+  "isbn-9784101294711": {
+    "title": "いつか王子駅で",
+    "author": "堀江敏幸 著",
+    "url": "https://www.shinchosha.co.jp/book/129471/",
+    "amazon": "https://www.amazon.co.jp/dp/4101294712",
+    "cover": {
+      "credit": "堀江敏幸 著『いつか王子駅で』（新潮文庫刊）",
+      "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+      "file": "9784101294711.jpg",
+      "image": "https://www.shinchosha.co.jp/images_v2/book/cover/129471/129471_xl.jpg",
+      "publisher": "新潮社",
+      "source": "https://www.shinchosha.co.jp/book/129471/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-28",
+      "rights_url": "https://www.shinchosha.co.jp/help/ask.html",
+      "conditions": "出版社公式サイトの本紹介目的での書影使用条件を確認。無加工の原画像と書名・著者・出版社の出典を本紹介に掲載。",
+      "sha256": "541436811fd7ce2253f28cb73c702c7a5469393ff1b5889dd8b6ceee89c91847",
+      "width": 196,
+      "height": 280
+    },
+    "metadata": {
+      "isbn": "9784101294711",
+      "format": "新潮文庫",
+      "published": "2006-08-29",
+      "pages": 192,
+      "pages_source": "https://www.shinchosha.co.jp/book/129471/"
+    }
+  },
+  "isbn-9784101294735": {
+    "title": "河岸忘日抄",
+    "author": "堀江敏幸 著",
+    "url": "https://www.shinchosha.co.jp/book/129473/",
+    "amazon": "https://www.amazon.co.jp/dp/4101294739",
+    "cover": {
+      "credit": "堀江敏幸 著『河岸忘日抄』（新潮文庫刊）",
+      "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+      "file": "9784101294735.jpg",
+      "image": "https://www.shinchosha.co.jp/images_v2/book/cover/129473/129473_xl.jpg",
+      "publisher": "新潮社",
+      "source": "https://www.shinchosha.co.jp/book/129473/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-28",
+      "rights_url": "https://www.shinchosha.co.jp/help/ask.html",
+      "conditions": "出版社公式サイトの本紹介目的での書影使用条件を確認。無加工の原画像と書名・著者・出版社の出典を本紹介に掲載。",
+      "sha256": "150bc304d2e142cca4cd7a95028ba01b3fb7342512f1cff985389eb56dc0b4ec",
+      "width": 351,
+      "height": 500
+    },
+    "metadata": {
+      "isbn": "9784101294735",
+      "format": "新潮文庫",
+      "published": "2008-04-25",
+      "pages": 416,
+      "pages_source": "https://www.shinchosha.co.jp/book/129473/"
+    }
+  },
+  "isbn-9784480422484": {
+    "title": "誠実な詐欺師",
+    "author": "トーベ・ヤンソン 著・冨原眞弓 訳",
+    "url": "https://www.chikumashobo.co.jp/product/9784480422484/",
+    "amazon": "https://www.amazon.co.jp/dp/448042248X",
+    "cover": {
+      "credit": "トーベ・ヤンソン 著・冨原眞弓 訳『誠実な詐欺師』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480422484.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480422484.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480422484/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-28",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "出版社公式サイトの本紹介目的での書影使用条件を確認。無加工の原画像と書名・著者・出版社の出典を本紹介に掲載。",
+      "sha256": "58803f7a9f53257ffec5d32efac00e6a341358e41aa24ca2fe15998455c060e5",
+      "width": 851,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "9784480422484",
+      "format": "ちくま文庫",
+      "published": "2006-07-10",
+      "pages": 224,
+      "pages_source": "https://www.chikumashobo.co.jp/product/9784480422484/"
+    }
   }
 }
