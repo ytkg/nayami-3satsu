@@ -10510,33 +10510,6 @@
       "pages": 240
     }
   },
-  "isbn-9784480879189": {
-    "title": "わたしの料理",
-    "author": "坂田阿希子",
-    "url": "https://www.chikumashobo.co.jp/product/9784480879189/",
-    "amazon": "https://www.amazon.co.jp/dp/4480879188",
-    "cover": {
-      "credit": "坂田阿希子『わたしの料理』（筑摩書房刊）",
-      "evidence": "https://www.chikumashobo.co.jp/contact/",
-      "file": "9784480879189.jpg",
-      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480879189.jpg",
-      "publisher": "筑摩書房",
-      "source": "https://www.chikumashobo.co.jp/product/9784480879189/",
-      "review_status": "allowed-book-introduction",
-      "checked": "2026-12-25",
-      "rights_url": "https://www.chikumashobo.co.jp/contact/",
-      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途",
-      "sha256": "3d55152521b7a77232c7ea3034afcafee7af227ffa381319093472e51295c60d",
-      "width": 845,
-      "height": 1200
-    },
-    "metadata": {
-      "isbn": "978-4-480-87918-9",
-      "format": "Ａ５判",
-      "published": "2024-03-11",
-      "pages": 208
-    }
-  },
   "isbn-9784480879219": {
     "title": "明けても暮れても食べて食べて",
     "author": "はらぺこめがね",
@@ -24645,6 +24618,146 @@
       "published": "2024-07-25",
       "pages": 196,
       "pages_source": "https://www.hanmoto.com/bd/isbn/9784910387093"
+    }
+  },
+  "isbn-9784480427717": {
+    "title": "冠・婚・葬・祭",
+    "author": "中島京子 著",
+    "url": "https://www.chikumashobo.co.jp/product/9784480427717/",
+    "amazon": "https://www.amazon.co.jp/dp/4480427716",
+    "cover": {
+      "credit": "中島京子 著『冠・婚・葬・祭』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480427717.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480427717.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480427717/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-28",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途。",
+      "sha256": "042429cbc2c508c095dc9c2fe37686cbc70e301da06723dbe2493058e7fb5e46",
+      "width": 852,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "9784480427717",
+      "format": "ちくま文庫",
+      "published": "2010-09-08",
+      "pages": 256,
+      "pages_source": "https://www.chikumashobo.co.jp/product/9784480427717/"
+    }
+  },
+  "isbn-9784877233600": {
+    "title": "おしゃれなおばあさんになる本",
+    "author": "田村セツコ 著",
+    "url": "https://www.hanmoto.com/bd/isbn/9784877233600",
+    "amazon": "https://www.amazon.co.jp/dp/4877233601",
+    "cover": {
+      "credit": "田村セツコ 著『おしゃれなおばあさんになる本』（興陽館刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784877233600",
+      "file": "9784877233600.jpg",
+      "image": "https://cover.openbd.jp/9784877233600.jpg",
+      "publisher": "興陽館",
+      "source": "https://www.hanmoto.com/bd/isbn/9784877233600",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-28",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNで書影利用可・連絡不要を確認。無加工の原画像と書名・全著訳者・出版社の出典を本紹介に掲載。",
+      "sha256": "1ab9ca22caed48525a27c84dfc78943bbd5cea3d51848e9354ba0538c6a3cdd4",
+      "width": 200,
+      "height": 321
+    },
+    "metadata": {
+      "isbn": "9784877233600",
+      "format": "ミラクル新書",
+      "published": "2026-12-14",
+      "pages": 208,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784877233600"
+    }
+  },
+  "isbn-9784909394941": {
+    "title": "味つけはせんでええんです",
+    "author": "土井善晴 著",
+    "url": "https://www.hanmoto.com/bd/isbn/9784909394941",
+    "amazon": "https://www.amazon.co.jp/dp/490939494X",
+    "cover": {
+      "credit": "土井善晴 著『味つけはせんでええんです』（ミシマ社刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784909394941",
+      "file": "9784909394941.jpg",
+      "image": "https://cover.openbd.jp/9784909394941.jpg",
+      "publisher": "ミシマ社",
+      "source": "https://www.hanmoto.com/bd/isbn/9784909394941",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-28",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNで書影利用可・連絡不要を確認。無加工の原画像と書名・全著訳者・出版社の出典を本紹介に掲載。",
+      "sha256": "91d671cf08ce67afb5eee5fe5e83cd619b617c96311c7d208c830edbdaff3486",
+      "width": 200,
+      "height": 280
+    },
+    "metadata": {
+      "isbn": "9784909394941",
+      "format": "単行本",
+      "published": "2023-10-20",
+      "pages": 208,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784909394941"
+    }
+  },
+  "isbn-9784910053264": {
+    "title": "フツーに方丈記",
+    "author": "大原扁理 著・訳（鴨長明 原著）",
+    "url": "https://www.hanmoto.com/bd/isbn/9784910053264",
+    "amazon": "https://www.amazon.co.jp/dp/4910053263",
+    "cover": {
+      "credit": "大原扁理 著・訳（鴨長明 原著）『フツーに方丈記』（百万年書房刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784910053264",
+      "file": "9784910053264.jpg",
+      "image": "https://cover.openbd.jp/9784910053264.jpg",
+      "publisher": "百万年書房",
+      "source": "https://www.hanmoto.com/bd/isbn/9784910053264",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-28",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNで書影利用可・連絡不要を確認。無加工の原画像と書名・全著訳者・出版社の出典を本紹介に掲載。",
+      "sha256": "abb1b2a33d0d458e5b4bc85183e4eb82e380cb54efa0992dfcfd7bc5a781ceca",
+      "width": 200,
+      "height": 294
+    },
+    "metadata": {
+      "isbn": "9784910053264",
+      "format": "単行本",
+      "published": "2022-02-15",
+      "pages": 248,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784910053264"
+    }
+  },
+  "isbn-9784902800678": {
+    "title": "いま、台湾で隠居してます",
+    "author": "大原扁理 著",
+    "url": "https://www.hanmoto.com/bd/isbn/9784902800678",
+    "amazon": "https://www.amazon.co.jp/dp/4902800675",
+    "cover": {
+      "credit": "大原扁理 著『いま、台湾で隠居してます』（Ｋ＆Ｂパブリッシャーズ刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784902800678",
+      "file": "9784902800678.jpg",
+      "image": "https://cover.openbd.jp/9784902800678.jpg",
+      "publisher": "Ｋ＆Ｂパブリッシャーズ",
+      "source": "https://www.hanmoto.com/bd/isbn/9784902800678",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-28",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNで書影利用可・連絡不要を確認。無加工の原画像と書名・全著訳者・出版社の出典を本紹介に掲載。",
+      "sha256": "b5ecd08a0a22b1b93940dabb1eed048aa4976e509df6271f34802efcb1b71cb2",
+      "width": 200,
+      "height": 296
+    },
+    "metadata": {
+      "isbn": "9784902800678",
+      "format": "単行本",
+      "published": "2020-12-13",
+      "pages": 256,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784902800678"
     }
   }
 }
