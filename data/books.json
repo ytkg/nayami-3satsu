@@ -10778,33 +10778,6 @@
       "pages": 224
     }
   },
-  "isbn-9784480440396": {
-    "title": "一銭五厘たちの横丁",
-    "author": "児玉隆也／桑原甲子雄",
-    "url": "https://www.chikumashobo.co.jp/product/9784480440396/",
-    "amazon": "https://www.amazon.co.jp/dp/4480440399",
-    "cover": {
-      "credit": "児玉隆也／桑原甲子雄『一銭五厘たちの横丁』（筑摩書房刊）",
-      "evidence": "https://www.chikumashobo.co.jp/contact/",
-      "file": "9784480440396.jpg",
-      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480440396.jpg",
-      "publisher": "筑摩書房",
-      "source": "https://www.chikumashobo.co.jp/product/9784480440396/",
-      "review_status": "allowed-book-introduction",
-      "checked": "2026-12-25",
-      "rights_url": "https://www.chikumashobo.co.jp/contact/",
-      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途",
-      "sha256": "4e34864d9532815c399fa905f9da94fcc6928f19adb35fa196df0e0822e1a140",
-      "width": 852,
-      "height": 1200
-    },
-    "metadata": {
-      "isbn": "978-4-480-44039-6",
-      "format": "文庫判",
-      "published": "2025-06-10",
-      "pages": 288
-    }
-  },
   "isbn-9784480688941": {
     "title": "ソーシャルワーカーという仕事",
     "author": "宮本節子",
@@ -26131,6 +26104,258 @@
       "published": "2026-02-13",
       "pages": 230,
       "pages_source": "https://www.hanmoto.com/bd/isbn/9784001164343"
+    }
+  },
+  "isbn-9784480441270": {
+    "title": "孤独への道は愛で敷き詰められている",
+    "author": "西村亨 著",
+    "url": "https://www.chikumashobo.co.jp/product/9784480441270/",
+    "amazon": "https://www.amazon.co.jp/dp/4480441271",
+    "cover": {
+      "credit": "西村亨 著『孤独への道は愛で敷き詰められている』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480441270.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480441270.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480441270/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途。",
+      "sha256": "3b3bd6443047c79fed805e46b9948eb6df59a113d61a5e6c722806575f5eca2f",
+      "width": 852,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "9784480441270",
+      "format": "ちくま文庫",
+      "published": "2026-09-09",
+      "pages": 176,
+      "pages_source": "https://www.chikumashobo.co.jp/product/9784480441270/"
+    }
+  },
+  "isbn-9784101250526": {
+    "title": "眠れぬ真珠",
+    "author": "石田衣良",
+    "url": "https://www.shinchosha.co.jp/book/125052/",
+    "amazon": "https://www.amazon.co.jp/dp/4101250529",
+    "cover": {
+      "credit": "石田衣良『眠れぬ真珠』（新潮文庫刊）",
+      "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+      "file": "9784101250526.jpg",
+      "image": "https://www.shinchosha.co.jp/images_v2/book/cover/125052/125052_xl.jpg",
+      "publisher": "新潮社",
+      "source": "https://www.shinchosha.co.jp/book/125052/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.shinchosha.co.jp/help/ask.html",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・新潮文庫刊の出典を近接表示する本の紹介用途。",
+      "sha256": "a108eb4943cec676dcbf84e4b841cc2053ffaf4fc074b6a77fb964956fbc42e9",
+      "width": 351,
+      "height": 500
+    },
+    "metadata": {
+      "isbn": "9784101250526",
+      "format": "新潮文庫",
+      "published": "2008-11-27",
+      "pages": 368,
+      "pages_source": "https://www.shinchosha.co.jp/book/125052/"
+    }
+  },
+  "isbn-9784560072462": {
+    "title": "分解する",
+    "author": "リディア・デイヴィス 著・岸本佐知子 訳",
+    "url": "https://www.hanmoto.com/bd/isbn/9784560072462",
+    "amazon": "https://www.amazon.co.jp/dp/4560072469",
+    "cover": {
+      "credit": "リディア・デイヴィス 著・岸本佐知子 訳『分解する』（白水社刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784560072462",
+      "file": "9784560072462.jpg",
+      "image": "https://img.hanmoto.com/bd/img/9784560072462_600.jpg?lastupdated=2023-02-08T10%3A11%3A19%2B09%3A00",
+      "publisher": "白水社",
+      "source": "https://www.hanmoto.com/bd/isbn/9784560072462",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNで書影利用可・連絡不要を確認。無加工の原画像と書名・全著訳者・出版社の出典を本紹介に掲載。",
+      "sha256": "fb4cc85e764e755162df62ae4a80e216594de165566aa9a1ffe468067386305b",
+      "width": 600,
+      "height": 951
+    },
+    "metadata": {
+      "isbn": "9784560072462",
+      "format": "単行本（ソフトカバー）",
+      "published": "2023-01-31",
+      "pages": 212,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784560072462"
+    }
+  },
+  "isbn-9784106039539": {
+    "title": "社会が壊れるその前に メアリ・ダグラスの人類学",
+    "author": "磯野真穂 著",
+    "url": "https://www.shinchosha.co.jp/book/603953/",
+    "amazon": "https://www.amazon.co.jp/dp/4106039532",
+    "cover": {
+      "credit": "磯野真穂 著『社会が壊れるその前に メアリ・ダグラスの人類学』（新潮社刊）",
+      "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+      "file": "9784106039539.jpg",
+      "image": "https://www.shinchosha.co.jp/images_v2/book/cover/603953/603953_xl.jpg",
+      "publisher": "新潮社",
+      "source": "https://www.shinchosha.co.jp/book/603953/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.shinchosha.co.jp/help/ask.html",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・新潮文庫刊の出典を近接表示する本の紹介用途。",
+      "sha256": "d1aa1c02ef01c69768bedb685094740f1a41cab220fa7a65bbf98e177e568718",
+      "width": 402,
+      "height": 600
+    },
+    "metadata": {
+      "isbn": "9784106039539",
+      "format": "新潮選書",
+      "published": "2026-09-28",
+      "pages": 224,
+      "pages_source": "https://www.shinchosha.co.jp/book/603953/"
+    }
+  },
+  "isbn-9784326654147": {
+    "title": "マンゴーと手榴弾――生活史の理論",
+    "author": "岸政彦",
+    "url": "https://www.hanmoto.com/bd/isbn/9784326654147",
+    "amazon": "https://www.amazon.co.jp/dp/4326654147",
+    "cover": {
+      "credit": "岸政彦『マンゴーと手榴弾――生活史の理論』（勁草書房刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784326654147",
+      "file": "9784326654147.jpg",
+      "image": "https://img.hanmoto.com/bd/img/9784326654147_600.jpg?lastupdated=2018-10-27T10%3A08%3A08%2B09%3A00",
+      "publisher": "勁草書房",
+      "source": "https://www.hanmoto.com/bd/isbn/9784326654147",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNで書影利用可・連絡不要を確認。無加工の原画像と書名・全著訳者・出版社の出典を本紹介に掲載。",
+      "sha256": "f19e66602d976384b6509941da6c7443dabd6a7675c617e957781ba33a660223",
+      "width": 200,
+      "height": 295
+    },
+    "metadata": {
+      "isbn": "9784326654147",
+      "format": "単行本",
+      "published": "2018-10-30",
+      "pages": 352,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784326654147"
+    }
+  },
+  "isbn-9784101234243": {
+    "title": "歩道橋シネマ",
+    "author": "恩田陸",
+    "url": "https://www.shinchosha.co.jp/book/123424/",
+    "amazon": "https://www.amazon.co.jp/dp/4101234248",
+    "cover": {
+      "credit": "恩田陸『歩道橋シネマ』（新潮文庫刊）",
+      "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+      "file": "9784101234243.jpg",
+      "image": "https://www.shinchosha.co.jp/images_v2/book/cover/123424/123424_xl.jpg",
+      "publisher": "新潮社",
+      "source": "https://www.shinchosha.co.jp/book/123424/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.shinchosha.co.jp/help/ask.html",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・新潮文庫刊の出典を近接表示する本の紹介用途。",
+      "sha256": "f89d74ea0138bd6515871ff4ecd9526e08136cf9f2b8a4d2d7c408319bc462af",
+      "width": 422,
+      "height": 600
+    },
+    "metadata": {
+      "isbn": "9784101234243",
+      "format": "新潮文庫",
+      "published": "2022-01-28",
+      "pages": 400,
+      "pages_source": "https://www.shinchosha.co.jp/book/123424/"
+    }
+  },
+  "isbn-9784480436207": {
+    "title": "春原さんのリコーダー",
+    "author": "東直子 著",
+    "url": "https://www.chikumashobo.co.jp/product/9784480436207/",
+    "amazon": "https://www.amazon.co.jp/dp/4480436200",
+    "cover": {
+      "credit": "東直子 著『春原さんのリコーダー』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480436207.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480436207.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480436207/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途。",
+      "sha256": "aedcf06e7ddf78f56b22ff8768f10c53512fc7acadf35c255ec4635fea625274",
+      "width": 852,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "9784480436207",
+      "format": "ちくま文庫",
+      "published": "2019-10-09",
+      "pages": 224,
+      "pages_source": "https://www.chikumashobo.co.jp/product/9784480436207/"
+    }
+  },
+  "isbn-9784991501906": {
+    "title": "図書館詩集",
+    "author": "管啓次郎 著",
+    "url": "https://www.hanmoto.com/bd/isbn/9784991501906",
+    "amazon": "https://www.amazon.co.jp/dp/4991501903",
+    "cover": {
+      "credit": "管啓次郎 著『図書館詩集』（書肆リヴェルリ刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784991501906",
+      "file": "9784991501906.jpg",
+      "image": "https://img.hanmoto.com/bd/img/9784991501906_600.jpg?lastupdated=2026-11-24T15%3A58%3A50%2B09%3A00",
+      "publisher": "書肆リヴェルリ",
+      "source": "https://www.hanmoto.com/bd/isbn/9784991501906",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNで書影利用可・連絡不要を確認。無加工の原画像と書名・全著訳者・出版社の出典を本紹介に掲載。",
+      "sha256": "e25037572d4b5f6bea0186a716ca304251b5e91477611d0633753f6bedb27985",
+      "width": 600,
+      "height": 824
+    },
+    "metadata": {
+      "isbn": "9784991501906",
+      "format": "単行本",
+      "published": "2026-08-10",
+      "pages": 168,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784991501906"
+    }
+  },
+  "isbn-9784104363056": {
+    "title": "チェロ湖",
+    "author": "いしいしんじ",
+    "url": "https://www.shinchosha.co.jp/book/436305/",
+    "amazon": "https://www.amazon.co.jp/dp/4104363057",
+    "cover": {
+      "credit": "いしいしんじ『チェロ湖』（新潮社刊）",
+      "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+      "file": "9784104363056.jpg",
+      "image": "https://www.shinchosha.co.jp/images_v2/book/cover/436305/436305_xl.jpg",
+      "publisher": "新潮社",
+      "source": "https://www.shinchosha.co.jp/book/436305/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.shinchosha.co.jp/help/ask.html",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・新潮文庫刊の出典を近接表示する本の紹介用途。",
+      "sha256": "218c8e96568c5ce4e7cbf374d5eef3d9bd04773ea988678b23da608ba8d29df1",
+      "width": 411,
+      "height": 600
+    },
+    "metadata": {
+      "isbn": "9784104363056",
+      "format": "単行本",
+      "published": "2025-10-30",
+      "pages": 912,
+      "pages_source": "https://www.shinchosha.co.jp/book/436305/"
     }
   }
 }
