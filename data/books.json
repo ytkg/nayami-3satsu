@@ -24506,5 +24506,145 @@
       "pages": 672,
       "pages_source": "https://www.chikumashobo.co.jp/product/9784480437921/"
     }
+  },
+  "isbn-9784762833144": {
+    "title": "学習設計マニュアルVer.2 ─「おとな」になるためのインストラクショナルデザイン",
+    "author": "鈴木克明 編著・美馬のゆり 編著・市川尚 著・渡辺雄貴 著・室田真男 著・竹岡篤永 著・冨永敦子 著・高橋暁子 著・根本淳子 著",
+    "url": "https://www.hanmoto.com/bd/isbn/9784762833144",
+    "amazon": "https://www.amazon.co.jp/dp/4762833142",
+    "cover": {
+      "credit": "鈴木克明 編著・美馬のゆり 編著・市川尚 著・渡辺雄貴 著・室田真男 著・竹岡篤永 著・冨永敦子 著・高橋暁子 著・根本淳子 著『学習設計マニュアルVer.2 ─「おとな」になるためのインストラクショナルデザイン』（北大路書房刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784762833144",
+      "file": "9784762833144.jpg",
+      "image": "https://cover.openbd.jp/9784762833144.jpg",
+      "publisher": "北大路書房",
+      "source": "https://www.hanmoto.com/bd/isbn/9784762833144",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-28",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNで書影利用可・連絡不要を確認。無加工の原画像と書名・全著訳者・出版社の出典を本紹介に掲載。",
+      "sha256": "92cc55b13882aec85d56f19efc3b5d1f6c368c901a90465b519b2391e7d2433a",
+      "width": 200,
+      "height": 288
+    },
+    "metadata": {
+      "isbn": "9784762833144",
+      "format": "単行本",
+      "published": "2026-02-20",
+      "pages": 256,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784762833144"
+    }
+  },
+  "isbn-9784101354156": {
+    "title": "シズコさん",
+    "author": "佐野洋子",
+    "url": "https://www.shinchosha.co.jp/book/135415/",
+    "amazon": "https://www.amazon.co.jp/dp/4101354154",
+    "cover": {
+      "credit": "佐野洋子『シズコさん』（新潮文庫刊）",
+      "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+      "file": "9784101354156.jpg",
+      "image": "https://www.shinchosha.co.jp/images_v2/book/cover/135415/135415_xl.jpg",
+      "publisher": "新潮社",
+      "source": "https://www.shinchosha.co.jp/book/135415/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-28",
+      "rights_url": "https://www.shinchosha.co.jp/help/ask.html",
+      "conditions": "新潮社公式の本紹介利用条件に従い、公式書影を無加工のまま、書名・全著訳者名・新潮文庫刊の出典とともに表示。",
+      "sha256": "e9bf966189a3318bb2682552ce7d47336473bade5185b112e812d19fcfa18863",
+      "width": 351,
+      "height": 500
+    },
+    "metadata": {
+      "isbn": "9784101354156",
+      "format": "新潮文庫",
+      "published": "2010-09-29",
+      "pages": 256,
+      "pages_source": "https://www.shinchosha.co.jp/book/135415/"
+    }
+  },
+  "isbn-9784480031532": {
+    "title": "私はそうは思わない",
+    "author": "佐野洋子",
+    "url": "https://www.chikumashobo.co.jp/product/9784480031532/",
+    "amazon": "https://www.amazon.co.jp/dp/4480031537",
+    "cover": {
+      "credit": "佐野洋子『私はそうは思わない』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480031532.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480031532.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480031532/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-28",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途。",
+      "sha256": "eae69af10dd9d4049dc049607097fbb585fde9b1471a3fde13b8aaf634bbf765",
+      "width": 852,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "9784480031532",
+      "format": "ちくま文庫",
+      "published": "1996-02-22",
+      "pages": 304,
+      "pages_source": "https://www.chikumashobo.co.jp/product/9784480031532/"
+    }
+  },
+  "isbn-9784766001822": {
+    "title": "気ぬけごはん",
+    "author": "高山なおみ",
+    "url": "https://www.kurashi-no-techo.co.jp/books/b_1158.html",
+    "amazon": "https://www.amazon.co.jp/dp/4766001826",
+    "cover": {
+      "credit": "高山なおみ『気ぬけごはん』（暮しの手帖社刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784766001822",
+      "file": "9784766001822.jpg",
+      "image": "https://img.hanmoto.com/bd/img/9784766001822_600.jpg?lastupdated=2016-09-11T22%3A30%3A59%2B09%3A00",
+      "publisher": "暮しの手帖社",
+      "source": "https://www.hanmoto.com/bd/isbn/9784766001822",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-28",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNで書影利用可・連絡不要を確認。無加工の原画像と書名・全著訳者・出版社の出典を本紹介に掲載。",
+      "sha256": "ba8ea641ef1128d5f040b43bd2914723046c1325959144b52a748ae90a0227be",
+      "width": 344,
+      "height": 500
+    },
+    "metadata": {
+      "isbn": "9784766001822",
+      "format": "単行本",
+      "published": "2013-11",
+      "pages": 176,
+      "pages_source": "https://www.kurashi-no-techo.co.jp/books/b_1158.html"
+    }
+  },
+  "isbn-9784910387093": {
+    "title": "毎日のことこと",
+    "author": "高山なおみ",
+    "url": "https://www.hanmoto.com/bd/isbn/9784910387093",
+    "amazon": "https://www.amazon.co.jp/dp/4910387099",
+    "cover": {
+      "credit": "高山なおみ『毎日のことこと』（信陽堂刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784910387093",
+      "file": "9784910387093.jpg",
+      "image": "https://cover.openbd.jp/9784910387093.jpg",
+      "publisher": "信陽堂",
+      "source": "https://www.hanmoto.com/bd/isbn/9784910387093",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-28",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNで書影利用可・連絡不要を確認。無加工の原画像と書名・全著訳者・出版社の出典を本紹介に掲載。",
+      "sha256": "58abcf4f30010f36bc561c381efb240cfb37854fa2387c06980232c3d74cf63d",
+      "width": 200,
+      "height": 299
+    },
+    "metadata": {
+      "isbn": "9784910387093",
+      "format": "単行本",
+      "published": "2024-07-25",
+      "pages": 196,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784910387093"
+    }
   }
 }
