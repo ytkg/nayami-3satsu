@@ -966,33 +966,6 @@
       "pages": 208
     }
   },
-  "d-garden": {
-    "title": "ベランダ園芸で考えたこと",
-    "author": "山崎ナオコーラ",
-    "url": "https://www.chikumashobo.co.jp/product/9784480435941/",
-    "amazon": "https://www.amazon.co.jp/dp/4480435948",
-    "cover": {
-      "credit": "山崎ナオコーラ『ベランダ園芸で考えたこと』（筑摩書房）",
-      "evidence": "https://www.chikumashobo.co.jp/contact/",
-      "file": "9784480435941.jpg",
-      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480435941.jpg",
-      "publisher": "筑摩書房",
-      "source": "https://www.chikumashobo.co.jp/product/9784480435941/",
-      "review_status": "allowed-book-introduction",
-      "checked": "2026-12-24",
-      "rights_url": "https://www.chikumashobo.co.jp/contact/",
-      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途",
-      "sha256": "a4c80f8e6b38f936dfbfe4a8ca47c61e86dd223daf26c3e448eb6502c974256b",
-      "width": 852,
-      "height": 1200
-    },
-    "metadata": {
-      "isbn": "978-4-480-43594-1",
-      "format": "ちくま文庫",
-      "published": "2019-05-09",
-      "pages": 240
-    }
-  },
   "uc-cat-morishita": {
     "title": "猫といっしょにいるだけで",
     "author": "森下典子",
@@ -4162,62 +4135,6 @@
       "width": 406,
       "height": 600
     }
-  },
-  "excursion": {
-    "title": "遊覧日記",
-    "author": "武田百合子",
-    "url": "https://www.chikumashobo.co.jp/product/9784480026842/",
-    "amazon": "https://www.amazon.co.jp/dp/4480026843",
-    "metadata": {
-      "isbn": "978-4-480-02684-2",
-      "format": "ちくま文庫",
-      "published": "1993-01-21",
-      "pages": 192
-    },
-    "cover": {
-      "credit": "武田百合子",
-      "evidence": "https://www.chikumashobo.co.jp/contact/",
-      "file": "9784480026842.jpg",
-      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480026842.jpg",
-      "publisher": "筑摩書房",
-      "source": "https://www.chikumashobo.co.jp/product/9784480026842/",
-      "review_status": "allowed-book-introduction",
-      "checked": "2026-12-24",
-      "rights_url": "https://www.chikumashobo.co.jp/contact/",
-      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途",
-      "sha256": "99e4cba413d64232a034061898c296c470ce745fe54bb7fd7ac20ba7c3dd23f1",
-      "width": 848,
-      "height": 1200
-    }
-  },
-  "e9784781617398": {
-    "title": "贈る飾る 私の切り紙",
-    "author": "矢口加奈子 著",
-    "url": "https://www.eastpress.co.jp/goods/detail/9784781617398",
-    "cover": {
-      "credit": "矢口加奈子 著『贈る飾る 私の切り紙』（イースト・プレス刊）",
-      "publisher": "イースト・プレス",
-      "file": "9784781617398.jpg",
-      "image": "https://www.eastpress.co.jp:443/img/cover_image_l/9784781617398.jpg",
-      "source": "https://www.eastpress.co.jp/goods/detail/9784781617398",
-      "evidence": "https://www.eastpress.co.jp/copyrights",
-      "rights_url": "https://www.eastpress.co.jp/copyrights",
-      "review_status": "allowed-book-introduction",
-      "checked": "2026-12-24",
-      "conditions": "本紹介に伴う公式書影の掲載。書名・著者名・出版社名を明記、加工しない。",
-      "sha256": "1e4541475a60e60f9008e9aa26b1fd9f0fda12a04f78bd5c93a16ffe0e513554",
-      "width": 800,
-      "height": 1130
-    },
-    "metadata": {
-      "isbn": "9784781617398",
-      "format": "B5判",
-      "published": "2019-01-15",
-      "source": "https://www.eastpress.co.jp/goods/detail/9784781617398",
-      "pages": 80,
-      "price_yen": 1540
-    },
-    "amazon": "https://www.amazon.co.jp/dp/4781617395"
   },
   "s9784791628926": {
     "title": "新版 電話応対＆敬語・話し方のビジネスマナー",
@@ -25626,6 +25543,342 @@
       "published": "2019-10-07",
       "pages": 224,
       "pages_source": "https://www.chikumashobo.co.jp/product/9784480683618/"
+    }
+  },
+  "isbn-9784101215273": {
+    "title": "いつも彼らはどこかに",
+    "author": "小川洋子",
+    "url": "https://www.shinchosha.co.jp/book/121527/",
+    "amazon": "https://www.amazon.co.jp/dp/4101215278",
+    "cover": {
+      "credit": "小川洋子『いつも彼らはどこかに』（新潮文庫刊）",
+      "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+      "file": "9784101215273.jpg",
+      "image": "https://www.shinchosha.co.jp/images_v2/book/cover/121527/121527_xl.jpg",
+      "publisher": "新潮社",
+      "source": "https://www.shinchosha.co.jp/book/121527/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-28",
+      "rights_url": "https://www.shinchosha.co.jp/help/ask.html",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・新潮文庫刊の出典を近接表示する本の紹介用途。",
+      "sha256": "c28d6e438a02eb0690559c57e4c6752f15f9eb93eb74e4f5ba45393779c7d7b7",
+      "width": 351,
+      "height": 500
+    },
+    "metadata": {
+      "isbn": "9784101215273",
+      "format": "新潮文庫",
+      "published": "2015-12-24",
+      "pages": 256,
+      "pages_source": "https://www.shinchosha.co.jp/book/121527/"
+    }
+  },
+  "isbn-9784101003535": {
+    "title": "夢に迷ってタクシーを呼んだ",
+    "author": "燃え殻",
+    "url": "https://www.shinchosha.co.jp/book/100353/",
+    "amazon": "https://www.amazon.co.jp/dp/410100353X",
+    "cover": {
+      "credit": "燃え殻『夢に迷ってタクシーを呼んだ』（新潮文庫刊）",
+      "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+      "file": "9784101003535.jpg",
+      "image": "https://www.shinchosha.co.jp/images_v2/book/cover/100353/100353_xl.jpg",
+      "publisher": "新潮社",
+      "source": "https://www.shinchosha.co.jp/book/100353/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-28",
+      "rights_url": "https://www.shinchosha.co.jp/help/ask.html",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・新潮文庫刊の出典を近接表示する本の紹介用途。",
+      "sha256": "7e63fe03a8f6da565cd54d02bd9b9347eb9e2176c2166f56ce321c00cdfccdac",
+      "width": 422,
+      "height": 600
+    },
+    "metadata": {
+      "isbn": "9784101003535",
+      "format": "新潮文庫",
+      "published": "2024-01-29",
+      "pages": 224,
+      "pages_source": "https://www.shinchosha.co.jp/book/100353/"
+    }
+  },
+  "isbn-9784480428295": {
+    "title": "とりつくしま",
+    "author": "東直子 著",
+    "url": "https://www.chikumashobo.co.jp/product/9784480428295/",
+    "amazon": "https://www.amazon.co.jp/dp/4480428291",
+    "cover": {
+      "credit": "東直子 著『とりつくしま』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480428295.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480428295.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480428295/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-28",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途。",
+      "sha256": "79929cd262ce2eb42117290e81ed3b65c9ce7c4302f19ba0813fad71a2ac1b95",
+      "width": 851,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "9784480428295",
+      "format": "ちくま文庫",
+      "published": "2011-05-10",
+      "pages": 224,
+      "pages_source": "https://www.chikumashobo.co.jp/product/9784480428295/"
+    }
+  },
+  "isbn-9784750517476": {
+    "title": "ひこうき雲",
+    "author": "キム・エラン 著・古川綾子 訳",
+    "url": "https://www.hanmoto.com/bd/isbn/9784750517476",
+    "amazon": "https://www.amazon.co.jp/dp/475051747X",
+    "cover": {
+      "credit": "キム・エラン 著・古川綾子 訳『ひこうき雲』（亜紀書房刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784750517476",
+      "file": "9784750517476.jpg",
+      "image": "https://img.hanmoto.com/bd/img/9784750517476_600.jpg?lastupdated=2023-10-25T09%3A49%3A38%2B09%3A00",
+      "publisher": "亜紀書房",
+      "source": "https://www.hanmoto.com/bd/isbn/9784750517476",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-28",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNで書影利用可・連絡不要を確認。無加工の原画像と書名・全著訳者・出版社の出典を本紹介に掲載。",
+      "sha256": "c35f04a584d1b83225a58e1beaaa3dfd488f981581b472e2cba9741b9629c2f1",
+      "width": 600,
+      "height": 876
+    },
+    "metadata": {
+      "isbn": "9784750517476",
+      "format": "単行本",
+      "published": "2022-07-16",
+      "pages": 320,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784750517476"
+    }
+  },
+  "isbn-9784101315133": {
+    "title": "春のオルガン",
+    "author": "湯本香樹実 著",
+    "url": "https://www.shinchosha.co.jp/book/131513/",
+    "amazon": "https://www.amazon.co.jp/dp/4101315132",
+    "cover": {
+      "credit": "湯本香樹実 著『春のオルガン』（新潮社刊）",
+      "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+      "file": "9784101315133.jpg",
+      "image": "https://www.shinchosha.co.jp/images_v2/book/cover/131513/131513_xl.jpg",
+      "publisher": "新潮社",
+      "source": "https://www.shinchosha.co.jp/book/131513/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-28",
+      "rights_url": "https://www.shinchosha.co.jp/help/ask.html",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・新潮文庫刊の出典を近接表示する本の紹介用途。",
+      "sha256": "431d01c83498f1b9f38f44105f9a7864cd99a1dd311c767840d8d1f200cfd21e",
+      "width": 351,
+      "height": 500
+    },
+    "metadata": {
+      "isbn": "9784101315133",
+      "format": "新潮文庫",
+      "published": "2008-06-30",
+      "pages": 240,
+      "pages_source": "https://www.shinchosha.co.jp/book/131513/"
+    }
+  },
+  "isbn-9784751529515": {
+    "title": "ねえさんといもうと",
+    "author": "シャーロット・ゾロトウ 著・酒井駒子 絵・訳",
+    "url": "https://www.hanmoto.com/bd/isbn/9784751529515",
+    "amazon": "https://www.amazon.co.jp/dp/475152951X",
+    "cover": {
+      "credit": "シャーロット・ゾロトウ 著・酒井駒子 絵・訳『ねえさんといもうと』（あすなろ書房刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784751529515",
+      "file": "9784751529515.jpg",
+      "image": "https://cover.openbd.jp/9784751529515.jpg",
+      "publisher": "あすなろ書房",
+      "source": "https://www.hanmoto.com/bd/isbn/9784751529515",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-28",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNで書影利用可・連絡不要を確認。無加工の原画像と書名・全著訳者・出版社の出典を本紹介に掲載。",
+      "sha256": "100c788e1cb7f63f5990481d52e09637509962310fa09b0f32f0b37d2bd639c5",
+      "width": 200,
+      "height": 236
+    },
+    "metadata": {
+      "isbn": "9784751529515",
+      "format": "絵本",
+      "published": "2019-04-08",
+      "pages": 32,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784751529515"
+    }
+  },
+  "isbn-9784101250519": {
+    "title": "4TEEN",
+    "author": "石田衣良",
+    "url": "https://www.shinchosha.co.jp/book/125051/",
+    "amazon": "https://www.amazon.co.jp/dp/4101250510",
+    "cover": {
+      "credit": "石田衣良『4TEEN』（新潮文庫刊）",
+      "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+      "file": "9784101250519.jpg",
+      "image": "https://www.shinchosha.co.jp/images_v2/book/cover/125051/125051_xl.jpg",
+      "publisher": "新潮社",
+      "source": "https://www.shinchosha.co.jp/book/125051/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-28",
+      "rights_url": "https://www.shinchosha.co.jp/help/ask.html",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・新潮文庫刊の出典を近接表示する本の紹介用途。",
+      "sha256": "75b954af0a884ac18ffb9b3a449cf2642320c2bb2fafd7fc7f355e368ed52bbf",
+      "width": 422,
+      "height": 600
+    },
+    "metadata": {
+      "isbn": "9784101250519",
+      "format": "新潮文庫",
+      "published": "2005-11-27",
+      "pages": 336,
+      "pages_source": "https://www.shinchosha.co.jp/book/125051/"
+    }
+  },
+  "isbn-9784101266541": {
+    "title": "あのころなにしてた？",
+    "author": "綿矢りさ",
+    "url": "https://www.shinchosha.co.jp/book/126654/",
+    "amazon": "https://www.amazon.co.jp/dp/4101266549",
+    "cover": {
+      "credit": "綿矢りさ『あのころなにしてた？』（新潮文庫刊）",
+      "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+      "file": "9784101266541.jpg",
+      "image": "https://www.shinchosha.co.jp/images_v2/book/cover/126654/126654_xl.jpg",
+      "publisher": "新潮社",
+      "source": "https://www.shinchosha.co.jp/book/126654/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-28",
+      "rights_url": "https://www.shinchosha.co.jp/help/ask.html",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・新潮文庫刊の出典を近接表示する本の紹介用途。",
+      "sha256": "7426321a835cdff3a031679410f6585d5d5102e4117d0d7b6f9f58ea8d4e4722",
+      "width": 422,
+      "height": 600
+    },
+    "metadata": {
+      "isbn": "9784101266541",
+      "format": "新潮文庫",
+      "published": "2024-08-28",
+      "pages": 176,
+      "pages_source": "https://www.shinchosha.co.jp/book/126654/"
+    }
+  },
+  "isbn-9784101318202": {
+    "title": "きみのためのバラ",
+    "author": "池澤夏樹 著",
+    "url": "https://www.shinchosha.co.jp/book/131820/",
+    "amazon": "https://www.amazon.co.jp/dp/4101318204",
+    "cover": {
+      "credit": "池澤夏樹 著『きみのためのバラ』（新潮社刊）",
+      "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+      "file": "9784101318202.jpg",
+      "image": "https://www.shinchosha.co.jp/images_v2/book/cover/131820/131820_xl.jpg",
+      "publisher": "新潮社",
+      "source": "https://www.shinchosha.co.jp/book/131820/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-28",
+      "rights_url": "https://www.shinchosha.co.jp/help/ask.html",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・新潮文庫刊の出典を近接表示する本の紹介用途。",
+      "sha256": "335f8e52a0a5106c563a87fbcdae410a15450f6c67c9d24515776f27b8203b53",
+      "width": 351,
+      "height": 500
+    },
+    "metadata": {
+      "isbn": "9784101318202",
+      "format": "新潮文庫",
+      "published": "2010-08-30",
+      "pages": 256,
+      "pages_source": "https://www.shinchosha.co.jp/book/131820/"
+    }
+  },
+  "isbn-9784865280241": {
+    "title": "水中で口笛",
+    "author": "工藤玲音（くどうれいん） 著",
+    "url": "https://www.hanmoto.com/bd/isbn/9784865280241",
+    "amazon": "https://www.amazon.co.jp/dp/4865280243",
+    "cover": {
+      "credit": "工藤玲音（くどうれいん） 著『水中で口笛』（左右社刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784865280241",
+      "file": "9784865280241.jpg",
+      "image": "https://cover.openbd.jp/9784865280241.jpg",
+      "publisher": "左右社",
+      "source": "https://www.hanmoto.com/bd/isbn/9784865280241",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-28",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNで書影利用可・連絡不要を確認。無加工の原画像と書名・全著訳者・出版社の出典を本紹介に掲載。",
+      "sha256": "745d686b9735b0181048a7d686ca2ce5562aa755e44d4a14e47f2a85b5edaaff",
+      "width": 200,
+      "height": 294
+    },
+    "metadata": {
+      "isbn": "9784865280241",
+      "format": "単行本",
+      "published": "2021-04-12",
+      "pages": 208,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784865280241"
+    }
+  },
+  "isbn-9784560092866": {
+    "title": "わからない",
+    "author": "岸本佐知子",
+    "url": "https://www.hanmoto.com/bd/isbn/9784560092866",
+    "amazon": "https://www.amazon.co.jp/dp/4560092869",
+    "cover": {
+      "credit": "岸本佐知子『わからない』（白水社刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784560092866",
+      "file": "9784560092866.jpg",
+      "image": "https://img.hanmoto.com/bd/img/9784560092866_600.jpg?lastupdated=2024-05-17T10%3A08%3A20%2B09%3A00",
+      "publisher": "白水社",
+      "source": "https://www.hanmoto.com/bd/isbn/9784560092866",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-28",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNで書影利用可・連絡不要を確認。無加工の原画像と書名・全著訳者・出版社の出典を本紹介に掲載。",
+      "sha256": "57dd64a93011affc6360832814257f9e54681aa67e8f8193cd9f3710ee466e43",
+      "width": 600,
+      "height": 868
+    },
+    "metadata": {
+      "isbn": "9784560092866",
+      "format": "単行本（ソフトカバー）",
+      "published": "2024-05-24",
+      "pages": 384,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784560092866"
+    }
+  },
+  "isbn-9784867320167": {
+    "title": "オールアラウンドユー",
+    "author": "木下龍也",
+    "url": "https://www.hanmoto.com/bd/isbn/9784867320167",
+    "amazon": "https://www.amazon.co.jp/dp/4867320161",
+    "cover": {
+      "credit": "木下龍也『オールアラウンドユー』（ナナロク社刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784867320167",
+      "file": "9784867320167.jpg",
+      "image": "https://img.hanmoto.com/bd/img/9784867320167_600.jpg?lastupdated=2024-07-19T13%3A45%3A33%2B09%3A00",
+      "publisher": "ナナロク社",
+      "source": "https://www.hanmoto.com/bd/isbn/9784867320167",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-28",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNで書影利用可・連絡不要を確認。無加工の原画像と書名・全著訳者・出版社の出典を本紹介に掲載。",
+      "sha256": "d04ffc75c20d885b7eeefd68f61e55875d44d9fb450ff8dcf1705a24f0d3f5cb",
+      "width": 600,
+      "height": 951
+    },
+    "metadata": {
+      "isbn": "9784867320167",
+      "format": "単行本",
+      "published": "2022-10-07",
+      "pages": 144,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784867320167"
     }
   }
 }
