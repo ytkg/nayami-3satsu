@@ -6917,33 +6917,6 @@
       "pages": 212
     }
   },
-  "isbn-9784480427946": {
-    "title": "空気の教育",
-    "author": "外山滋比古",
-    "url": "https://www.chikumashobo.co.jp/product/9784480427946/",
-    "amazon": "https://www.amazon.co.jp/dp/4480427945",
-    "cover": {
-      "credit": "外山滋比古『空気の教育』（筑摩書房刊）",
-      "evidence": "https://www.chikumashobo.co.jp/contact/",
-      "file": "9784480427946.jpg",
-      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480427946.jpg",
-      "publisher": "筑摩書房",
-      "source": "https://www.chikumashobo.co.jp/product/9784480427946/",
-      "review_status": "allowed-book-introduction",
-      "checked": "2026-12-24",
-      "rights_url": "https://www.chikumashobo.co.jp/contact/",
-      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途",
-      "sha256": "855727cec2b1e2b1a6bd621290258d414688d97fd6f3305eaf1299aae7dea826",
-      "width": 851,
-      "height": 1200
-    },
-    "metadata": {
-      "isbn": "978-4-480-42794-6",
-      "format": "文庫判",
-      "published": "2011-01-06",
-      "pages": 224
-    }
-  },
   "isbn-9784480072382": {
     "title": "夫婦幻想 ——子あり、子なし、子の成長後",
     "author": "奥田祥子",
@@ -26665,6 +26638,174 @@
       "published": "2013-08-08",
       "pages": 464,
       "pages_source": "https://www.hanmoto.com/bd/isbn/9784799801192"
+    }
+  },
+  "isbn-9784004201793": {
+    "title": "子どもとことば",
+    "author": "岡本夏木 著",
+    "url": "https://www.hanmoto.com/bd/isbn/9784004201793",
+    "amazon": "https://www.amazon.co.jp/dp/4004201799",
+    "cover": {
+      "credit": "岡本夏木 著『子どもとことば』（岩波書店刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784004201793",
+      "file": "9784004201793.jpg",
+      "image": "https://img.hanmoto.com/bd/img/9784004201793_600.jpg?lastupdated=2026-02-03T11%3A21%3A44%2B09%3A00",
+      "publisher": "岩波書店",
+      "source": "https://www.hanmoto.com/bd/isbn/9784004201793",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNで書影利用可・連絡不要を確認。無加工の原画像と書名・全著訳者・出版社の出典を本紹介に掲載。",
+      "sha256": "11ab6da31a863ce76869cb067d7772f91f0d21c73ae1876e72aeafe65ee4c2c5",
+      "width": 321,
+      "height": 519
+    },
+    "metadata": {
+      "isbn": "9784004201793",
+      "format": "新書",
+      "published": "1982-01-20",
+      "pages": 224,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784004201793"
+    }
+  },
+  "isbn-9784251011015": {
+    "title": "きみ、なにがすき？",
+    "author": "はせがわさとみ 著",
+    "url": "https://www.hanmoto.com/bd/isbn/9784251011015",
+    "amazon": "https://www.amazon.co.jp/dp/4251011015",
+    "cover": {
+      "credit": "はせがわさとみ 著『きみ、なにがすき？』（あかね書房刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784251011015",
+      "file": "9784251011015.jpg",
+      "image": "https://img.hanmoto.com/bd/img/9784251011015_600.jpg?lastupdated=2017-10-23T16%3A26%3A49%2B09%3A00",
+      "publisher": "あかね書房",
+      "source": "https://www.hanmoto.com/bd/isbn/9784251011015",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNで書影利用可・連絡不要を確認。無加工の原画像と書名・全著訳者・出版社の出典を本紹介に掲載。",
+      "sha256": "c41774a6641c913a3c9256cf5981785f446fbb9b8441a56f283e330a3758b0e8",
+      "width": 600,
+      "height": 741
+    },
+    "metadata": {
+      "isbn": "9784251011015",
+      "format": "単行本",
+      "published": "2017-10-20",
+      "pages": 63,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784251011015"
+    }
+  },
+  "isbn-9784788511903": {
+    "title": "ねむり学入門 よく眠り、よく生きるための16章",
+    "author": "神山潤 著",
+    "url": "https://www.hanmoto.com/bd/isbn/9784788511903",
+    "amazon": "https://www.amazon.co.jp/dp/4788511908",
+    "cover": {
+      "credit": "神山潤 著『ねむり学入門 よく眠り、よく生きるための16章』（新曜社刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784788511903",
+      "file": "9784788511903.jpg",
+      "image": "https://cover.openbd.jp/9784788511903.jpg",
+      "publisher": "新曜社",
+      "source": "https://www.hanmoto.com/bd/isbn/9784788511903",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNで書影利用可・連絡不要を確認。無加工の原画像と書名・全著訳者・出版社の出典を本紹介に掲載。",
+      "sha256": "4d637a08d3e00336dade4326ed68a78e31caab30e3f70d8ede1cf0adb5744d35",
+      "width": 165,
+      "height": 250
+    },
+    "metadata": {
+      "isbn": "9784788511903",
+      "format": "単行本",
+      "published": "2010-04-12",
+      "pages": 216,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784788511903"
+    }
+  },
+  "isbn-9784811808246": {
+    "title": "こどもキッチン、はじまります。 2歳からのとっておき台所しごと",
+    "author": "石井由紀子 著・はまさきはるこ 絵",
+    "url": "https://www.hanmoto.com/bd/isbn/9784811808246",
+    "amazon": "https://www.amazon.co.jp/dp/481180824X",
+    "cover": {
+      "credit": "石井由紀子 著・はまさきはるこ 絵『こどもキッチン、はじまります。 2歳からのとっておき台所しごと』（太郎次郎社エディタス刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784811808246",
+      "file": "9784811808246.jpg",
+      "image": "https://cover.openbd.jp/9784811808246.jpg",
+      "publisher": "太郎次郎社エディタス",
+      "source": "https://www.hanmoto.com/bd/isbn/9784811808246",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNで書影利用可・連絡不要を確認。無加工の原画像と書名・全著訳者・出版社の出典を本紹介に掲載。",
+      "sha256": "8f0f302563b16b68d9cccbff4558ac41a8e32539ffbba9cf90944e88c74689d0",
+      "width": 200,
+      "height": 283
+    },
+    "metadata": {
+      "isbn": "9784811808246",
+      "format": "単行本",
+      "published": "2017-09-13",
+      "pages": 96,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784811808246"
+    }
+  },
+  "isbn-9784871773706": {
+    "title": "自立と犠牲 ワンオペ女性のライフストーリー",
+    "author": "梶原公子 著",
+    "url": "https://www.hanmoto.com/bd/isbn/9784871773706",
+    "amazon": "https://www.amazon.co.jp/dp/4871773701",
+    "cover": {
+      "credit": "梶原公子 著『自立と犠牲 ワンオペ女性のライフストーリー』（あっぷる出版社刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784871773706",
+      "file": "9784871773706.jpg",
+      "image": "https://cover.openbd.jp/9784871773706.jpg",
+      "publisher": "あっぷる出版社",
+      "source": "https://www.hanmoto.com/bd/isbn/9784871773706",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNで書影利用可・連絡不要を確認。無加工の原画像と書名・全著訳者・出版社の出典を本紹介に掲載。",
+      "sha256": "888a3b6e169b5038dc184c21da7531e90fa598b7f3f67afbf9edf31974446b63",
+      "width": 200,
+      "height": 301
+    },
+    "metadata": {
+      "isbn": "9784871773706",
+      "format": "単行本",
+      "published": "2025-01-27",
+      "pages": 192,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784871773706"
+    }
+  },
+  "isbn-9784794973269": {
+    "title": "ママにはならないことにしました 韓国で生きる子なし女性たちの悩みと幸せ",
+    "author": "チェ・ジウン 著・オ・ヨンア 訳",
+    "url": "https://www.hanmoto.com/bd/isbn/9784794973269",
+    "amazon": "https://www.amazon.co.jp/dp/4794973268",
+    "cover": {
+      "credit": "チェ・ジウン 著・オ・ヨンア 訳『ママにはならないことにしました 韓国で生きる子なし女性たちの悩みと幸せ』（晶文社刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784794973269",
+      "file": "9784794973269.jpg",
+      "image": "https://cover.openbd.jp/9784794973269.jpg",
+      "publisher": "晶文社",
+      "source": "https://www.hanmoto.com/bd/isbn/9784794973269",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNで書影利用可・連絡不要を確認。無加工の原画像と書名・全著訳者・出版社の出典を本紹介に掲載。",
+      "sha256": "42d41ec266b8348996c94c22a024e58004c83829f9d03689a58890accbd1fc6e",
+      "width": 200,
+      "height": 291
+    },
+    "metadata": {
+      "isbn": "9784794973269",
+      "format": "単行本",
+      "published": "2022-08-29",
+      "pages": 298,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784794973269"
     }
   }
 }
