@@ -6933,5 +6933,125 @@
       "ud-less-life",
       "e9784781615240"
     ]
+  },
+  "n056-01|understand": {
+    "before": [
+      "ud-decision",
+      "ud-reflection",
+      "pd-spin"
+    ],
+    "changes": [
+      {
+        "replaced": "ud-reflection",
+        "selected": "isbn-9784003279212",
+        "source": "https://www.hanmoto.com/bd/isbn/9784003279212",
+        "reason": "過去の分岐点を思い返して選ばなかった人生を想像するなら、可能性が分岐する物語を読んで、実際に歩んだ道と頭の中の別の道を見つめ直したい。"
+      }
+    ],
+    "reviewed": "2026-12-28",
+    "after": [
+      "ud-decision",
+      "isbn-9784003279212",
+      "pd-spin"
+    ]
+  },
+  "n098-07|understand": {
+    "before": [
+      "s9784791623402",
+      "s9784791631278",
+      "ud-decidable"
+    ],
+    "changes": [
+      {
+        "replaced": "s9784791631278",
+        "selected": "isbn-9784788516182",
+        "source": "https://www.hanmoto.com/bd/isbn/9784788516182",
+        "reason": "日用品を選ぶだけでも疲れるとき、選択肢の並べ方や初期設定が判断に影響することを知り、すべてを毎回比較しなくてよい状況を考えたい。"
+      }
+    ],
+    "reviewed": "2026-12-28",
+    "after": [
+      "s9784791623402",
+      "isbn-9784788516182",
+      "ud-decidable"
+    ]
+  },
+  "n049-09|understand": {
+    "before": [],
+    "changes": [
+      {
+        "selected": "isbn-9784817082817",
+        "source": "https://www.hanmoto.com/bd/isbn/9784817082817",
+        "reason": "悩みを書こうとすると次々に別の気持ちが浮かぶとき、最初から整理を完了させようとせず、浮かんだ言葉を残す方法を試したい。"
+      },
+      {
+        "selected": "isbn-9784622096931",
+        "source": "https://www.hanmoto.com/bd/isbn/9784622096931",
+        "reason": "文章にしても気持ちの矛盾が残るとき、カフカの日記にある断片的な自己への問いと日常の記録を読み、悩みが一つの答えに収まらないことを考えたい。"
+      },
+      {
+        "selected": "isbn-9784794980236",
+        "source": "https://www.hanmoto.com/bd/isbn/9784794980236",
+        "reason": "書いた言葉をどう扱えばよいか迷うとき、日記の記録と編集を考える著者の視点から、書いたものを結論ではなく後で読み直せる記録として捉えたい。"
+      }
+    ],
+    "reviewed": "2026-12-28",
+    "after": [
+      "isbn-9784817082817",
+      "isbn-9784622096931",
+      "isbn-9784794980236"
+    ]
+  },
+  "n049-01|understand": {
+    "before": [],
+    "changes": [
+      {
+        "selected": "isbn-9784434135835",
+        "source": "https://www.hanmoto.com/bd/isbn/9784434135835",
+        "reason": "寝る前に昼間の会話の正しさを何度も考え直すとき、自分を裁くこととは別に心の平穏を保つ考え方を探したい。"
+      },
+      {
+        "selected": "e9784781621760",
+        "source": "https://www.eastpress.co.jp/goods/detail/9784781621760",
+        "reason": "その日の問題に明確な結論を出すまで休めないと感じるとき、答えに達しない時間を受け入れる視点を知りたい。"
+      },
+      {
+        "selected": "isbn-9784480843265",
+        "source": "https://www.chikumashobo.co.jp/product/9784480843265/",
+        "reason": "反省を止めようとするとかえって気持ちが落ち着かないとき、浮かんだ思考との距離の取り方をACTの説明から学びたい。"
+      }
+    ],
+    "reviewed": "2026-12-28",
+    "after": [
+      "isbn-9784434135835",
+      "e9784781621760",
+      "isbn-9784480843265"
+    ]
+  },
+  "n049-03|change": {
+    "before": [],
+    "changes": [
+      {
+        "selected": "isbn-9784866678375",
+        "source": "https://www.hanmoto.com/bd/isbn/9784866678375",
+        "reason": "可能性を調べても決められないとき、考えが詰まっている箇所が情報不足なのか、感情なのか、判断の意味づけなのかを整理したい。"
+      },
+      {
+        "selected": "isbn-9784788516182",
+        "source": "https://www.hanmoto.com/bd/isbn/9784788516182",
+        "reason": "選択肢が多すぎて手をつけられないとき、選択肢の提示方法や初期設定が判断を変える実例から、自分の意思決定環境を簡単にする工夫を考えたい。"
+      },
+      {
+        "selected": "e9784781626123",
+        "source": "https://www.eastpress.co.jp/goods/detail/9784781626123",
+        "reason": "もう少し考えてから動こうと繰り返しているとき、取り返しのつく小さな試行を始めて、その結果を次の判断材料にする方法を試したい。"
+      }
+    ],
+    "reviewed": "2026-12-28",
+    "after": [
+      "isbn-9784866678375",
+      "isbn-9784788516182",
+      "e9784781626123"
+    ]
   }
 }

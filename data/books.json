@@ -23106,5 +23106,145 @@
       "pages": 256,
       "pages_source": "https://www.hanmoto.com/bd/isbn/9784774407715"
     }
+  },
+  "isbn-9784434135835": {
+    "title": "考えすぎない",
+    "author": "本多時生 著",
+    "url": "https://www.hanmoto.com/bd/isbn/9784434135835",
+    "amazon": "https://www.amazon.co.jp/dp/443413583X",
+    "cover": {
+      "credit": "本多時生 著『考えすぎない』（アルファポリス刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784434135835",
+      "file": "9784434135835.jpg",
+      "image": "https://img.hanmoto.com/bd/img/9784434135835_600.jpg?lastupdated=2015-08-22T10%3A25%3A10%2B09%3A00",
+      "publisher": "アルファポリス",
+      "source": "https://www.hanmoto.com/bd/isbn/9784434135835",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-28",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNの書影利用可・連絡不要を確認。無加工の原画像と書名・著者・出版社の出典を本紹介に掲載。",
+      "sha256": "6ad096f03916fc292bfed7fc8eb05faebb6b24bacf2f7d91087f3b140802fc2d",
+      "width": 272,
+      "height": 400
+    },
+    "metadata": {
+      "isbn": "9784434135835",
+      "format": "単行本",
+      "published": "2009-09-17",
+      "pages": 240,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784434135835"
+    }
+  },
+  "isbn-9784817082817": {
+    "title": "ジャーナリングノートのつくりかた",
+    "author": "カフェとノート 著",
+    "url": "https://www.hanmoto.com/bd/isbn/9784817082817",
+    "amazon": "https://www.amazon.co.jp/dp/481708281X",
+    "cover": {
+      "credit": "カフェとノート 著『ジャーナリングノートのつくりかた』（日貿出版社刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784817082817",
+      "file": "9784817082817.jpg",
+      "image": "https://img.hanmoto.com/bd/img/9784817082817_600.jpg?lastupdated=2026-02-13T17%3A18%3A59%2B09%3A00",
+      "publisher": "日貿出版社",
+      "source": "https://www.hanmoto.com/bd/isbn/9784817082817",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-28",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNの書影利用可・連絡不要を確認。無加工の原画像と書名・著者・出版社の出典を本紹介に掲載。",
+      "sha256": "1e21d7f7222bf5c4421f3a7252dd3dac431c929c0e81f9c9ad6d89db79c10fe6",
+      "width": 600,
+      "height": 798
+    },
+    "metadata": {
+      "isbn": "9784817082817",
+      "format": "単行本",
+      "published": "2025-10-16",
+      "pages": 127,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784817082817"
+    }
+  },
+  "isbn-9784788516182": {
+    "title": "選択と誘導の認知科学",
+    "author": "日本認知科学会 監修・山田歩 著・内村直之 ファシリテータ・植田一博 アドバイザー",
+    "url": "https://www.hanmoto.com/bd/isbn/9784788516182",
+    "amazon": "https://www.amazon.co.jp/dp/4788516187",
+    "cover": {
+      "credit": "日本認知科学会 監修・山田歩 著・内村直之 ファシリテータ・植田一博 アドバイザー『選択と誘導の認知科学』（新曜社刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784788516182",
+      "file": "9784788516182.jpg",
+      "image": "https://img.hanmoto.com/bd/img/9784788516182_600.jpg?lastupdated=2019-03-29T16%3A43%3A40%2B09%3A00",
+      "publisher": "新曜社",
+      "source": "https://www.hanmoto.com/bd/isbn/9784788516182",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-28",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNの書影利用可・連絡不要を確認。無加工の原画像と書名・著者・出版社の出典を本紹介に掲載。",
+      "sha256": "53ea7c552753e03e9670cc1da72bff78dac162947e195ebdc6a38f18c0ab05e3",
+      "width": 250,
+      "height": 367
+    },
+    "metadata": {
+      "isbn": "9784788516182",
+      "format": "単行本",
+      "published": "2019-03-25",
+      "pages": 192,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784788516182"
+    }
+  },
+  "isbn-9784622096931": {
+    "title": "カフカの日記 新版",
+    "author": "フランツ・カフカ 著・マックス・ブロート 編・谷口茂 訳・頭木弘樹 解説",
+    "url": "https://www.hanmoto.com/bd/isbn/9784622096931",
+    "amazon": "https://www.amazon.co.jp/dp/4622096935",
+    "cover": {
+      "credit": "フランツ・カフカ 著・マックス・ブロート 編・谷口茂 訳・頭木弘樹 解説『カフカの日記 新版』（みすず書房刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784622096931",
+      "file": "9784622096931.jpg",
+      "image": "https://img.hanmoto.com/bd/img/9784622096931_600.jpg?lastupdated=2024-04-08T16%3A12%3A53%2B09%3A00",
+      "publisher": "みすず書房",
+      "source": "https://www.hanmoto.com/bd/isbn/9784622096931",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-28",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNの書影利用可・連絡不要を確認。無加工の原画像と書名・著者・出版社の出典を本紹介に掲載。",
+      "sha256": "1557771e44bc38afbe7a4862f1ff2270e9d48bc3b3f724244d19366a2857dfcd",
+      "width": 600,
+      "height": 868
+    },
+    "metadata": {
+      "isbn": "9784622096931",
+      "format": "単行本",
+      "published": "2024-04-18",
+      "pages": 570,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784622096931"
+    }
+  },
+  "isbn-9784003279212": {
+    "title": "伝奇集",
+    "author": "ホルヘ・ルイス・ボルヘス 著・鼓直 訳",
+    "url": "https://www.hanmoto.com/bd/isbn/9784003279212",
+    "amazon": "https://www.amazon.co.jp/dp/4003279212",
+    "cover": {
+      "credit": "ホルヘ・ルイス・ボルヘス 著・鼓直 訳『伝奇集』（岩波書店刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784003279212",
+      "file": "9784003279212.jpg",
+      "image": "https://img.hanmoto.com/bd/img/9784003279212_600.jpg?lastupdated=2015-08-20T10%3A49%3A56%2B09%3A00",
+      "publisher": "岩波書店",
+      "source": "https://www.hanmoto.com/bd/isbn/9784003279212",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-28",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNの書影利用可・連絡不要を確認。無加工の原画像と書名・著者・出版社の出典を本紹介に掲載。",
+      "sha256": "c4d84c37abb4ef5e2f84fb6ce8ccb7c17778afd69c45e37ad7d7717cb443f87d",
+      "width": 600,
+      "height": 847
+    },
+    "metadata": {
+      "isbn": "9784003279212",
+      "format": "岩波文庫",
+      "published": "1993-11-16",
+      "pages": 304,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784003279212"
+    }
   }
 }
