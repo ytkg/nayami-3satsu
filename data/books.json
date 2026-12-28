@@ -9401,33 +9401,6 @@
       "pages": 192
     }
   },
-  "isbn-9784480423184": {
-    "title": "人生の教科書［人間関係］",
-    "author": "藤原和博／塩田雅紀",
-    "url": "https://www.chikumashobo.co.jp/product/9784480423184/",
-    "amazon": "https://www.amazon.co.jp/dp/4480423184",
-    "cover": {
-      "credit": "藤原和博／塩田雅紀『人生の教科書［人間関係］』（筑摩書房刊）",
-      "evidence": "https://www.chikumashobo.co.jp/contact/",
-      "file": "9784480423184.jpg",
-      "image": "https://www.chikumashobo.co.jp/docs/images/book/extra/9784480423184.jpg",
-      "publisher": "筑摩書房",
-      "source": "https://www.chikumashobo.co.jp/product/9784480423184/",
-      "review_status": "allowed-book-introduction",
-      "checked": "2026-12-25",
-      "rights_url": "https://www.chikumashobo.co.jp/contact/",
-      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途",
-      "sha256": "f0f7232285c2c0e21056e84294c40c27167b6feb893606e2dde049e68beb2224",
-      "width": 227,
-      "height": 318
-    },
-    "metadata": {
-      "isbn": "978-4-480-42318-4",
-      "format": "文庫判",
-      "published": "2007-04-10",
-      "pages": 192
-    }
-  },
   "isbn-9784480039996": {
     "title": "暮しの老いじたく",
     "author": "南和子",
@@ -9480,33 +9453,6 @@
       "format": "四六変判",
       "published": "2024-11-05",
       "pages": 128
-    }
-  },
-  "isbn-9784480513434": {
-    "title": "信頼",
-    "author": "アルフォンソ・リンギス／岩本正恵",
-    "url": "https://www.chikumashobo.co.jp/product/9784480513434/",
-    "amazon": "https://www.amazon.co.jp/dp/4480513434",
-    "cover": {
-      "credit": "アルフォンソ・リンギス／岩本正恵『信頼』（筑摩書房刊）",
-      "evidence": "https://www.chikumashobo.co.jp/contact/",
-      "file": "9784480513434.jpg",
-      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480513434.jpg",
-      "publisher": "筑摩書房",
-      "source": "https://www.chikumashobo.co.jp/product/9784480513434/",
-      "review_status": "allowed-book-introduction",
-      "checked": "2026-12-25",
-      "rights_url": "https://www.chikumashobo.co.jp/contact/",
-      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途",
-      "sha256": "eef9c905339f58105bf3b89281dd281cb1be2b7c9ef944397b611536e6865121",
-      "width": 852,
-      "height": 1200
-    },
-    "metadata": {
-      "isbn": "978-4-480-51343-4",
-      "format": "文庫判",
-      "published": "2026-02-09",
-      "pages": 320
     }
   },
   "isbn-9784480251657": {
@@ -27144,6 +27090,174 @@
       "published": "2014-01-07",
       "pages": 128,
       "pages_source": "https://www.hanmoto.com/bd/isbn/9784883929658"
+    }
+  },
+  "isbn-9784867822470": {
+    "title": "図解 こころのセルフケア 睡眠表を用いたリカバリーの軌跡",
+    "author": "てしましゅん 著",
+    "url": "https://www.hanmoto.com/bd/isbn/9784867822470",
+    "amazon": "https://www.amazon.co.jp/dp/4867822477",
+    "cover": {
+      "credit": "てしましゅん 著『図解 こころのセルフケア 睡眠表を用いたリカバリーの軌跡』（鳥影社刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784867822470",
+      "file": "9784867822470.jpg",
+      "image": "https://cover.openbd.jp/9784867822470.jpg",
+      "publisher": "鳥影社",
+      "source": "https://www.hanmoto.com/bd/isbn/9784867822470",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNで書影利用可・連絡不要を確認。無加工の原画像と書名・全著訳者・出版社の出典を本紹介に掲載。",
+      "sha256": "3f49be13e687194d49f54c3df5960b0bbbde597e4a7768b7f1fdc96fd75d06fd",
+      "width": 200,
+      "height": 290
+    },
+    "metadata": {
+      "isbn": "9784867822470",
+      "format": "単行本",
+      "published": "2026-10-08",
+      "pages": 214,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784867822470"
+    }
+  },
+  "isbn-9784762801679": {
+    "title": "人間関係のルールとスキル",
+    "author": "M.アーガイル 著・M.ヘンダーソン 著・吉森護 編訳",
+    "url": "https://www.hanmoto.com/bd/isbn/9784762801679",
+    "amazon": "https://www.amazon.co.jp/dp/4762801674",
+    "cover": {
+      "credit": "M.アーガイル 著・M.ヘンダーソン 著・吉森護 編訳『人間関係のルールとスキル』（北大路書房刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784762801679",
+      "file": "9784762801679.jpg",
+      "image": "https://cover.openbd.jp/9784762801679.jpg",
+      "publisher": "北大路書房",
+      "source": "https://www.hanmoto.com/bd/isbn/9784762801679",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNで書影利用可・連絡不要を確認。無加工の原画像と書名・全著訳者・出版社の出典を本紹介に掲載。",
+      "sha256": "de03a017c0401e792779f41e055b0eb972b02ec74c89c2c846b3729a680a6d7f",
+      "width": 200,
+      "height": 284
+    },
+    "metadata": {
+      "isbn": "9784762801679",
+      "format": "単行本",
+      "published": "1992-05-03",
+      "pages": 392,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784762801679"
+    }
+  },
+  "isbn-9784003119211": {
+    "title": "自選 谷川俊太郎詩集",
+    "author": "谷川俊太郎 著",
+    "url": "https://www.hanmoto.com/bd/isbn/9784003119211",
+    "amazon": "https://www.amazon.co.jp/dp/4003119215",
+    "cover": {
+      "credit": "谷川俊太郎 著『自選 谷川俊太郎詩集』（岩波書店刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784003119211",
+      "file": "9784003119211.jpg",
+      "image": "https://img.hanmoto.com/bd/img/9784003119211_600.jpg?lastupdated=2024-01-24T00%3A44%3A43%2B09%3A00",
+      "publisher": "岩波書店",
+      "source": "https://www.hanmoto.com/bd/isbn/9784003119211",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNで書影利用可・連絡不要を確認。無加工の原画像と書名・全著訳者・出版社の出典を本紹介に掲載。",
+      "sha256": "d224c032044a578e941439caaa081d42820df11202bfbab9625496cba33d9207",
+      "width": 600,
+      "height": 848
+    },
+    "metadata": {
+      "isbn": "9784003119211",
+      "format": "岩波文庫",
+      "published": "2013-01-16",
+      "pages": 400,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784003119211"
+    }
+  },
+  "isbn-9784560072479": {
+    "title": "サミュエル・ジョンソンが怒っている",
+    "author": "リディア・デイヴィス 著・岸本佐知子 訳",
+    "url": "https://www.hanmoto.com/bd/isbn/9784560072479",
+    "amazon": "https://www.amazon.co.jp/dp/4560072477",
+    "cover": {
+      "credit": "リディア・デイヴィス 著・岸本佐知子 訳『サミュエル・ジョンソンが怒っている』（白水社刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784560072479",
+      "file": "9784560072479.jpg",
+      "image": "https://img.hanmoto.com/bd/img/9784560072479_600.jpg?lastupdated=2023-03-09T10%3A09%3A19%2B09%3A00",
+      "publisher": "白水社",
+      "source": "https://www.hanmoto.com/bd/isbn/9784560072479",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNで書影利用可・連絡不要を確認。無加工の原画像と書名・全著訳者・出版社の出典を本紹介に掲載。",
+      "sha256": "acf862b89d0893405ad62c2f83f1a623c5dc20ec422fc70bc69249d6cd821dd9",
+      "width": 600,
+      "height": 950
+    },
+    "metadata": {
+      "isbn": "9784560072479",
+      "format": "白水Uブックス",
+      "published": "2023-02-27",
+      "pages": 266,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784560072479"
+    }
+  },
+  "isbn-9784845920112": {
+    "title": "メッセージ トーベ・ヤンソン自選短篇集",
+    "author": "トーベ・ヤンソン 著・久山葉子 訳",
+    "url": "https://www.hanmoto.com/bd/isbn/9784845920112",
+    "amazon": "https://www.amazon.co.jp/dp/4845920115",
+    "cover": {
+      "credit": "トーベ・ヤンソン 著・久山葉子 訳『メッセージ トーベ・ヤンソン自選短篇集』（フィルムアート社刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784845920112",
+      "file": "9784845920112.jpg",
+      "image": "https://cover.openbd.jp/9784845920112.jpg",
+      "publisher": "フィルムアート社",
+      "source": "https://www.hanmoto.com/bd/isbn/9784845920112",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNで書影利用可・連絡不要を確認。無加工の原画像と書名・全著訳者・出版社の出典を本紹介に掲載。",
+      "sha256": "4aecd88c44b596912ca2f02fafe8e078e16f07fca43f6ef0c6a858bb36231706",
+      "width": 200,
+      "height": 297
+    },
+    "metadata": {
+      "isbn": "9784845920112",
+      "format": "単行本",
+      "published": "2021-03-26",
+      "pages": 496,
+      "pages_source": "https://www.filmart.co.jp/books/978-4-8459-2011-2/"
+    }
+  },
+  "isbn-9784003101117": {
+    "title": "こころ",
+    "author": "夏目漱石 作",
+    "url": "https://www.hanmoto.com/bd/isbn/9784003101117",
+    "amazon": "https://www.amazon.co.jp/dp/4003101111",
+    "cover": {
+      "credit": "夏目漱石 作『こころ』（岩波書店刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784003101117",
+      "file": "9784003101117.jpg",
+      "image": "https://img.hanmoto.com/bd/img/9784003101117_600.jpg?lastupdated=2026-09-08T11%3A13%3A35%2B09%3A00",
+      "publisher": "岩波書店",
+      "source": "https://www.hanmoto.com/bd/isbn/9784003101117",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNで書影利用可・連絡不要を確認。無加工の原画像と書名・全著訳者・出版社の出典を本紹介に掲載。",
+      "sha256": "ee1d0b155530a174a2ce9c111728981e7f99b809f7e2c4ab21a88d9cc310b0d3",
+      "width": 600,
+      "height": 883
+    },
+    "metadata": {
+      "isbn": "9784003101117",
+      "format": "岩波文庫",
+      "published": "1989-05-16",
+      "pages": 304,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784003101117"
     }
   }
 }

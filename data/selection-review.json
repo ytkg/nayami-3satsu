@@ -10030,5 +10030,178 @@
       "isbn-9784770900807",
       "isbn-9784788511903"
     ]
+  },
+  "n021-09|change": {
+    "before": [
+      "e9784781621869",
+      "chat",
+      "c-relating"
+    ],
+    "changes": [
+      {
+        "replaced": "c-relating",
+        "selected": "isbn-9784867822470",
+        "source": "https://www.hanmoto.com/bd/isbn/9784867822470",
+        "reason": "話せる相手がすぐには見つからない日も、睡眠や気分を記録してきた著者の経験を参考に、つらさを自分の言葉にしておきたい。"
+      }
+    ],
+    "reviewed": "2026-12-29",
+    "after": [
+      "e9784781621869",
+      "chat",
+      "isbn-9784867822470"
+    ]
+  },
+  "n021-02|understand": {
+    "before": [
+      "e9784781621869",
+      "isbn-9784480689979",
+      "c-relating"
+    ],
+    "changes": [
+      {
+        "replaced": "c-relating",
+        "selected": "isbn-9784762801679",
+        "source": "https://www.hanmoto.com/bd/isbn/9784762801679",
+        "reason": "どんな関係ならどこまでお願いできるのか、親しさや立場の異なる関係にあるルールを知って、遠慮と相互の協力を区別したい。"
+      }
+    ],
+    "reviewed": "2026-12-29",
+    "after": [
+      "e9784781621869",
+      "isbn-9784480689979",
+      "isbn-9784762801679"
+    ]
+  },
+  "n024-01|understand": {
+    "before": [
+      "isbn-9784480513434",
+      "isbn-9784480423184",
+      "isbn-9784480689979"
+    ],
+    "changes": [
+      {
+        "replaced": "isbn-9784480513434",
+        "selected": "isbn-9784762801679",
+        "source": "https://www.hanmoto.com/bd/isbn/9784762801679",
+        "reason": "誰に対しても同じ程度の信頼を求めなくてもよいことを、親友と職場の関係の違いを扱う社会心理学から考えたい。"
+      },
+      {
+        "replaced": "isbn-9784480423184",
+        "selected": "isbn-9784480071545",
+        "source": "https://www.chikumashobo.co.jp/product/9784480071545/",
+        "reason": "急に打ち解けようとせず、相手との心理的な距離を調整しながら少しずつ関係を築く手がかりにしたい。"
+      }
+    ],
+    "reviewed": "2026-12-29",
+    "after": [
+      "isbn-9784762801679",
+      "isbn-9784480071545",
+      "isbn-9784480689979"
+    ]
+  },
+  "n028-05|understand": {
+    "before": [],
+    "changes": [
+      {
+        "selected": "isbn-9784762801679",
+        "source": "https://www.hanmoto.com/bd/isbn/9784762801679",
+        "reason": "近所の習慣や地域の役割にうまく溶け込めないとき、地域社会の関係と親しい友達関係では何が違うのかを知りたい。"
+      },
+      {
+        "selected": "isbn-9784480076083",
+        "source": "https://www.chikumashobo.co.jp/product/9784480076083/",
+        "reason": "地域で関係を作る方法を会合への参加だけに限らず、商店街のような何気なく出会える場所からも考えたい。"
+      },
+      {
+        "selected": "isbn-9784480684981",
+        "source": "https://www.chikumashobo.co.jp/product/9784480684981/",
+        "reason": "集まりでいつも誰かと親しくなることを自分に課すのではなく、一人でも居られる地域のあり方を考えたい。"
+      }
+    ],
+    "reviewed": "2026-12-29",
+    "after": [
+      "isbn-9784762801679",
+      "isbn-9784480076083",
+      "isbn-9784480684981"
+    ]
+  },
+  "n047-05|understand": {
+    "before": [],
+    "changes": [
+      {
+        "selected": "isbn-9784867822470",
+        "source": "https://www.hanmoto.com/bd/isbn/9784867822470",
+        "reason": "気分が大きく揺れると、一日の状態に全部を左右されたように感じやすい。著者の睡眠や心の状態の記録を読み、小さな変化に気づく視点を得たい。"
+      },
+      {
+        "selected": "isbn-9784480072184",
+        "source": "https://www.chikumashobo.co.jp/product/9784480072184/",
+        "reason": "感情が切り替わることを性格の問題と考える前に、怒りや不安がどんなふうに生じ、変化していくのかを知りたい。"
+      },
+      {
+        "selected": "isbn-9784480684400",
+        "source": "https://www.chikumashobo.co.jp/product/9784480684400/",
+        "reason": "気の持ちようだけで揺れを抑えようとするのではなく、気分と脳の働きの関係から自分の状態を考えたい。"
+      }
+    ],
+    "reviewed": "2026-12-29",
+    "after": [
+      "isbn-9784867822470",
+      "isbn-9784480072184",
+      "isbn-9784480684400"
+    ]
+  },
+  "n047-01|rest": {
+    "before": [],
+    "changes": [
+      {
+        "selected": "isbn-9784003119211",
+        "source": "https://www.hanmoto.com/bd/isbn/9784003119211",
+        "reason": "長い文章を読む気力がわかない日に、一篇ずつことばのリズムや遊びを味わい、気分を変えなければという思いから離れたい。"
+      },
+      {
+        "selected": "isbn-9784560072479",
+        "source": "https://www.hanmoto.com/bd/isbn/9784560072479",
+        "reason": "何をしてもすっきりしないとき、日常の小さな違和感を短いことばにした物語を一つずつ楽しみたい。"
+      },
+      {
+        "selected": "isbn-9784845920112",
+        "source": "https://www.hanmoto.com/bd/isbn/9784845920112",
+        "reason": "無理に明るく過ごそうとせず、若い日の冒険や芸術を学ぶ仲間など、人が過ごしたさまざまな時間を描く短篇をゆっくり開きたい。"
+      }
+    ],
+    "reviewed": "2026-12-29",
+    "after": [
+      "isbn-9784003119211",
+      "isbn-9784560072479",
+      "isbn-9784845920112"
+    ]
+  },
+  "n050-05|understand": {
+    "before": [],
+    "changes": [
+      {
+        "selected": "isbn-9784003101117",
+        "source": "https://www.hanmoto.com/bd/isbn/9784003101117",
+        "reason": "過去の選択がずっと心に残っているとき、先生が過ちと向き合う物語から、罪の意識が現在の人間関係にも影を落とすことを考えたい。"
+      },
+      {
+        "selected": "e9784781622910",
+        "source": "https://www.eastpress.co.jp/goods/detail/9784781622910",
+        "reason": "後悔している出来事だけで過去全体を判断せず、そのとき何を知っていて何を選んだのか、自分の来歴を文章で振り返りたい。"
+      },
+      {
+        "selected": "isbn-9784480685308",
+        "source": "https://www.chikumashobo.co.jp/product/9784480685308/",
+        "reason": "選んだことすべての責任を自分だけに求めてしまうなら、自分で決めることを重視する社会がもたらす重圧を考えたい。"
+      }
+    ],
+    "reviewed": "2026-12-29",
+    "after": [
+      "isbn-9784003101117",
+      "e9784781622910",
+      "isbn-9784480685308"
+    ]
   }
 }
