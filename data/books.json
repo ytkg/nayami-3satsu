@@ -25291,5 +25291,341 @@
       "pages": 304,
       "pages_source": "https://www.shinchosha.co.jp/book/129235/"
     }
+  },
+  "isbn-9784101056418": {
+    "title": "死ぬまでに行きたい海",
+    "author": "岸本佐知子",
+    "url": "https://www.shinchosha.co.jp/book/105641/",
+    "amazon": "https://www.amazon.co.jp/dp/4101056412",
+    "cover": {
+      "credit": "岸本佐知子『死ぬまでに行きたい海』（新潮社刊）",
+      "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+      "file": "9784101056418.jpg",
+      "image": "https://www.shinchosha.co.jp/images_v2/book/cover/105641/105641_xl.jpg",
+      "publisher": "新潮社",
+      "source": "https://www.shinchosha.co.jp/book/105641/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-28",
+      "rights_url": "https://www.shinchosha.co.jp/help/ask.html",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・新潮文庫刊の出典を近接表示する本の紹介用途。",
+      "sha256": "966748fc59ab631ab97ee7a146419de17ca7b13ad4fcf4075e44bdec714719cc",
+      "width": 422,
+      "height": 600
+    },
+    "metadata": {
+      "isbn": "9784101056418",
+      "format": "文庫",
+      "published": "2025-01-29",
+      "pages": 224,
+      "pages_source": "https://www.shinchosha.co.jp/book/105641/"
+    }
+  },
+  "isbn-9784750516943": {
+    "title": "見えないものを探す旅",
+    "author": "安田登",
+    "url": "https://www.hanmoto.com/bd/isbn/9784750516943",
+    "amazon": "https://www.amazon.co.jp/dp/4750516945",
+    "cover": {
+      "credit": "安田登『見えないものを探す旅』（亜紀書房刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784750516943",
+      "file": "9784750516943.jpg",
+      "image": "https://cover.openbd.jp/9784750516943.jpg",
+      "publisher": "亜紀書房",
+      "source": "https://www.hanmoto.com/bd/isbn/9784750516943",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-28",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNで書影利用可・連絡不要を確認。無加工の原画像と書名・全著訳者・出版社の出典を本紹介に掲載。",
+      "sha256": "71680df8a1e7ea035f79f70a7b99821087bcc19a79090e9550f5f24af871f19b",
+      "width": 200,
+      "height": 269
+    },
+    "metadata": {
+      "isbn": "9784750516943",
+      "format": "単行本（ソフトカバー）",
+      "published": "2021-06-02",
+      "pages": 160,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784750516943"
+    }
+  },
+  "isbn-9784101253367": {
+    "title": "春になったら莓を摘みに",
+    "author": "梨木香歩",
+    "url": "https://www.shinchosha.co.jp/book/125336/",
+    "amazon": "https://www.amazon.co.jp/dp/4101253366",
+    "cover": {
+      "credit": "梨木香歩『春になったら莓を摘みに』（新潮文庫刊）",
+      "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+      "file": "9784101253367.jpg",
+      "image": "https://www.shinchosha.co.jp/images_v2/book/cover/125336/125336_xl.jpg",
+      "publisher": "新潮社",
+      "source": "https://www.shinchosha.co.jp/book/125336/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-28",
+      "rights_url": "https://www.shinchosha.co.jp/help/ask.html",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・新潮文庫刊の出典を近接表示する本の紹介用途。",
+      "sha256": "4541c343e85e23f50893f580366870b2f5474c2471c7b1ce46be040ef86d1399",
+      "width": 196,
+      "height": 280
+    },
+    "metadata": {
+      "isbn": "9784101253367",
+      "format": "新潮文庫",
+      "published": "2006-02-28",
+      "pages": 256,
+      "pages_source": "https://www.shinchosha.co.jp/book/125336/"
+    }
+  },
+  "isbn-9784480832184": {
+    "title": "君という生活",
+    "author": "キム・ヘジン 著・古川綾子 訳",
+    "url": "https://www.chikumashobo.co.jp/product/9784480832184/",
+    "amazon": "https://www.amazon.co.jp/dp/4480832181",
+    "cover": {
+      "credit": "キム・ヘジン 著・古川綾子 訳『君という生活』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480832184.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480832184.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480832184/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-28",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途。",
+      "sha256": "4cb98235cb88e7319329d276d6699de5e2b3fc471afbc7f9a8cb683d94762640",
+      "width": 829,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "9784480832184",
+      "format": "単行本",
+      "published": "2022-07-20",
+      "pages": 224,
+      "pages_source": "https://www.chikumashobo.co.jp/product/9784480832184/"
+    }
+  },
+  "isbn-9784101250601": {
+    "title": "清く貧しく美しく",
+    "author": "石田衣良",
+    "url": "https://www.shinchosha.co.jp/book/125060/",
+    "amazon": "https://www.amazon.co.jp/dp/410125060X",
+    "cover": {
+      "credit": "石田衣良『清く貧しく美しく』（新潮文庫刊）",
+      "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+      "file": "9784101250601.jpg",
+      "image": "https://www.shinchosha.co.jp/images_v2/book/cover/125060/125060_xl.jpg",
+      "publisher": "新潮社",
+      "source": "https://www.shinchosha.co.jp/book/125060/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-28",
+      "rights_url": "https://www.shinchosha.co.jp/help/ask.html",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・新潮文庫刊の出典を近接表示する本の紹介用途。",
+      "sha256": "155f0c76e8568cc421426b6352837795e9546b23b526cfee92dbb39db88e735b",
+      "width": 422,
+      "height": 600
+    },
+    "metadata": {
+      "isbn": "9784101250601",
+      "format": "新潮文庫",
+      "published": "2022-10-28",
+      "pages": 416,
+      "pages_source": "https://www.shinchosha.co.jp/book/125060/"
+    }
+  },
+  "isbn-9784101319315": {
+    "title": "夫婦茶碗",
+    "author": "町田康 著",
+    "url": "https://www.shinchosha.co.jp/book/131931/",
+    "amazon": "https://www.amazon.co.jp/dp/4101319316",
+    "cover": {
+      "credit": "町田康 著『夫婦茶碗』（新潮社刊）",
+      "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+      "file": "9784101319315.jpg",
+      "image": "https://www.shinchosha.co.jp/images_v2/book/cover/131931/131931_xl.jpg",
+      "publisher": "新潮社",
+      "source": "https://www.shinchosha.co.jp/book/131931/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-28",
+      "rights_url": "https://www.shinchosha.co.jp/help/ask.html",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・新潮文庫刊の出典を近接表示する本の紹介用途。",
+      "sha256": "53eadd815d32a965c973b523b699350523ac77b19d6eafd82fe198a33e1c9ed2",
+      "width": 422,
+      "height": 600
+    },
+    "metadata": {
+      "isbn": "9784101319315",
+      "format": "新潮文庫",
+      "published": "2001-04-25",
+      "pages": 224,
+      "pages_source": "https://www.shinchosha.co.jp/book/131931/"
+    }
+  },
+  "isbn-9784101359441": {
+    "title": "さきちゃんたちの夜",
+    "author": "吉本ばなな（よしもとばなな名義）",
+    "url": "https://www.shinchosha.co.jp/book/135944/",
+    "amazon": "https://www.amazon.co.jp/dp/410135944X",
+    "cover": {
+      "credit": "よしもとばなな『さきちゃんたちの夜』（新潮社刊）",
+      "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+      "file": "9784101359441.jpg",
+      "image": "https://www.shinchosha.co.jp/images_v2/book/cover/135944/135944_xl.jpg",
+      "publisher": "新潮社",
+      "source": "https://www.shinchosha.co.jp/book/135944/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-28",
+      "rights_url": "https://www.shinchosha.co.jp/help/ask.html",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・新潮文庫刊の出典を近接表示する本の紹介用途。",
+      "sha256": "2981759c60b9616c69c3e801c14300dd12e8110d32ff47c534a265d6c8328289",
+      "width": 351,
+      "height": 500
+    },
+    "metadata": {
+      "isbn": "9784101359441",
+      "format": "文庫",
+      "published": "2015-08-28",
+      "pages": 256,
+      "pages_source": "https://www.shinchosha.co.jp/book/135944/"
+    }
+  },
+  "isbn-9784560072455": {
+    "title": "話の終わり",
+    "author": "リディア・デイヴィス 著・岸本佐知子 訳",
+    "url": "https://www.hanmoto.com/bd/isbn/9784560072455",
+    "amazon": "https://www.amazon.co.jp/dp/4560072450",
+    "cover": {
+      "credit": "リディア・デイヴィス 著・岸本佐知子 訳『話の終わり』（白水社刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784560072455",
+      "file": "9784560072455.jpg",
+      "image": "https://img.hanmoto.com/bd/img/9784560072455_600.jpg?lastupdated=2022-12-20T10%3A06%3A15%2B09%3A00",
+      "publisher": "白水社",
+      "source": "https://www.hanmoto.com/bd/isbn/9784560072455",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-28",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNで書影利用可・連絡不要を確認。無加工の原画像と書名・全著訳者・出版社の出典を本紹介に掲載。",
+      "sha256": "509afefb72864e97e4ee94b7209ca75868caac794e4c6b2287d15bfcfcee2d2b",
+      "width": 600,
+      "height": 951
+    },
+    "metadata": {
+      "isbn": "9784560072455",
+      "format": "単行本（ソフトカバー）",
+      "published": "2022-12-28",
+      "pages": 298,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784560072455"
+    }
+  },
+  "isbn-9784911226087": {
+    "title": "なんといふ空",
+    "author": "最相葉月",
+    "url": "https://www.hanmoto.com/bd/isbn/9784911226087",
+    "amazon": "https://www.amazon.co.jp/dp/4911226080",
+    "cover": {
+      "credit": "最相葉月『なんといふ空』（ミシマ社刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784911226087",
+      "file": "9784911226087.jpg",
+      "image": "https://img.hanmoto.com/bd/img/9784911226087_600.jpg?lastupdated=2024-08-08T10%3A22%3A26%2B09%3A00",
+      "publisher": "ミシマ社",
+      "source": "https://www.hanmoto.com/bd/isbn/9784911226087",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-28",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNで書影利用可・連絡不要を確認。無加工の原画像と書名・全著訳者・出版社の出典を本紹介に掲載。",
+      "sha256": "fa3cdfa960192cb07e9b9cd3dd4fb8caa2446cce360377aa79fa256d798adb14",
+      "width": 600,
+      "height": 826
+    },
+    "metadata": {
+      "isbn": "9784911226087",
+      "format": "単行本",
+      "published": "2024-08-20",
+      "pages": 224,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784911226087"
+    }
+  },
+  "isbn-9784101269320": {
+    "title": "何様",
+    "author": "朝井リョウ",
+    "url": "https://www.shinchosha.co.jp/book/126932/",
+    "amazon": "https://www.amazon.co.jp/dp/4101269327",
+    "cover": {
+      "credit": "朝井リョウ『何様』（新潮文庫刊）",
+      "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+      "file": "9784101269320.jpg",
+      "image": "https://www.shinchosha.co.jp/images_v2/book/cover/126932/126932_xl.jpg",
+      "publisher": "新潮社",
+      "source": "https://www.shinchosha.co.jp/book/126932/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-28",
+      "rights_url": "https://www.shinchosha.co.jp/help/ask.html",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・新潮文庫刊の出典を近接表示する本の紹介用途。",
+      "sha256": "dfda095de2f129c60a75613497fbbdfeb709c7419249696acad9f47c4f1e3912",
+      "width": 426,
+      "height": 600
+    },
+    "metadata": {
+      "isbn": "9784101269320",
+      "format": "新潮文庫",
+      "published": "2019-06-26",
+      "pages": 416,
+      "pages_source": "https://www.shinchosha.co.jp/book/126932/"
+    }
+  },
+  "isbn-9784101359458": {
+    "title": "イヤシノウタ",
+    "author": "吉本ばなな",
+    "url": "https://www.shinchosha.co.jp/book/135945/",
+    "amazon": "https://www.amazon.co.jp/dp/4101359458",
+    "cover": {
+      "credit": "吉本ばなな『イヤシノウタ』（新潮社刊）",
+      "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+      "file": "9784101359458.jpg",
+      "image": "https://www.shinchosha.co.jp/images_v2/book/cover/135945/135945_xl.jpg",
+      "publisher": "新潮社",
+      "source": "https://www.shinchosha.co.jp/book/135945/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-28",
+      "rights_url": "https://www.shinchosha.co.jp/help/ask.html",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・新潮文庫刊の出典を近接表示する本の紹介用途。",
+      "sha256": "448f6a9c2024949c1f8546eaab369656795bd7407dbd480086c62b51bee9a721",
+      "width": 351,
+      "height": 500
+    },
+    "metadata": {
+      "isbn": "9784101359458",
+      "format": "文庫",
+      "published": "2018-10-27",
+      "pages": 240,
+      "pages_source": "https://www.shinchosha.co.jp/book/135945/"
+    }
+  },
+  "isbn-9784480683618": {
+    "title": "ダイエット幻想 やせること、愛されること",
+    "author": "磯野真穂 著",
+    "url": "https://www.chikumashobo.co.jp/product/9784480683618/",
+    "amazon": "https://www.amazon.co.jp/dp/4480683615",
+    "cover": {
+      "credit": "磯野真穂 著『ダイエット幻想 やせること、愛されること』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480683618.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480683618.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480683618/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-28",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途。",
+      "sha256": "6dd575f24492ac35a78723dbd3cc1758008c875b7a4861682b2bcf6ce40a1772",
+      "width": 735,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "9784480683618",
+      "format": "ちくまプリマー新書",
+      "published": "2019-10-07",
+      "pages": 224,
+      "pages_source": "https://www.chikumashobo.co.jp/product/9784480683618/"
+    }
   }
 }
