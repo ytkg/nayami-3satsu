@@ -10203,5 +10203,152 @@
       "e9784781622910",
       "isbn-9784480685308"
     ]
+  },
+  "n023-01|understand": {
+    "before": [
+      "isbn-9784480689979",
+      "isbn-9784480684981",
+      "isbn-9784480071545"
+    ],
+    "changes": [
+      {
+        "replaced": "isbn-9784480071545",
+        "selected": "isbn-9784903500546",
+        "source": "https://www.hanmoto.com/bd/isbn/9784903500546",
+        "reason": "孤独や人とのつながりがそれぞれの人生にどう現れるかを女性たちの短篇から読み、集団の楽しみ方だけが人間関係ではないと捉え直したい。"
+      }
+    ],
+    "reviewed": "2026-12-29",
+    "after": [
+      "isbn-9784480689979",
+      "isbn-9784480684981",
+      "isbn-9784903500546"
+    ]
+  },
+  "n034-05|change": {
+    "before": [
+      "c-dialogue",
+      "isbn-9784480440488",
+      "e9784781620053"
+    ],
+    "changes": [
+      {
+        "replaced": "e9784781620053",
+        "selected": "isbn-9784762801679",
+        "source": "https://www.hanmoto.com/bd/isbn/9784762801679",
+        "reason": "親密な関係でもお互いの時間に関するルールは大切だという視点から、どこまで相談し、どこから各自で決めるかを整理したい。"
+      }
+    ],
+    "reviewed": "2026-12-29",
+    "after": [
+      "c-dialogue",
+      "isbn-9784480440488",
+      "isbn-9784762801679"
+    ]
+  },
+  "n020-02|change": {
+    "before": [
+      "isbn-9784480687555",
+      "isbn-9784480421951",
+      "e9784781620053"
+    ],
+    "changes": [
+      {
+        "replaced": "isbn-9784480421951",
+        "selected": "isbn-9784865280418",
+        "source": "https://www.hanmoto.com/bd/isbn/9784865280418",
+        "reason": "特別な出来事がなくても、普段使うことばや店での言い回しから話題が生まれることを、短いエッセイを読みながら発見したい。"
+      },
+      {
+        "replaced": "e9784781620053",
+        "selected": "chat",
+        "source": "https://www.chikumashobo.co.jp/product/9784480075093/",
+        "reason": "会話を途切れさせないことばかりに気を取られず、相手の話を聞くことと自分のことを話すことの関係を整理したい。"
+      }
+    ],
+    "reviewed": "2026-12-29",
+    "after": [
+      "isbn-9784480687555",
+      "isbn-9784865280418",
+      "chat"
+    ]
+  },
+  "n041-04|understand": {
+    "before": [],
+    "changes": [
+      {
+        "selected": "isbn-9784750353913",
+        "source": "https://www.hanmoto.com/bd/isbn/9784750353913",
+        "reason": "離婚を考えるとき、親の都合だけで決めるのが心配なら、子どもの福祉を軸に、親子関係や生活の変化をどんなふうに検討するかを知りたい。"
+      },
+      {
+        "selected": "isbn-9784409150306",
+        "source": "https://www.hanmoto.com/bd/isbn/9784409150306",
+        "reason": "子どもと離れる可能性を思って苦しいとき、単純な正解を示すのではなく、子を愛することや幸福の意味を問いかける物語を読みたい。"
+      },
+      {
+        "selected": "isbn-9784480072382",
+        "source": "https://www.chikumashobo.co.jp/product/9784480072382/",
+        "reason": "夫婦としての関係が変わっても子どもとの関係は続く。子の有無や成長によって夫婦のあり方が変わるという視点から家族を考え直したい。"
+      }
+    ],
+    "reviewed": "2026-12-29",
+    "after": [
+      "isbn-9784750353913",
+      "isbn-9784409150306",
+      "isbn-9784480072382"
+    ]
+  },
+  "n020-10|understand": {
+    "before": [],
+    "changes": [
+      {
+        "selected": "isbn-9784788516113",
+        "source": "https://www.hanmoto.com/bd/isbn/9784788516113",
+        "reason": "相手に合わせるたびに自分がなくなる気がするとき、違う文化と言葉の間を生きる著者の経験から、複数の話し方を持つ自分について考えたい。"
+      },
+      {
+        "selected": "isbn-9784865280418",
+        "source": "https://www.hanmoto.com/bd/isbn/9784865280418",
+        "reason": "同じことでも言葉の選び方や使う場面によって意味が変わることを知り、話し方を変えることが必ずしも自分を偽ることではないと思える視点を探したい。"
+      },
+      {
+        "selected": "isbn-9784480071545",
+        "source": "https://www.chikumashobo.co.jp/product/9784480071545/",
+        "reason": "相手との距離を調整するための話し方と、自分の気持ちまで押し込めてしまう話し方とを区別したい。"
+      }
+    ],
+    "reviewed": "2026-12-29",
+    "after": [
+      "isbn-9784788516113",
+      "isbn-9784865280418",
+      "isbn-9784480071545"
+    ]
+  },
+  "n073-06|understand": {
+    "before": [],
+    "changes": [
+      {
+        "selected": "isbn-9784751531266",
+        "source": "https://www.hanmoto.com/bd/isbn/9784751531266",
+        "reason": "誘われなかったことで落ち込んだ子どもと、孤独を感じながらも周囲の人たちとつながる男の子の絵本を一緒に読み、子どもの気持ちを聞きたい。"
+      },
+      {
+        "selected": "isbn-9784866161587",
+        "source": "https://www.hanmoto.com/bd/isbn/9784866161587",
+        "reason": "誘われるのを待つだけでなく、遊びに誘う言葉や約束のしかたを本人が望むときに練習するための手引きにしたい。"
+      },
+      {
+        "selected": "c-friendship",
+        "source": "https://www.shinchosha.co.jp/book/134922/",
+        "reason": "友だちの多さやグループに入っていることだけが友情ではないという物語から、子の持つ関係の形を見つめ直したい。"
+      }
+    ],
+    "reviewed": "2026-12-29",
+    "after": [
+      "isbn-9784751531266",
+      "isbn-9784866161587",
+      "c-friendship"
+    ]
   }
 }

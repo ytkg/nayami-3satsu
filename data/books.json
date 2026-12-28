@@ -8267,33 +8267,6 @@
       "pages": 448
     }
   },
-  "isbn-9784480421951": {
-    "title": "質問力 ——話し上手はここがちがう",
-    "author": "齋藤孝",
-    "url": "https://www.chikumashobo.co.jp/product/9784480421951/",
-    "amazon": "https://www.amazon.co.jp/dp/4480421955",
-    "cover": {
-      "credit": "齋藤孝『質問力 ——話し上手はここがちがう』（筑摩書房刊）",
-      "evidence": "https://www.chikumashobo.co.jp/contact/",
-      "file": "9784480421951.jpg",
-      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480421951.jpg",
-      "publisher": "筑摩書房",
-      "source": "https://www.chikumashobo.co.jp/product/9784480421951/",
-      "review_status": "allowed-book-introduction",
-      "checked": "2026-12-24",
-      "rights_url": "https://www.chikumashobo.co.jp/contact/",
-      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途",
-      "sha256": "07e8c11d26d3dfba45579854d3a9a1fbda48c06361660fb0c405e384da897ebc",
-      "width": 852,
-      "height": 1200
-    },
-    "metadata": {
-      "isbn": "978-4-480-42195-1",
-      "format": "文庫判",
-      "published": "2006-03-08",
-      "pages": 240
-    }
-  },
   "isbn-9784480063694": {
     "title": "わかりあう対話１０のルール",
     "author": "福澤一吉",
@@ -27258,6 +27231,174 @@
       "published": "1989-05-16",
       "pages": 304,
       "pages_source": "https://www.hanmoto.com/bd/isbn/9784003101117"
+    }
+  },
+  "isbn-9784750353913": {
+    "title": "Q&A離婚・再婚家族と子どもを知るための基礎知識 当事者から心理・福祉・法律分野の実務家まで",
+    "author": "村尾泰弘 編著",
+    "url": "https://www.hanmoto.com/bd/isbn/9784750353913",
+    "amazon": "https://www.amazon.co.jp/dp/4750353914",
+    "cover": {
+      "credit": "村尾泰弘 編著『Q&A離婚・再婚家族と子どもを知るための基礎知識 当事者から心理・福祉・法律分野の実務家まで』（明石書店刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784750353913",
+      "file": "9784750353913.jpg",
+      "image": "https://cover.openbd.jp/9784750353913.jpg",
+      "publisher": "明石書店",
+      "source": "https://www.hanmoto.com/bd/isbn/9784750353913",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNで書影利用可・連絡不要を確認。無加工の原画像と書名・全著訳者・出版社の出典を本紹介に掲載。",
+      "sha256": "e3dca2ecc963bc9b5f4b4513893584491bc6f6bf65af281406b4845cc0d1b1ed",
+      "width": 200,
+      "height": 284
+    },
+    "metadata": {
+      "isbn": "9784750353913",
+      "format": "単行本",
+      "published": "2022-04-11",
+      "pages": 224,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784750353913"
+    }
+  },
+  "isbn-9784409150306": {
+    "title": "夜の光に追われて",
+    "author": "津島佑子 著・木村朗子 解説",
+    "url": "https://www.hanmoto.com/bd/isbn/9784409150306",
+    "amazon": "https://www.amazon.co.jp/dp/4409150308",
+    "cover": {
+      "credit": "津島佑子 著・木村朗子 解説『夜の光に追われて』（人文書院刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784409150306",
+      "file": "9784409150306.jpg",
+      "image": "https://cover.openbd.jp/9784409150306.jpg",
+      "publisher": "人文書院",
+      "source": "https://www.hanmoto.com/bd/isbn/9784409150306",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNで書影利用可・連絡不要を確認。無加工の原画像と書名・全著訳者・出版社の出典を本紹介に掲載。",
+      "sha256": "eb79ab36db42379ac50e48c6cebe1823a508a34532b007e7dc265214bac6d05a",
+      "width": 200,
+      "height": 296
+    },
+    "metadata": {
+      "isbn": "9784409150306",
+      "format": "単行本",
+      "published": "2017-09-30",
+      "pages": 372,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784409150306"
+    }
+  },
+  "isbn-9784788516113": {
+    "title": "「国語」から旅立って",
+    "author": "温又柔 著",
+    "url": "https://www.hanmoto.com/bd/isbn/9784788516113",
+    "amazon": "https://www.amazon.co.jp/dp/478851611X",
+    "cover": {
+      "credit": "温又柔 著『「国語」から旅立って』（新曜社刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784788516113",
+      "file": "9784788516113.jpg",
+      "image": "https://cover.openbd.jp/9784788516113.jpg",
+      "publisher": "新曜社",
+      "source": "https://www.hanmoto.com/bd/isbn/9784788516113",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNで書影利用可・連絡不要を確認。無加工の原画像と書名・全著訳者・出版社の出典を本紹介に掲載。",
+      "sha256": "ab8bbb37c6349b71de3eeebd657742196fd68bb06f76284f82559f298e24ad41",
+      "width": 200,
+      "height": 296
+    },
+    "metadata": {
+      "isbn": "9784788516113",
+      "format": "単行本",
+      "published": "2019-05-15",
+      "pages": 272,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784788516113"
+    }
+  },
+  "isbn-9784865280418": {
+    "title": "言葉の人生",
+    "author": "片岡義男 著",
+    "url": "https://www.hanmoto.com/bd/isbn/9784865280418",
+    "amazon": "https://www.amazon.co.jp/dp/4865280413",
+    "cover": {
+      "credit": "片岡義男 著『言葉の人生』（左右社刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784865280418",
+      "file": "9784865280418.jpg",
+      "image": "https://cover.openbd.jp/9784865280418.jpg",
+      "publisher": "左右社",
+      "source": "https://www.hanmoto.com/bd/isbn/9784865280418",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNで書影利用可・連絡不要を確認。無加工の原画像と書名・全著訳者・出版社の出典を本紹介に掲載。",
+      "sha256": "7b786641e06ee54ad2f4ea3ab850b72c9c5cacab98a6db2efdc6620bd8d215fe",
+      "width": 200,
+      "height": 287
+    },
+    "metadata": {
+      "isbn": "9784865280418",
+      "format": "単行本",
+      "published": "2021-08-20",
+      "pages": 304,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784865280418"
+    }
+  },
+  "isbn-9784751531266": {
+    "title": "いつか きっと",
+    "author": "アマンダ・ゴーマン 文・クリスチャン・ロビンソン 絵・さくまゆみこ 訳",
+    "url": "https://www.hanmoto.com/bd/isbn/9784751531266",
+    "amazon": "https://www.amazon.co.jp/dp/4751531263",
+    "cover": {
+      "credit": "アマンダ・ゴーマン 文・クリスチャン・ロビンソン 絵・さくまゆみこ 訳『いつか きっと』（あすなろ書房刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784751531266",
+      "file": "9784751531266.jpg",
+      "image": "https://cover.openbd.jp/9784751531266.jpg",
+      "publisher": "あすなろ書房",
+      "source": "https://www.hanmoto.com/bd/isbn/9784751531266",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNで書影利用可・連絡不要を確認。無加工の原画像と書名・全著訳者・出版社の出典を本紹介に掲載。",
+      "sha256": "415a64d520b21abe93b40c0501c6d1b4de8cd98cead4c585c157d24b77e55b2e",
+      "width": 200,
+      "height": 248
+    },
+    "metadata": {
+      "isbn": "9784751531266",
+      "format": "単行本",
+      "published": "2023-10-24",
+      "pages": 37,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784751531266"
+    }
+  },
+  "isbn-9784903500546": {
+    "title": "木曜日を左に曲がる",
+    "author": "片岡義男 著",
+    "url": "https://www.hanmoto.com/bd/isbn/9784903500546",
+    "amazon": "https://www.amazon.co.jp/dp/4903500543",
+    "cover": {
+      "credit": "片岡義男 著『木曜日を左に曲がる』（左右社刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784903500546",
+      "file": "9784903500546.jpg",
+      "image": "https://cover.openbd.jp/9784903500546.jpg",
+      "publisher": "左右社",
+      "source": "https://www.hanmoto.com/bd/isbn/9784903500546",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNで書影利用可・連絡不要を確認。無加工の原画像と書名・全著訳者・出版社の出典を本紹介に掲載。",
+      "sha256": "a7ed995c37748383434b8e0d01eecbc769d912e928170dcd7d8c73741710a406",
+      "width": 200,
+      "height": 291
+    },
+    "metadata": {
+      "isbn": "9784903500546",
+      "format": "単行本",
+      "published": "2011-07-05",
+      "pages": 240,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784903500546"
     }
   }
 }
