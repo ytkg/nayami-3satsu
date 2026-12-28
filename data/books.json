@@ -4595,33 +4595,6 @@
       "pages": 192
     }
   },
-  "s9784791629428": {
-    "title": "一番よくわかる身近な人が亡くなったときの届け出・手続き・生活設計",
-    "author": "税理士法人TOTAL グラディアトル法律事務所 豊田眞弓（ファイナンシャルプランナー）／監修",
-    "url": "https://www.seitosha.co.jp/book/9784791629428/",
-    "amazon": "https://www.amazon.co.jp/dp/4791629426",
-    "cover": {
-      "credit": "税理士法人TOTAL グラディアトル法律事務所 豊田眞弓（ファイナンシャルプランナー）／監修『一番よくわかる身近な人が亡くなったときの届け出・手続き・生活設計』（西東社刊）",
-      "evidence": "https://www.seitosha.co.jp/copyright/",
-      "file": "9784791629428.jpg",
-      "image": "https://www.seitosha.co.jp/cover/9784791629428.jpg",
-      "publisher": "西東社",
-      "source": "https://www.seitosha.co.jp/book/9784791629428/",
-      "review_status": "allowed-book-introduction",
-      "checked": "2026-12-24",
-      "rights_url": "https://www.seitosha.co.jp/copyright/",
-      "conditions": "書籍紹介に限り、出版社公式書影を加工せず、書名・著者名・出版社名を明示する。",
-      "sha256": "24cb65eee6767b9e4a2f578d548b1c3b97cd996072ebd54fa6c0ddc423862d4c",
-      "width": 480,
-      "height": 616
-    },
-    "metadata": {
-      "isbn": "9784791629428",
-      "format": "B5変",
-      "published": "2020-12-25",
-      "pages": 224
-    }
-  },
   "s9784791632084": {
     "title": "まねしてラクラク迷わない！ 365日のフリージング幼児食",
     "author": "川口由美子／監修・母子栄養協会／料理",
@@ -26524,6 +26497,174 @@
       "published": "2016-02-10",
       "pages": 160,
       "pages_source": "https://www.hanmoto.com/bd/isbn/9784907902131"
+    }
+  },
+  "isbn-9784867822098": {
+    "title": "あなたの時間",
+    "author": "矢樹育子 著",
+    "url": "https://www.hanmoto.com/bd/isbn/9784867822098",
+    "amazon": "https://www.amazon.co.jp/dp/4867822094",
+    "cover": {
+      "credit": "矢樹育子 著『あなたの時間』（鳥影社刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784867822098",
+      "file": "9784867822098.jpg",
+      "image": "https://cover.openbd.jp/9784867822098.jpg",
+      "publisher": "鳥影社",
+      "source": "https://www.hanmoto.com/bd/isbn/9784867822098",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNで書影利用可・連絡不要を確認。無加工の原画像と書名・全著訳者・出版社の出典を本紹介に掲載。",
+      "sha256": "2e1b0842d92948dd856d4a66f005bceaea4ec46dbe2947d8dc7cdde96aa7d7df",
+      "width": 200,
+      "height": 298
+    },
+    "metadata": {
+      "isbn": "9784867822098",
+      "format": "単行本",
+      "published": "2026-05-05",
+      "pages": 212,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784867822098"
+    }
+  },
+  "isbn-9784867822234": {
+    "title": "陶酔と無垢のはざまで アルコール依存症と知的障がいを抱える家族の履歴",
+    "author": "純代 著",
+    "url": "https://www.hanmoto.com/bd/isbn/9784867822234",
+    "amazon": "https://www.amazon.co.jp/dp/486782223X",
+    "cover": {
+      "credit": "純代 著『陶酔と無垢のはざまで アルコール依存症と知的障がいを抱える家族の履歴』（鳥影社刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784867822234",
+      "file": "9784867822234.jpg",
+      "image": "https://cover.openbd.jp/9784867822234.jpg",
+      "publisher": "鳥影社",
+      "source": "https://www.hanmoto.com/bd/isbn/9784867822234",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNで書影利用可・連絡不要を確認。無加工の原画像と書名・全著訳者・出版社の出典を本紹介に掲載。",
+      "sha256": "e263ced1b8486e1c7c5b918d71db0893f950417c960a5c2fc22e18a0bafad9f2",
+      "width": 200,
+      "height": 288
+    },
+    "metadata": {
+      "isbn": "9784867822234",
+      "format": "単行本",
+      "published": "2026-12-15",
+      "pages": 162,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784867822234"
+    }
+  },
+  "isbn-9784910751078": {
+    "title": "トラジはききょうの花 ある「李さん一家」のものがたり",
+    "author": "李銀子 著・奥田直美 解説",
+    "url": "https://www.hanmoto.com/bd/isbn/9784910751078",
+    "amazon": "https://www.amazon.co.jp/dp/4910751076",
+    "cover": {
+      "credit": "李銀子 著・奥田直美 解説『トラジはききょうの花 ある「李さん一家」のものがたり』（ハザ刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784910751078",
+      "file": "9784910751078.jpg",
+      "image": "https://cover.openbd.jp/9784910751078.jpg",
+      "publisher": "ハザ",
+      "source": "https://www.hanmoto.com/bd/isbn/9784910751078",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNで書影利用可・連絡不要を確認。無加工の原画像と書名・全著訳者・出版社の出典を本紹介に掲載。",
+      "sha256": "57a59890ee56af6204dc5d9dc1bd9a9920cf1dc5e8afe2465016c7ee9e76301d",
+      "width": 200,
+      "height": 294
+    },
+    "metadata": {
+      "isbn": "9784910751078",
+      "format": "単行本",
+      "published": "2026-11-05",
+      "pages": 192,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784910751078"
+    }
+  },
+  "isbn-9784870357471": {
+    "title": "僕らは「きょうだい」で起業する 自閉の画家・太田宏介と僕",
+    "author": "太田信介 著",
+    "url": "https://www.hanmoto.com/bd/isbn/9784870357471",
+    "amazon": "https://www.amazon.co.jp/dp/487035747X",
+    "cover": {
+      "credit": "太田信介 著『僕らは「きょうだい」で起業する 自閉の画家・太田宏介と僕』（梓書院刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784870357471",
+      "file": "9784870357471.jpg",
+      "image": "https://cover.openbd.jp/9784870357471.jpg",
+      "publisher": "梓書院",
+      "source": "https://www.hanmoto.com/bd/isbn/9784870357471",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNで書影利用可・連絡不要を確認。無加工の原画像と書名・全著訳者・出版社の出典を本紹介に掲載。",
+      "sha256": "ac6d1f2d1920d7b2a7bd1e7c38820b2949ff5304ce8c392fae3599abd2dd49ea",
+      "width": 200,
+      "height": 306
+    },
+    "metadata": {
+      "isbn": "9784870357471",
+      "format": "単行本",
+      "published": "2022-11-15",
+      "pages": 196,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784870357471"
+    }
+  },
+  "isbn-9784792795870": {
+    "title": "内紛 巨大病院の一族",
+    "author": "由井りょう子 著",
+    "url": "https://www.hanmoto.com/bd/isbn/9784792795870",
+    "amazon": "https://www.amazon.co.jp/dp/4792795877",
+    "cover": {
+      "credit": "由井りょう子 著『内紛 巨大病院の一族』（世界書院刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784792795870",
+      "file": "9784792795870.jpg",
+      "image": "https://cover.openbd.jp/9784792795870.jpg",
+      "publisher": "世界書院",
+      "source": "https://www.hanmoto.com/bd/isbn/9784792795870",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNで書影利用可・連絡不要を確認。無加工の原画像と書名・全著訳者・出版社の出典を本紹介に掲載。",
+      "sha256": "b5d9da8173b6a841107a985386c387ac08c1f5ada764d6416b2c88a3b1c038f0",
+      "width": 200,
+      "height": 294
+    },
+    "metadata": {
+      "isbn": "9784792795870",
+      "format": "単行本",
+      "published": "2021-10-20",
+      "pages": 256,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784792795870"
+    }
+  },
+  "isbn-9784799801192": {
+    "title": "父・バルトーク 息子による大作曲家の思い出",
+    "author": "ペーテル・バルトーク 著・村上泰裕 訳",
+    "url": "https://www.hanmoto.com/bd/isbn/9784799801192",
+    "amazon": "https://www.amazon.co.jp/dp/4799801198",
+    "cover": {
+      "credit": "ペーテル・バルトーク 著・村上泰裕 訳『父・バルトーク 息子による大作曲家の思い出』（スタイルノート刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784799801192",
+      "file": "9784799801192.jpg",
+      "image": "https://cover.openbd.jp/9784799801192.jpg",
+      "publisher": "スタイルノート",
+      "source": "https://www.hanmoto.com/bd/isbn/9784799801192",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNで書影利用可・連絡不要を確認。無加工の原画像と書名・全著訳者・出版社の出典を本紹介に掲載。",
+      "sha256": "b3ef67996530383d318b8ecc2dd6c5bc875e88dc7e2f2ad980bed7eb12af329a",
+      "width": 200,
+      "height": 287
+    },
+    "metadata": {
+      "isbn": "9784799801192",
+      "format": "単行本",
+      "published": "2013-08-08",
+      "pages": 464,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784799801192"
     }
   }
 }
