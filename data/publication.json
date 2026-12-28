@@ -3765,5 +3765,23 @@
     "goals": [
       "rest"
     ]
+  },
+  {
+    "id": "n073-01",
+    "goals": [
+      "change"
+    ]
+  },
+  {
+    "id": "n070-01",
+    "goals": [
+      "change"
+    ]
+  },
+  {
+    "id": "n059-10",
+    "goals": [
+      "understand"
+    ]
   }
 ]

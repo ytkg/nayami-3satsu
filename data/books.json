@@ -26357,5 +26357,173 @@
       "pages": 912,
       "pages_source": "https://www.shinchosha.co.jp/book/436305/"
     }
+  },
+  "isbn-9784866161587": {
+    "title": "子どもと親のためのフレンドシップ・プログラム 人間関係が苦手な子の友だちづくりのヒント30",
+    "author": "フレッド・フランクル 著・辻井正次 監訳・足立匡基、村山恭朗、浜田恵、明翫光宜、髙柳伸哉、増山晃大 訳",
+    "url": "https://www.hanmoto.com/bd/isbn/9784866161587",
+    "amazon": "https://www.amazon.co.jp/dp/4866161582",
+    "cover": {
+      "credit": "フレッド・フランクル 著・辻井正次 監訳・足立匡基、村山恭朗、浜田恵、明翫光宜、髙柳伸哉、増山晃大 訳『子どもと親のためのフレンドシップ・プログラム 人間関係が苦手な子の友だちづくりのヒント30』（遠見書房刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784866161587",
+      "file": "9784866161587.jpg",
+      "image": "https://cover.openbd.jp/9784866161587.jpg",
+      "publisher": "遠見書房",
+      "source": "https://www.hanmoto.com/bd/isbn/9784866161587",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNで書影利用可・連絡不要を確認。無加工の原画像と書名・全著訳者・出版社の出典を本紹介に掲載。",
+      "sha256": "23ffa3b87053ca820036ed56800bd16fc5aaa072ed81b55d1f1673fab69aa9b5",
+      "width": 200,
+      "height": 286
+    },
+    "metadata": {
+      "isbn": "9784866161587",
+      "format": "単行本",
+      "published": "2023-01-25",
+      "pages": 352,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784866161587"
+    }
+  },
+  "isbn-9784750350554": {
+    "title": "対人マナーを身につけるためのワークブック 学校では教えてくれない 困っている子どもを支える認知ソーシャルトレーニング",
+    "author": "宮口幸治 編著・井阪幸恵 著",
+    "url": "https://www.hanmoto.com/bd/isbn/9784750350554",
+    "amazon": "https://www.amazon.co.jp/dp/4750350559",
+    "cover": {
+      "credit": "宮口幸治 編著・井阪幸恵 著『対人マナーを身につけるためのワークブック 学校では教えてくれない 困っている子どもを支える認知ソーシャルトレーニング』（明石書店刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784750350554",
+      "file": "9784750350554.jpg",
+      "image": "https://cover.openbd.jp/9784750350554.jpg",
+      "publisher": "明石書店",
+      "source": "https://www.hanmoto.com/bd/isbn/9784750350554",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNで書影利用可・連絡不要を確認。無加工の原画像と書名・全著訳者・出版社の出典を本紹介に掲載。",
+      "sha256": "84c4c2f886ff2c260048da30558fde51f65dfb94c715997cde7dce2f9f7dfb0d",
+      "width": 200,
+      "height": 266
+    },
+    "metadata": {
+      "isbn": "9784750350554",
+      "format": "単行本",
+      "published": "2020-09-10",
+      "pages": 104,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784750350554"
+    }
+  },
+  "isbn-9784491050621": {
+    "title": "子どもは罰から学ばない",
+    "author": "ポール・ディックス 著・森本幸代 訳",
+    "url": "https://www.hanmoto.com/bd/isbn/9784491050621",
+    "amazon": "https://www.amazon.co.jp/dp/4491050627",
+    "cover": {
+      "credit": "ポール・ディックス 著・森本幸代 訳『子どもは罰から学ばない』（東洋館出版社刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784491050621",
+      "file": "9784491050621.jpg",
+      "image": "https://img.hanmoto.com/bd/img/9784491050621_600.jpg?lastupdated=2024-02-09T10%3A17%3A14%2B09%3A00",
+      "publisher": "東洋館出版社",
+      "source": "https://www.hanmoto.com/bd/isbn/9784491050621",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNで書影利用可・連絡不要を確認。無加工の原画像と書名・全著訳者・出版社の出典を本紹介に掲載。",
+      "sha256": "398e5c5650ae9f5ed6c3bc9865fa1de18089c04674b6c048ddaf70194150aecb",
+      "width": 600,
+      "height": 881
+    },
+    "metadata": {
+      "isbn": "9784491050621",
+      "format": "単行本",
+      "published": "2024-03-04",
+      "pages": 312,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784491050621"
+    }
+  },
+  "isbn-9784491050720": {
+    "title": "子ども・クラスが変わる！ ソーシャルスキルポスター ベーシック",
+    "author": "小貫悟・イトケン太ロウ 著",
+    "url": "https://www.hanmoto.com/bd/isbn/9784491050720",
+    "amazon": "https://www.amazon.co.jp/dp/4491050724",
+    "cover": {
+      "credit": "小貫悟・イトケン太ロウ 著『子ども・クラスが変わる！ ソーシャルスキルポスター ベーシック』（東洋館出版社刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784491050720",
+      "file": "9784491050720.jpg",
+      "image": "https://img.hanmoto.com/bd/img/9784491050720_600.jpg?lastupdated=2023-03-17T10%3A07%3A31%2B09%3A00",
+      "publisher": "東洋館出版社",
+      "source": "https://www.hanmoto.com/bd/isbn/9784491050720",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNで書影利用可・連絡不要を確認。無加工の原画像と書名・全著訳者・出版社の出典を本紹介に掲載。",
+      "sha256": "abbb4828536a56ad5b07d56cffccb083efc9e9b5cffe5678dd0ce36f3dbcca2b",
+      "width": 600,
+      "height": 848
+    },
+    "metadata": {
+      "isbn": "9784491050720",
+      "format": "単行本",
+      "published": "2023-03-25",
+      "pages": 120,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784491050720"
+    }
+  },
+  "isbn-9784560083406": {
+    "title": "母ふたり",
+    "author": "窪島誠一郎 著",
+    "url": "https://www.hanmoto.com/bd/isbn/9784560083406",
+    "amazon": "https://www.amazon.co.jp/dp/4560083401",
+    "cover": {
+      "credit": "窪島誠一郎 著『母ふたり』（白水社刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784560083406",
+      "file": "9784560083406.jpg",
+      "image": "https://img.hanmoto.com/bd/img/9784560083406_600.jpg?lastupdated=2015-08-13T15%3A41%3A19%2B09%3A00",
+      "publisher": "白水社",
+      "source": "https://www.hanmoto.com/bd/isbn/9784560083406",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNで書影利用可・連絡不要を確認。無加工の原画像と書名・全著訳者・出版社の出典を本紹介に掲載。",
+      "sha256": "0b113258d76629e204ba2c6d7094c20439adfc0446f43a49f527cbd04d7dd914",
+      "width": 353,
+      "height": 500
+    },
+    "metadata": {
+      "isbn": "9784560083406",
+      "format": "単行本",
+      "published": "2013-12-13",
+      "pages": 320,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784560083406"
+    }
+  },
+  "isbn-9784907902131": {
+    "title": "出産・育児ママのトリセツ",
+    "author": "山本ユキコ 著・高倉美恵 イラスト",
+    "url": "https://www.hanmoto.com/bd/isbn/9784907902131",
+    "amazon": "https://www.amazon.co.jp/dp/4907902131",
+    "cover": {
+      "credit": "山本ユキコ 著・高倉美恵 イラスト『出産・育児ママのトリセツ』（忘羊社刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784907902131",
+      "file": "9784907902131.jpg",
+      "image": "https://cover.openbd.jp/9784907902131.jpg",
+      "publisher": "忘羊社",
+      "source": "https://www.hanmoto.com/bd/isbn/9784907902131",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNで書影利用可・連絡不要を確認。無加工の原画像と書名・全著訳者・出版社の出典を本紹介に掲載。",
+      "sha256": "1c6651ca98141d1480a22e53c0cd6fd34371e182e288f5c9acf94f53becfcb94",
+      "width": 200,
+      "height": 290
+    },
+    "metadata": {
+      "isbn": "9784907902131",
+      "format": "単行本",
+      "published": "2016-02-10",
+      "pages": 160,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784907902131"
+    }
   }
 }
