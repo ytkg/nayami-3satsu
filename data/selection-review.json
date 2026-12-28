@@ -9839,5 +9839,196 @@
       "isbn-9784491065342",
       "isbn-9784480018113"
     ]
+  },
+  "n070-05|change": {
+    "before": [
+      "isbn-9784480684745",
+      "isbn-9784480878786",
+      "e9784781614441"
+    ],
+    "changes": [
+      {
+        "replaced": "isbn-9784480878786",
+        "selected": "isbn-9784491053936",
+        "source": "https://www.hanmoto.com/bd/isbn/9784491053936",
+        "reason": "親が決めた手順を繰り返し言うだけでなく、宿題や習い事をめぐる親子の話し合いの実例から、本人も納得できる約束を作り直したい。"
+      },
+      {
+        "replaced": "e9784781614441",
+        "selected": "isbn-9784480067470",
+        "source": "https://www.chikumashobo.co.jp/product/9784480067470/",
+        "reason": "できなかったときばかり指摘せず、子どもが約束を守れた場面のどんな行動を認めればよいか、研究と実例から言葉を考えたい。"
+      }
+    ],
+    "reviewed": "2026-12-29",
+    "after": [
+      "isbn-9784480684745",
+      "isbn-9784491053936",
+      "isbn-9784480067470"
+    ]
+  },
+  "n081-06|change": {
+    "before": [
+      "isbn-9784480878991",
+      "minimal",
+      "h457707"
+    ],
+    "changes": [
+      {
+        "replaced": "isbn-9784480878991",
+        "selected": "isbn-9784883929658",
+        "source": "https://www.hanmoto.com/bd/isbn/9784883929658",
+        "reason": "収納家具を買い足す前に、台所なら調理に使う物、玄関なら外出に必要な物というように場所別の整理手順を決めたい。"
+      },
+      {
+        "replaced": "h457707",
+        "selected": "isbn-9784480878991",
+        "source": "https://www.chikumashobo.co.jp/product/9784480878991/",
+        "reason": "いつも収納用品だけが増えるなら、手元の物を整えて暮らしやすくするという視点から、買う前にどこを片づけるかを考えたい。"
+      }
+    ],
+    "reviewed": "2026-12-29",
+    "after": [
+      "isbn-9784883929658",
+      "minimal",
+      "isbn-9784480878991"
+    ]
+  },
+  "n076-06|understand": {
+    "before": [
+      "isbn-9784480067920",
+      "isbn-9784480511638",
+      "h553132"
+    ],
+    "changes": [
+      {
+        "replaced": "isbn-9784480067920",
+        "selected": "isbn-9784480511638",
+        "source": "https://www.chikumashobo.co.jp/product/9784480511638/",
+        "reason": "周囲と同じように育てられていない不安を感じたとき、遊びや学びの形が文化によって異なることを知り、一つの正解から距離を置きたい。"
+      },
+      {
+        "replaced": "isbn-9784480511638",
+        "selected": "isbn-9784480077691",
+        "source": "https://www.chikumashobo.co.jp/product/9784480077691/",
+        "reason": "働きながら十分な育児ができないと責めてしまうなら、負担を家庭だけで背負わせる経済や社会の構造にも目を向けたい。"
+      },
+      {
+        "replaced": "h553132",
+        "selected": "isbn-9784480438485",
+        "source": "https://www.chikumashobo.co.jp/product/9784480438485/",
+        "reason": "親が思ういい子育てと子どもがどう感じているかは同じとは限らない。毎年のインタビューから、本人の言葉を聞き続ける姿勢を考えたい。"
+      }
+    ],
+    "reviewed": "2026-12-29",
+    "after": [
+      "isbn-9784480511638",
+      "isbn-9784480077691",
+      "isbn-9784480438485"
+    ]
+  },
+  "n070-08|understand": {
+    "before": [],
+    "changes": [
+      {
+        "selected": "isbn-9784480432902",
+        "source": "https://www.chikumashobo.co.jp/product/9784480432902/",
+        "reason": "強く叱ったあとに後悔することが続くなら、子どもの行動に反応して生じた自分の怒りをどう扱うか、段階を追って考えたい。"
+      },
+      {
+        "selected": "isbn-9784480072184",
+        "source": "https://www.chikumashobo.co.jp/product/9784480072184/",
+        "reason": "いら立ちや不安が強い日に同じ行動でも怒ってしまう理由を、感情が生まれる仕組みから整理したい。"
+      },
+      {
+        "selected": "isbn-9784866001050",
+        "source": "https://www.hanmoto.com/bd/isbn/9784866001050",
+        "reason": "怒り方について子どもと話すとき、親の側も感情を抑えきれないことがあると率直に伝えるきっかけになる絵本を一緒に読みたい。"
+      }
+    ],
+    "reviewed": "2026-12-29",
+    "after": [
+      "isbn-9784480432902",
+      "isbn-9784480072184",
+      "isbn-9784866001050"
+    ]
+  },
+  "n075-08|understand": {
+    "before": [],
+    "changes": [
+      {
+        "selected": "isbn-9784750514871",
+        "source": "https://www.hanmoto.com/bd/isbn/9784750514871",
+        "reason": "年齢差のある二人に同じ遊び方を期待するより、風を追ってそれぞれの発見をする姉弟の物語から、一緒に楽しめる体験を想像したい。"
+      },
+      {
+        "selected": "isbn-9784751529515",
+        "source": "https://www.hanmoto.com/bd/isbn/9784751529515",
+        "reason": "年下の子が上の子といつも一緒にいたがるとき、姉妹の距離が成長とともに変わる絵本から、それぞれの気持ちを考えたい。"
+      },
+      {
+        "selected": "isbn-9784491053936",
+        "source": "https://www.hanmoto.com/bd/isbn/9784491053936",
+        "reason": "上の子にいつも譲らせたり、逆に下の子をかばったりしないため、実際の兄弟げんかをめぐる親子の会話から関わり方を見直したい。"
+      }
+    ],
+    "reviewed": "2026-12-29",
+    "after": [
+      "isbn-9784750514871",
+      "isbn-9784751529515",
+      "isbn-9784491053936"
+    ]
+  },
+  "n082-03|change": {
+    "before": [],
+    "changes": [
+      {
+        "selected": "isbn-9784005010011",
+        "source": "https://www.hanmoto.com/bd/isbn/9784005010011",
+        "reason": "汚れてから仕方なく掃除するという気分を変えたいなら、公共トイレを日々清掃する仕事の工夫や誇りを知り、取り組む意味を見つけたい。"
+      },
+      {
+        "selected": "isbn-9784884162009",
+        "source": "https://www.hanmoto.com/bd/isbn/9784884162009",
+        "reason": "汚れが落ちるか不安で掃除を後回しにするとき、洗浄の仕組みや場所に合う方法を知り、使う道具や作業を選ぶ参考にしたい。"
+      },
+      {
+        "selected": "isbn-9784480873712",
+        "source": "https://www.chikumashobo.co.jp/product/9784480873712/",
+        "reason": "部屋を一度に全部掃除しなければと考えて動けなくなるなら、家事を細かな手順に分け、短い時間でもできる作業を決めたい。"
+      }
+    ],
+    "reviewed": "2026-12-29",
+    "after": [
+      "isbn-9784005010011",
+      "isbn-9784884162009",
+      "isbn-9784480873712"
+    ]
+  },
+  "n086-04|change": {
+    "before": [],
+    "changes": [
+      {
+        "selected": "isbn-9784534061294",
+        "source": "https://www.hanmoto.com/bd/isbn/9784534061294",
+        "reason": "夜遅くまで目が冴えてしまう理由を、睡眠の仕組みと日中の過ごし方から考え、就寝前の行動を見直したい。"
+      },
+      {
+        "selected": "isbn-9784770900807",
+        "source": "https://www.hanmoto.com/bd/isbn/9784770900807",
+        "reason": "寝つく時間を変えようとしても続かないなら、まず部屋の光や寝具、体内時計などのどこに難しさがあるかをチェックしてみたい。"
+      },
+      {
+        "selected": "isbn-9784788511903",
+        "source": "https://www.hanmoto.com/bd/isbn/9784788511903",
+        "reason": "夜更かしを意思の弱さだけで捉えず、朝と夜の光の効果や食事の時刻が生活リズムにどう関わるかを理解したい。"
+      }
+    ],
+    "reviewed": "2026-12-29",
+    "after": [
+      "isbn-9784534061294",
+      "isbn-9784770900807",
+      "isbn-9784788511903"
+    ]
   }
 }

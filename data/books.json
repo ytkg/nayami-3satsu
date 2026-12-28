@@ -13559,33 +13559,6 @@
       "pages": 256
     }
   },
-  "isbn-9784480878786": {
-    "title": "子育ては諭吉に学べ！",
-    "author": "齋藤孝",
-    "url": "https://www.chikumashobo.co.jp/product/9784480878786/",
-    "amazon": "https://www.amazon.co.jp/dp/4480878785",
-    "cover": {
-      "credit": "齋藤孝『子育ては諭吉に学べ！』（筑摩書房刊）",
-      "evidence": "https://www.chikumashobo.co.jp/contact/",
-      "file": "9784480878786.jpg",
-      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480878786.jpg",
-      "publisher": "筑摩書房",
-      "source": "https://www.chikumashobo.co.jp/product/9784480878786/",
-      "review_status": "allowed-book-introduction",
-      "checked": "2026-12-25",
-      "rights_url": "https://www.chikumashobo.co.jp/contact/",
-      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途",
-      "sha256": "b87442d372d26c46c5c737da121512ab7fa5be01c33bf417654018d178bd5a38",
-      "width": 827,
-      "height": 1200
-    },
-    "metadata": {
-      "isbn": "978-4-480-87878-6",
-      "format": "四六判",
-      "published": "2014-08-25",
-      "pages": 208
-    }
-  },
   "isbn-9784480832245": {
     "title": "君になってあげる",
     "author": "チョ・ナムジュ／すんみ／小山内園子",
@@ -26975,6 +26948,202 @@
       "published": "2026-07-20",
       "pages": 232,
       "pages_source": "https://www.hanmoto.com/bd/isbn/9784908957383"
+    }
+  },
+  "isbn-9784866001050": {
+    "title": "ぼくがおこるとおこること アンガーマネジメントのえほん",
+    "author": "塚本やすし 文・絵",
+    "url": "https://www.hanmoto.com/bd/isbn/9784866001050",
+    "amazon": "https://www.amazon.co.jp/dp/4866001054",
+    "cover": {
+      "credit": "塚本やすし 文・絵『ぼくがおこるとおこること アンガーマネジメントのえほん』（冨山房インターナショナル刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784866001050",
+      "file": "9784866001050.jpg",
+      "image": "https://img.hanmoto.com/bd/img/9784866001050_600.jpg?lastupdated=2024-02-07T10%3A11%3A15%2B09%3A00",
+      "publisher": "冨山房インターナショナル",
+      "source": "https://www.hanmoto.com/bd/isbn/9784866001050",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNで書影利用可・連絡不要を確認。無加工の原画像と書名・全著訳者・出版社の出典を本紹介に掲載。",
+      "sha256": "2e7e881822776abb633dcc26be60ff910812bdb3d53d0a1ec6b1b1da00819eeb",
+      "width": 600,
+      "height": 746
+    },
+    "metadata": {
+      "isbn": "9784866001050",
+      "format": "単行本",
+      "published": "2022-04-05",
+      "pages": 34,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784866001050"
+    }
+  },
+  "isbn-9784750514871": {
+    "title": "かぜ",
+    "author": "イブ・スパング・オルセン 著・ひだにれいこ 訳",
+    "url": "https://www.hanmoto.com/bd/isbn/9784750514871",
+    "amazon": "https://www.amazon.co.jp/dp/475051487X",
+    "cover": {
+      "credit": "イブ・スパング・オルセン 著・ひだにれいこ 訳『かぜ』（亜紀書房刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784750514871",
+      "file": "9784750514871.jpg",
+      "image": "https://cover.openbd.jp/9784750514871.jpg",
+      "publisher": "亜紀書房",
+      "source": "https://www.hanmoto.com/bd/isbn/9784750514871",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNで書影利用可・連絡不要を確認。無加工の原画像と書名・全著訳者・出版社の出典を本紹介に掲載。",
+      "sha256": "a2130c34a5d8ae7949143d85b3490fa78aa34f1f544bb8677c1aeda4ead8137c",
+      "width": 200,
+      "height": 276
+    },
+    "metadata": {
+      "isbn": "9784750514871",
+      "format": "単行本",
+      "published": "2016-10-25",
+      "pages": 32,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784750514871"
+    }
+  },
+  "isbn-9784005010011": {
+    "title": "ボクは日本一かっこいいトイレ清掃員",
+    "author": "大井朋幸 著",
+    "url": "https://www.hanmoto.com/bd/isbn/9784005010011",
+    "amazon": "https://www.amazon.co.jp/dp/4005010016",
+    "cover": {
+      "credit": "大井朋幸 著『ボクは日本一かっこいいトイレ清掃員』（岩波書店刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784005010011",
+      "file": "9784005010011.jpg",
+      "image": "https://img.hanmoto.com/bd/img/9784005010011_600.jpg?lastupdated=2025-06-18T11%3A22%3A20%2B09%3A00",
+      "publisher": "岩波書店",
+      "source": "https://www.hanmoto.com/bd/isbn/9784005010011",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNで書影利用可・連絡不要を確認。無加工の原画像と書名・全著訳者・出版社の出典を本紹介に掲載。",
+      "sha256": "7e11f4d61d2151f3ac3669695d71fa088c2528b956e8026ed637f676210866fd",
+      "width": 600,
+      "height": 940
+    },
+    "metadata": {
+      "isbn": "9784005010011",
+      "format": "岩波ジュニア新書",
+      "published": "2025-06-24",
+      "pages": 212,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784005010011"
+    }
+  },
+  "isbn-9784884162009": {
+    "title": "アルカリと酸で洗う本 洗濯と掃除、そしてキッチン",
+    "author": "生活と科学社「石鹸百科」 監・西村しのぶ 挿画",
+    "url": "https://www.hanmoto.com/bd/isbn/9784884162009",
+    "amazon": "https://www.amazon.co.jp/dp/4884162005",
+    "cover": {
+      "credit": "生活と科学社「石鹸百科」 監・西村しのぶ 挿画『アルカリと酸で洗う本 洗濯と掃除、そしてキッチン』（せせらぎ出版刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784884162009",
+      "file": "9784884162009.jpg",
+      "image": "https://cover.openbd.jp/9784884162009.jpg",
+      "publisher": "せせらぎ出版",
+      "source": "https://www.hanmoto.com/bd/isbn/9784884162009",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNで書影利用可・連絡不要を確認。無加工の原画像と書名・全著訳者・出版社の出典を本紹介に掲載。",
+      "sha256": "f7d68d94ade524b5dc8aae548034adfd4d58aaa3c9d070b85b828b4ecb5b1b44",
+      "width": 200,
+      "height": 284
+    },
+    "metadata": {
+      "isbn": "9784884162009",
+      "format": "単行本",
+      "published": "2011-05-01",
+      "pages": 103,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784884162009"
+    }
+  },
+  "isbn-9784534061294": {
+    "title": "すごく使える睡眠学テクニック",
+    "author": "櫻井武 著",
+    "url": "https://www.hanmoto.com/bd/isbn/9784534061294",
+    "amazon": "https://www.amazon.co.jp/dp/4534061293",
+    "cover": {
+      "credit": "櫻井武 著『すごく使える睡眠学テクニック』（日本実業出版社刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784534061294",
+      "file": "9784534061294.jpg",
+      "image": "https://img.hanmoto.com/bd/img/9784534061294_600.jpg?lastupdated=2024-08-16T10%3A08%3A40%2B09%3A00",
+      "publisher": "日本実業出版社",
+      "source": "https://www.hanmoto.com/bd/isbn/9784534061294",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNで書影利用可・連絡不要を確認。無加工の原画像と書名・全著訳者・出版社の出典を本紹介に掲載。",
+      "sha256": "fbffac89eefa56aa9a480418bef475519665b7dadbf544ef84d6fbccda49cdf5",
+      "width": 600,
+      "height": 868
+    },
+    "metadata": {
+      "isbn": "9784534061294",
+      "format": "単行本",
+      "published": "2024-08-30",
+      "pages": 224,
+      "pages_source": "https://www.njg.co.jp/book/9784534061294/"
+    }
+  },
+  "isbn-9784770900807": {
+    "title": "スリトレ すぐに試せるぐっすり睡眠法",
+    "author": "ヒラノマリ 著",
+    "url": "https://www.hanmoto.com/bd/isbn/9784770900807",
+    "amazon": "https://www.amazon.co.jp/dp/4770900805",
+    "cover": {
+      "credit": "ヒラノマリ 著『スリトレ すぐに試せるぐっすり睡眠法』（虹有社刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784770900807",
+      "file": "9784770900807.jpg",
+      "image": "https://cover.openbd.jp/9784770900807.jpg",
+      "publisher": "虹有社",
+      "source": "https://www.hanmoto.com/bd/isbn/9784770900807",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNで書影利用可・連絡不要を確認。無加工の原画像と書名・全著訳者・出版社の出典を本紹介に掲載。",
+      "sha256": "f831e152fdd0ecbe493f25e6ca330d3f471fcec227483c0002613fbb7fef5eed",
+      "width": 200,
+      "height": 294
+    },
+    "metadata": {
+      "isbn": "9784770900807",
+      "format": "単行本",
+      "published": "2024-07-30",
+      "pages": 224,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784770900807"
+    }
+  },
+  "isbn-9784883929658": {
+    "title": "イラストでよくわかる かんたん片づけ術",
+    "author": "ミニマル 著・BLOCKBASTER 著",
+    "url": "https://www.hanmoto.com/bd/isbn/9784883929658",
+    "amazon": "https://www.amazon.co.jp/dp/4883929655",
+    "cover": {
+      "credit": "ミニマル 著・BLOCKBASTER 著『イラストでよくわかる かんたん片づけ術』（彩図社刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784883929658",
+      "file": "9784883929658.jpg",
+      "image": "https://cover.openbd.jp/9784883929658.jpg",
+      "publisher": "彩図社",
+      "source": "https://www.hanmoto.com/bd/isbn/9784883929658",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNで書影利用可・連絡不要を確認。無加工の原画像と書名・全著訳者・出版社の出典を本紹介に掲載。",
+      "sha256": "747eaf08dd4204aee24ff51cc4b33581b5b6ec0e009e9aab49993be89cbec3c1",
+      "width": 200,
+      "height": 295
+    },
+    "metadata": {
+      "isbn": "9784883929658",
+      "format": "単行本",
+      "published": "2014-01-07",
+      "pages": 128,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784883929658"
     }
   }
 }
