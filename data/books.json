@@ -24759,5 +24759,173 @@
       "pages": 256,
       "pages_source": "https://www.hanmoto.com/bd/isbn/9784902800678"
     }
+  },
+  "isbn-9784000223201": {
+    "title": "エデンの裏庭",
+    "author": "吉田篤弘 著",
+    "url": "https://www.hanmoto.com/bd/isbn/9784000223201",
+    "amazon": "https://www.amazon.co.jp/dp/4000223208",
+    "cover": {
+      "credit": "吉田篤弘 著『エデンの裏庭』（岩波書店刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784000223201",
+      "file": "9784000223201.jpg",
+      "image": "https://img.hanmoto.com/bd/img/9784000223201_600.jpg?lastupdated=2026-01-20T11%3A20%3A02%2B09%3A00",
+      "publisher": "岩波書店",
+      "source": "https://www.hanmoto.com/bd/isbn/9784000223201",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-28",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNで書影利用可・連絡不要を確認。無加工の原画像と書名・全著訳者・出版社の出典を本紹介に掲載。",
+      "sha256": "5412524b2b24f80b3f2e85e37bde564bcdd2fc1d241fc4d97eb8b14d23eb1e1f",
+      "width": 600,
+      "height": 865
+    },
+    "metadata": {
+      "isbn": "9784000223201",
+      "format": "単行本",
+      "published": "2026-01-27",
+      "pages": 206,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784000223201"
+    }
+  },
+  "isbn-9784480436917": {
+    "title": "遠くの街に犬の吠える",
+    "author": "吉田篤弘 著",
+    "url": "https://www.chikumashobo.co.jp/product/9784480436917/",
+    "amazon": "https://www.amazon.co.jp/dp/448043691X",
+    "cover": {
+      "credit": "吉田篤弘 著『遠くの街に犬の吠える』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480436917.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480436917.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480436917/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-28",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途。",
+      "sha256": "dfc18e009ca3f7b6896b50f40838783c96df961dd398672908edae1914528934",
+      "width": 851,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "9784480436917",
+      "format": "ちくま文庫",
+      "published": "2020-09-10",
+      "pages": 256,
+      "pages_source": "https://www.chikumashobo.co.jp/product/9784480436917/"
+    }
+  },
+  "isbn-9784101255828": {
+    "title": "百年の散歩",
+    "author": "多和田葉子 著",
+    "url": "https://www.shinchosha.co.jp/book/125582/",
+    "amazon": "https://www.amazon.co.jp/dp/4101255822",
+    "cover": {
+      "credit": "多和田葉子 著『百年の散歩』（新潮文庫刊）",
+      "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+      "file": "9784101255828.jpg",
+      "image": "https://www.shinchosha.co.jp/images_v2/book/cover/125582/125582_xl.jpg",
+      "publisher": "新潮社",
+      "source": "https://www.shinchosha.co.jp/book/125582/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-28",
+      "rights_url": "https://www.shinchosha.co.jp/help/ask.html",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・新潮文庫刊の出典を近接表示する本の紹介用途。",
+      "sha256": "2683fcd2ab18e74ab3d92836a54324118392bc334a997fa1e5661004c6bb15b8",
+      "width": 425,
+      "height": 600
+    },
+    "metadata": {
+      "isbn": "9784101255828",
+      "format": "新潮文庫",
+      "published": "2019-12-25",
+      "pages": 304,
+      "pages_source": "https://www.shinchosha.co.jp/book/125582/"
+    }
+  },
+  "isbn-9784480424938": {
+    "title": "神も仏もありませぬ",
+    "author": "佐野洋子 著",
+    "url": "https://www.chikumashobo.co.jp/product/9784480424938/",
+    "amazon": "https://www.amazon.co.jp/dp/4480424938",
+    "cover": {
+      "credit": "佐野洋子 著『神も仏もありませぬ』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480424938.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480424938.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480424938/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-28",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途。",
+      "sha256": "f16cad485d99845b65f3097a0d8b91dd6c55a1b1788533620aba52918b673011",
+      "width": 852,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "9784480424938",
+      "format": "ちくま文庫",
+      "published": "2008-11-10",
+      "pages": 240,
+      "pages_source": "https://www.chikumashobo.co.jp/product/9784480424938/"
+    }
+  },
+  "isbn-9784480440136": {
+    "title": "となりのリブちゃん",
+    "author": "田村セツコ 著",
+    "url": "https://www.chikumashobo.co.jp/product/9784480440136/",
+    "amazon": "https://www.amazon.co.jp/dp/4480440135",
+    "cover": {
+      "credit": "田村セツコ 著『となりのリブちゃん』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480440136.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480440136.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480440136/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-28",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途。",
+      "sha256": "fd4d8daf62ca8eb3343919ca27db159088fbf3ce05ee1a14bf5148e5b5fb7a8c",
+      "width": 852,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "9784480440136",
+      "format": "ちくま文庫",
+      "published": "2025-04-10",
+      "pages": 192,
+      "pages_source": "https://www.chikumashobo.co.jp/product/9784480440136/"
+    }
+  },
+  "isbn-9784101022314": {
+    "title": "樽とタタン",
+    "author": "中島京子 著",
+    "url": "https://www.shinchosha.co.jp/book/102231/",
+    "amazon": "https://www.amazon.co.jp/dp/4101022313",
+    "cover": {
+      "credit": "中島京子 著『樽とタタン』（新潮文庫刊）",
+      "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+      "file": "9784101022314.jpg",
+      "image": "https://www.shinchosha.co.jp/images_v2/book/cover/102231/102231_xl.jpg",
+      "publisher": "新潮社",
+      "source": "https://www.shinchosha.co.jp/book/102231/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-28",
+      "rights_url": "https://www.shinchosha.co.jp/help/ask.html",
+      "conditions": "公式書影を加工せず、書名・全著訳者名・新潮文庫刊の出典を近接表示する本の紹介用途。",
+      "sha256": "e1e88da82d0f1c3caa4a79f3b87e38f86a6e16623fb24892abc33659205b7864",
+      "width": 421,
+      "height": 600
+    },
+    "metadata": {
+      "isbn": "9784101022314",
+      "format": "新潮文庫",
+      "published": "2020-08-28",
+      "pages": 256,
+      "pages_source": "https://www.shinchosha.co.jp/book/102231/"
+    }
   }
 }
