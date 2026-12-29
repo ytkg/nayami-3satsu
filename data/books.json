@@ -12749,33 +12749,6 @@
       "pages": 320
     }
   },
-  "isbn-9784480069153": {
-    "title": "長生きしても報われない社会 ——在宅医療・介護の真実",
-    "author": "山岡淳一郎",
-    "url": "https://www.chikumashobo.co.jp/product/9784480069153/",
-    "amazon": "https://www.amazon.co.jp/dp/4480069151",
-    "cover": {
-      "credit": "山岡淳一郎『長生きしても報われない社会 ——在宅医療・介護の真実』（筑摩書房刊）",
-      "evidence": "https://www.chikumashobo.co.jp/contact/",
-      "file": "9784480069153.jpg",
-      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480069153.jpg",
-      "publisher": "筑摩書房",
-      "source": "https://www.chikumashobo.co.jp/product/9784480069153/",
-      "review_status": "allowed-book-introduction",
-      "checked": "2026-12-25",
-      "rights_url": "https://www.chikumashobo.co.jp/contact/",
-      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途",
-      "sha256": "6b79e653a5b257da4898125fa716b9b7f5445e77b5e964001394d0ed8962c4bb",
-      "width": 735,
-      "height": 1200
-    },
-    "metadata": {
-      "isbn": "978-4-480-06915-3",
-      "format": "新書判",
-      "published": "2016-09-05",
-      "pages": 256
-    }
-  },
   "isbn-9784480095817": {
     "title": "私たちはどう生きるべきか",
     "author": "ピーター・シンガー／山内友三郎",
@@ -12909,33 +12882,6 @@
       "format": "新書判",
       "published": "2019-10-07",
       "pages": 288
-    }
-  },
-  "isbn-9784480689740": {
-    "title": "介護のススメ！ ——希望と創造の老人ケア入門",
-    "author": "三好春樹",
-    "url": "https://www.chikumashobo.co.jp/product/9784480689740/",
-    "amazon": "https://www.amazon.co.jp/dp/4480689745",
-    "cover": {
-      "credit": "三好春樹『介護のススメ！ ——希望と創造の老人ケア入門』（筑摩書房刊）",
-      "evidence": "https://www.chikumashobo.co.jp/contact/",
-      "file": "9784480689740.jpg",
-      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480689740.jpg",
-      "publisher": "筑摩書房",
-      "source": "https://www.chikumashobo.co.jp/product/9784480689740/",
-      "review_status": "allowed-book-introduction",
-      "checked": "2026-12-25",
-      "rights_url": "https://www.chikumashobo.co.jp/contact/",
-      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途",
-      "sha256": "28c60fac23f11667cb540013bdef0581eaccd6f0ae43656dd47e01afa7dee3ee",
-      "width": 735,
-      "height": 1200
-    },
-    "metadata": {
-      "isbn": "978-4-480-68974-0",
-      "format": "新書判",
-      "published": "2016-12-05",
-      "pages": 208
     }
   },
   "isbn-9784480076489": {
@@ -28522,6 +28468,174 @@
       "published": "2021-12-07",
       "pages": 208,
       "pages_source": "https://www.chikumashobo.co.jp/product/9784480684141/"
+    }
+  },
+  "isbn-9784866161532": {
+    "title": "世界一隅々まで書いた認知行動療法・問題解決法の本",
+    "author": "伊藤絵美",
+    "url": "https://www.hanmoto.com/bd/isbn/9784866161532",
+    "amazon": "https://www.amazon.co.jp/dp/4866161531",
+    "cover": {
+      "credit": "伊藤絵美『世界一隅々まで書いた認知行動療法・問題解決法の本』（遠見書房刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784866161532",
+      "file": "9784866161532.jpg",
+      "image": "https://img.hanmoto.com/bd/img/9784866161532_600.jpg?lastupdated=2022-12-22T12%3A00%3A52%2B09%3A00",
+      "publisher": "遠見書房",
+      "source": "https://www.hanmoto.com/bd/isbn/9784866161532",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムのISBN詳細で書影利用可・連絡不要を同日確認。原画像無加工、書名・全著訳者・出版社の出典を近接表示。",
+      "sha256": "c355567ef9e2dcec5a7225c38eb429d7cf97f8fc90d72520f85849df8f0d879d",
+      "width": 600,
+      "height": 840
+    },
+    "metadata": {
+      "isbn": "9784866161532",
+      "format": "単行本",
+      "published": "2022-10-03",
+      "pages": 144,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784866161532"
+    }
+  },
+  "isbn-9784101132181": {
+    "title": "恍惚の人",
+    "author": "有吉佐和子",
+    "url": "https://www.shinchosha.co.jp/book/113218/",
+    "amazon": "https://www.amazon.co.jp/dp/4101132186",
+    "cover": {
+      "credit": "有吉佐和子『恍惚の人』（新潮社刊）",
+      "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+      "file": "9784101132181.jpg",
+      "image": "https://www.shinchosha.co.jp/images_v2/book/cover/113218/113218_xl.jpg",
+      "publisher": "新潮社",
+      "source": "https://www.shinchosha.co.jp/book/113218/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.shinchosha.co.jp/help/ask.html",
+      "conditions": "出版社の書籍紹介用公式書影の条件を同日確認済み。原画像無加工、書名・全著訳者・出版社の出典を近接表示。",
+      "sha256": "9df701f412782e8c6a83d36df14506d487c362df567a48de837a5e664f4acc05",
+      "width": 422,
+      "height": 600
+    },
+    "metadata": {
+      "isbn": "9784101132181",
+      "format": "新潮文庫",
+      "published": "1982-05-27",
+      "pages": 448,
+      "pages_source": "https://www.shinchosha.co.jp/book/113218/"
+    }
+  },
+  "isbn-9784480439963": {
+    "title": "父の乳",
+    "author": "獅子文六 著／岩田敦夫 解説",
+    "url": "https://www.chikumashobo.co.jp/product/9784480439963/",
+    "amazon": "https://www.amazon.co.jp/dp/448043996X",
+    "cover": {
+      "credit": "獅子文六 著／岩田敦夫 解説『父の乳』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480439963.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480439963.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480439963/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "出版社の書籍紹介用公式書影の条件を同日確認済み。原画像無加工、書名・全著訳者・出版社の出典を近接表示。",
+      "sha256": "8bf07f59b03d9fb3548b59e34c9bb451ec14de3f7bf3061c4beaa0b553417cf2",
+      "width": 852,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "9784480439963",
+      "format": "ちくま文庫",
+      "published": "2024-12-10",
+      "pages": 672,
+      "pages_source": "https://www.chikumashobo.co.jp/product/9784480439963/"
+    }
+  },
+  "isbn-9784104350032": {
+    "title": "住宅読本",
+    "author": "中村好文",
+    "url": "https://www.shinchosha.co.jp/book/435003/",
+    "amazon": "https://www.amazon.co.jp/dp/4104350036",
+    "cover": {
+      "credit": "中村好文『住宅読本』（新潮社刊）",
+      "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+      "file": "9784104350032.jpg",
+      "image": "https://www.shinchosha.co.jp/images_v2/book/cover/435003/435003_xl.jpg",
+      "publisher": "新潮社",
+      "source": "https://www.shinchosha.co.jp/book/435003/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.shinchosha.co.jp/help/ask.html",
+      "conditions": "出版社の書籍紹介用公式書影の条件を同日確認済み。原画像無加工、書名・全著訳者・出版社の出典を近接表示。",
+      "sha256": "42eba83728786fee6219c2413d97528af740e1eb0ee9f6c715a843dff4a5fbae",
+      "width": 200,
+      "height": 280
+    },
+    "metadata": {
+      "isbn": "9784104350032",
+      "format": "単行本",
+      "published": "2004-06-20",
+      "pages": 128,
+      "pages_source": "https://www.shinchosha.co.jp/book/435003/"
+    }
+  },
+  "isbn-9784101360645": {
+    "title": "無人島のふたり―120日以上生きなくちゃ日記―",
+    "author": "山本文緒 著／角田光代 解説",
+    "url": "https://www.shinchosha.co.jp/book/136064/",
+    "amazon": "https://www.amazon.co.jp/dp/4101360642",
+    "cover": {
+      "credit": "山本文緒 著／角田光代 解説『無人島のふたり―120日以上生きなくちゃ日記―』（新潮社刊）",
+      "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+      "file": "9784101360645.jpg",
+      "image": "https://www.shinchosha.co.jp/images_v2/book/cover/136064/136064_xl.jpg",
+      "publisher": "新潮社",
+      "source": "https://www.shinchosha.co.jp/book/136064/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.shinchosha.co.jp/help/ask.html",
+      "conditions": "出版社の書籍紹介用公式書影の条件を同日確認済み。原画像無加工、書名・全著訳者・出版社の出典を近接表示。",
+      "sha256": "3646015c89f4bba41538788b1edc2eba33765dab9c4dd2a912f031720e62248a",
+      "width": 422,
+      "height": 600
+    },
+    "metadata": {
+      "isbn": "9784101360645",
+      "format": "新潮文庫",
+      "published": "2024-09-30",
+      "pages": 192,
+      "pages_source": "https://www.shinchosha.co.jp/book/136064/"
+    }
+  },
+  "isbn-9784101005164": {
+    "title": "陰翳礼讃・文章読本",
+    "author": "谷崎潤一郎 著／筒井康隆 解説",
+    "url": "https://www.shinchosha.co.jp/book/100516/",
+    "amazon": "https://www.amazon.co.jp/dp/4101005168",
+    "cover": {
+      "credit": "谷崎潤一郎 著／筒井康隆 解説『陰翳礼讃・文章読本』（新潮社刊）",
+      "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+      "file": "9784101005164.jpg",
+      "image": "https://www.shinchosha.co.jp/images_v2/book/cover/100516/100516_xl.jpg",
+      "publisher": "新潮社",
+      "source": "https://www.shinchosha.co.jp/book/100516/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.shinchosha.co.jp/help/ask.html",
+      "conditions": "出版社の書籍紹介用公式書影の条件を同日確認済み。原画像無加工、書名・全著訳者・出版社の出典を近接表示。",
+      "sha256": "2e98a8950066448421101933bff5c305eea63f4dff72dd0a47ed0cc04f520f55",
+      "width": 351,
+      "height": 500
+    },
+    "metadata": {
+      "isbn": "9784101005164",
+      "format": "新潮文庫",
+      "published": "2016-07-28",
+      "pages": 352,
+      "pages_source": "https://www.shinchosha.co.jp/book/100516/"
     }
   }
 }
