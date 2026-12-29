@@ -28383,5 +28383,145 @@
       "pages": 220,
       "pages_source": "https://www.hanmoto.com/bd/isbn/9784750517780"
     }
+  },
+  "isbn-9784101132068": {
+    "title": "華岡青洲の妻",
+    "author": "有吉佐和子",
+    "url": "https://www.shinchosha.co.jp/book/113206/",
+    "amazon": "https://www.amazon.co.jp/dp/4101132062",
+    "cover": {
+      "credit": "有吉佐和子『華岡青洲の妻』（新潮社刊）",
+      "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+      "file": "9784101132068.jpg",
+      "image": "https://www.shinchosha.co.jp/images_v2/book/cover/113206/113206_xl.jpg",
+      "publisher": "新潮社",
+      "source": "https://www.shinchosha.co.jp/book/113206/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.shinchosha.co.jp/help/ask.html",
+      "conditions": "出版社の書籍紹介用公式書影の条件を同日確認済み。原画像無加工、書名・全著訳者・出版社の出典を近接表示。",
+      "sha256": "8a47dcae0683029d3561f5ebd6e477c05683212f9e22a8475d5ad4e9a1e6ff8e",
+      "width": 422,
+      "height": 600
+    },
+    "metadata": {
+      "isbn": "9784101132068",
+      "format": "新潮文庫",
+      "published": "1970-02-03",
+      "pages": 256,
+      "pages_source": "https://www.shinchosha.co.jp/book/113206/"
+    }
+  },
+  "isbn-9784534060808": {
+    "title": "【新版】論文・レポートの基本",
+    "author": "石黒圭",
+    "url": "https://www.hanmoto.com/bd/isbn/9784534060808",
+    "amazon": "https://www.amazon.co.jp/dp/4534060807",
+    "cover": {
+      "credit": "石黒圭『【新版】論文・レポートの基本』（日本実業出版社刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784534060808",
+      "file": "9784534060808.jpg",
+      "image": "https://img.hanmoto.com/bd/img/9784534060808_600.jpg?lastupdated=2024-02-05T16%3A07%3A21%2B09%3A00",
+      "publisher": "日本実業出版社",
+      "source": "https://www.hanmoto.com/bd/isbn/9784534060808",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムのISBN詳細で書影利用可・連絡不要を同日確認。原画像無加工、書名・全著訳者・出版社の出典を近接表示。",
+      "sha256": "95d71eeef2d2c2234663106f46874d5e917346f25e092cbea9ef2b889459faf9",
+      "width": 600,
+      "height": 851
+    },
+    "metadata": {
+      "isbn": "9784534060808",
+      "format": "単行本",
+      "published": "2024-02-16",
+      "pages": 264,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784534060808"
+    }
+  },
+  "isbn-9784106109690": {
+    "title": "ドーパミン中毒",
+    "author": "アンナ・レンブケ 著・恩蔵絢子 訳",
+    "url": "https://www.shinchosha.co.jp/book/610969/",
+    "amazon": "https://www.amazon.co.jp/dp/4106109697",
+    "cover": {
+      "credit": "アンナ・レンブケ 著・恩蔵絢子 訳『ドーパミン中毒』（新潮社刊）",
+      "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+      "file": "9784106109690.jpg",
+      "image": "https://www.shinchosha.co.jp/images_v2/book/cover/610969/610969_xl.jpg",
+      "publisher": "新潮社",
+      "source": "https://www.shinchosha.co.jp/book/610969/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.shinchosha.co.jp/help/ask.html",
+      "conditions": "出版社の書籍紹介用公式書影の条件を同日確認済み。原画像無加工、書名・全著訳者・出版社の出典を近接表示。",
+      "sha256": "4c9eb671ad02f0595e58714a97e9b5c92286294d7e2a2ace8893b98d54ba0948",
+      "width": 375,
+      "height": 600
+    },
+    "metadata": {
+      "isbn": "9784106109690",
+      "format": "新潮新書",
+      "published": "2022-10-15",
+      "pages": 320,
+      "pages_source": "https://www.shinchosha.co.jp/book/610969/"
+    }
+  },
+  "isbn-9784480684936": {
+    "title": "東大ファッション論集中講義",
+    "author": "平芳裕子",
+    "url": "https://www.chikumashobo.co.jp/product/9784480684936/",
+    "amazon": "https://www.amazon.co.jp/dp/448068493X",
+    "cover": {
+      "credit": "平芳裕子『東大ファッション論集中講義』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480684936.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480684936.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480684936/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "出版社の書籍紹介用公式書影の条件を同日確認済み。原画像無加工、書名・全著訳者・出版社の出典を近接表示。",
+      "sha256": "88c796ea0e7cae83243152fbc5882e0dc8415826615dc74e88e84c4587a4b746",
+      "width": 735,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "9784480684936",
+      "format": "ちくまプリマー新書",
+      "published": "2024-09-09",
+      "pages": 256,
+      "pages_source": "https://www.chikumashobo.co.jp/product/9784480684936/"
+    }
+  },
+  "isbn-9784480684141": {
+    "title": "バッチリ身につく 英語の学び方",
+    "author": "倉林秀男",
+    "url": "https://www.chikumashobo.co.jp/product/9784480684141/",
+    "amazon": "https://www.amazon.co.jp/dp/448068414X",
+    "cover": {
+      "credit": "倉林秀男『バッチリ身につく 英語の学び方』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480684141.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480684141.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480684141/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "出版社の書籍紹介用公式書影の条件を同日確認済み。原画像無加工、書名・全著訳者・出版社の出典を近接表示。",
+      "sha256": "7f404181a56a028139d0fa07474783e96eb2dbd6a313bffc22a2340f701123cd",
+      "width": 735,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "9784480684141",
+      "format": "ちくまプリマー新書",
+      "published": "2021-12-07",
+      "pages": 208,
+      "pages_source": "https://www.chikumashobo.co.jp/product/9784480684141/"
+    }
   }
 }
