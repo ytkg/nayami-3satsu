@@ -27820,5 +27820,117 @@
       "pages": 248,
       "pages_source": "https://www.hanmoto.com/bd/isbn/9784534062628"
     }
+  },
+  "isbn-9784910108117": {
+    "title": "本と貝殻 書評／読書論",
+    "author": "管啓次郎 著",
+    "url": "https://www.hanmoto.com/bd/isbn/9784910108117",
+    "amazon": "https://www.amazon.co.jp/dp/4910108114",
+    "cover": {
+      "credit": "管啓次郎 著『本と貝殻 書評／読書論』（コトニ社刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784910108117",
+      "file": "9784910108117.jpg",
+      "image": "https://img.hanmoto.com/bd/img/9784910108117_600.jpg?lastupdated=2026-01-30T14%3A03%3A12%2B09%3A00",
+      "publisher": "コトニ社",
+      "source": "https://www.hanmoto.com/bd/isbn/9784910108117",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNで書影利用可・連絡不要を確認。無加工の原画像と書名・全著訳者・出版社の出典を本紹介に掲載。",
+      "sha256": "46740722ff1bb6c308356f0724402c487bb84c4aa986ed5f948bf470c7ff3c0a",
+      "width": 600,
+      "height": 979
+    },
+    "metadata": {
+      "isbn": "9784910108117",
+      "format": "単行本",
+      "published": "2023-06-16",
+      "pages": 320,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784910108117"
+    }
+  },
+  "isbn-9784763407535": {
+    "title": "高齢者住宅があぶない 介護の現場でいま何が起こっているのか",
+    "author": "濱田孝一 著",
+    "url": "https://www.hanmoto.com/bd/isbn/9784763407535",
+    "amazon": "https://www.amazon.co.jp/dp/4763407538",
+    "cover": {
+      "credit": "濱田孝一 著『高齢者住宅があぶない 介護の現場でいま何が起こっているのか』（花伝社刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784763407535",
+      "file": "9784763407535.jpg",
+      "image": "https://img.hanmoto.com/bd/img/9784763407535_600.jpg?lastupdated=2015-09-16T18%3A16%3A22%2B09%3A00",
+      "publisher": "花伝社",
+      "source": "https://www.hanmoto.com/bd/isbn/9784763407535",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNで書影利用可・連絡不要を確認。無加工の原画像と書名・全著訳者・出版社の出典を本紹介に掲載。",
+      "sha256": "8c67bef56a8ea21353283094da5a0432b1eed9e1411dfffce3a8f1930c966f44",
+      "width": 341,
+      "height": 499
+    },
+    "metadata": {
+      "isbn": "9784763407535",
+      "format": "単行本",
+      "published": "2015-09-11",
+      "pages": 192,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784763407535"
+    }
+  },
+  "isbn-9784106111419": {
+    "title": "介護は傷つく",
+    "author": "村井理子",
+    "url": "https://www.shinchosha.co.jp/book/611141/",
+    "amazon": "https://www.amazon.co.jp/dp/4106111411",
+    "cover": {
+      "credit": "村井理子『介護は傷つく』（新潮社刊）",
+      "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+      "file": "9784106111419.jpg",
+      "image": "https://www.shinchosha.co.jp/images_v2/book/cover/611141/611141_xl.jpg",
+      "publisher": "新潮社",
+      "source": "https://www.shinchosha.co.jp/book/611141/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.shinchosha.co.jp/help/ask.html",
+      "conditions": "出版社の書籍紹介用公式書影の条件を同日確認済み。原画像無加工、書名・著者・出版社の出典を近接表示。",
+      "sha256": "c65d628c8811cdf969177ef6059913bbd04b7258640953ce52ac0af794adc081",
+      "width": 375,
+      "height": 600
+    },
+    "metadata": {
+      "isbn": "9784106111419",
+      "format": "新潮新書",
+      "published": "2026-11-18",
+      "pages": 224,
+      "pages_source": "https://www.shinchosha.co.jp/book/611141/"
+    }
+  },
+  "isbn-9784101202426": {
+    "title": "本屋さんのダイアナ",
+    "author": "柚木麻子",
+    "url": "https://www.shinchosha.co.jp/book/120242/",
+    "amazon": "https://www.amazon.co.jp/dp/4101202427",
+    "cover": {
+      "credit": "柚木麻子『本屋さんのダイアナ』（新潮社刊）",
+      "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+      "file": "9784101202426.jpg",
+      "image": "https://www.shinchosha.co.jp/images_v2/book/cover/120242/120242_xl.jpg",
+      "publisher": "新潮社",
+      "source": "https://www.shinchosha.co.jp/book/120242/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.shinchosha.co.jp/help/ask.html",
+      "conditions": "出版社の書籍紹介用公式書影の条件を同日確認済み。原画像無加工、書名・著者・出版社の出典を近接表示。",
+      "sha256": "2e9d102f95b07492d3c8a009cbd51bf3c89d11bfc98a60b8ace2064504e3e5cf",
+      "width": 421,
+      "height": 600
+    },
+    "metadata": {
+      "isbn": "9784101202426",
+      "format": "新潮文庫",
+      "published": "2016-06-28",
+      "pages": 400,
+      "pages_source": "https://www.shinchosha.co.jp/book/120242/"
+    }
   }
 }
