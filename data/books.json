@@ -27400,5 +27400,145 @@
       "pages": 240,
       "pages_source": "https://www.hanmoto.com/bd/isbn/9784903500546"
     }
+  },
+  "isbn-9784004321385": {
+    "title": "宇野千代 闇と光を走る",
+    "author": "尾形明子 著",
+    "url": "https://www.hanmoto.com/bd/isbn/9784004321385",
+    "amazon": "https://www.amazon.co.jp/dp/4004321387",
+    "cover": {
+      "credit": "尾形明子 著『宇野千代 闇と光を走る』（岩波書店刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784004321385",
+      "file": "9784004321385.jpg",
+      "image": "https://img.hanmoto.com/bd/img/9784004321385_600.jpg?lastupdated=2026-11-12T11%3A16%3A52%2B09%3A00",
+      "publisher": "岩波書店",
+      "source": "https://www.hanmoto.com/bd/isbn/9784004321385",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNで書影利用可・連絡不要を確認。無加工の原画像と書名・全著訳者・出版社の出典を本紹介に掲載。",
+      "sha256": "88f3f1a80944fa4d9ccf14fa7892581703c0f11df7ddc890605260c6e29e7a31",
+      "width": 600,
+      "height": 970
+    },
+    "metadata": {
+      "isbn": "9784004321385",
+      "format": "新書",
+      "published": "2026-11-25",
+      "pages": 238,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784004321385"
+    }
+  },
+  "isbn-9784991516917": {
+    "title": "アメリカで6人育てるって、こういうこと",
+    "author": "横井由美子 著",
+    "url": "https://www.hanmoto.com/bd/isbn/9784991516917",
+    "amazon": "https://www.amazon.co.jp/dp/4991516919",
+    "cover": {
+      "credit": "横井由美子 著『アメリカで6人育てるって、こういうこと』（BP出版刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784991516917",
+      "file": "9784991516917.jpg",
+      "image": "https://cover.openbd.jp/9784991516917.jpg",
+      "publisher": "BP出版",
+      "source": "https://www.hanmoto.com/bd/isbn/9784991516917",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNで書影利用可・連絡不要を確認。無加工の原画像と書名・全著訳者・出版社の出典を本紹介に掲載。",
+      "sha256": "1e682f046ed8765b7ae1f4966c6e72b9e88ae810e72370f4357bd3e64485966a",
+      "width": 200,
+      "height": 281
+    },
+    "metadata": {
+      "isbn": "9784991516917",
+      "format": "単行本",
+      "published": "2026-11-25",
+      "pages": 152,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784991516917"
+    }
+  },
+  "isbn-9784476033908": {
+    "title": "南相馬メドレー",
+    "author": "柳美里 著",
+    "url": "https://www.hanmoto.com/bd/isbn/9784476033908",
+    "amazon": "https://www.amazon.co.jp/dp/4476033903",
+    "cover": {
+      "credit": "柳美里 著『南相馬メドレー』（第三文明社刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784476033908",
+      "file": "9784476033908.jpg",
+      "image": "https://img.hanmoto.com/bd/img/9784476033908_600.jpg?lastupdated=2020-02-14T16%3A24%3A15%2B09%3A00",
+      "publisher": "第三文明社",
+      "source": "https://www.hanmoto.com/bd/isbn/9784476033908",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNで書影利用可・連絡不要を確認。無加工の原画像と書名・全著訳者・出版社の出典を本紹介に掲載。",
+      "sha256": "264f8a74eb6d308451fd1d2631da254b13fe71c04f0460ceba7a7e561b50f2ee",
+      "width": 600,
+      "height": 877
+    },
+    "metadata": {
+      "isbn": "9784476033908",
+      "format": "単行本",
+      "published": "2020-02-27",
+      "pages": 264,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784476033908"
+    }
+  },
+  "isbn-9784865280333": {
+    "title": "いつも来る女の人",
+    "author": "片岡義男 著",
+    "url": "https://www.hanmoto.com/bd/isbn/9784865280333",
+    "amazon": "https://www.amazon.co.jp/dp/4865280332",
+    "cover": {
+      "credit": "片岡義男 著『いつも来る女の人』（左右社刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784865280333",
+      "file": "9784865280333.jpg",
+      "image": "https://cover.openbd.jp/9784865280333.jpg",
+      "publisher": "左右社",
+      "source": "https://www.hanmoto.com/bd/isbn/9784865280333",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNで書影利用可・連絡不要を確認。無加工の原画像と書名・全著訳者・出版社の出典を本紹介に掲載。",
+      "sha256": "875f067c35a1f8f12921b6aba105f98865cb76822cf061cf805465e6dc1031b9",
+      "width": 200,
+      "height": 294
+    },
+    "metadata": {
+      "isbn": "9784865280333",
+      "format": "単行本",
+      "published": "2021-05-28",
+      "pages": 256,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784865280333"
+    }
+  },
+  "isbn-9784860648237": {
+    "title": "家電は物理学である",
+    "author": "横川淳 著",
+    "url": "https://www.hanmoto.com/bd/isbn/9784860648237",
+    "amazon": "https://www.amazon.co.jp/dp/4860648234",
+    "cover": {
+      "credit": "横川淳 著『家電は物理学である』（ベレ出版刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784860648237",
+      "file": "9784860648237.jpg",
+      "image": "https://cover.openbd.jp/9784860648237.jpg",
+      "publisher": "ベレ出版",
+      "source": "https://www.hanmoto.com/bd/isbn/9784860648237",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNで書影利用可・連絡不要を確認。無加工の原画像と書名・全著訳者・出版社の出典を本紹介に掲載。",
+      "sha256": "9299b48893e1d1fdc2bff15c6dd141f235902726ae0fa3bde936b37a58b97475",
+      "width": 200,
+      "height": 284
+    },
+    "metadata": {
+      "isbn": "9784860648237",
+      "format": "単行本",
+      "published": "2026-03-27",
+      "pages": 248,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784860648237"
+    }
   }
 }
