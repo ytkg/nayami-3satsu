@@ -28749,5 +28749,117 @@
       "pages": 208,
       "pages_source": "https://www.shinchosha.co.jp/book/610768/"
     }
+  },
+  "isbn-9784480441096": {
+    "title": "増補 ネガティヴ・ケイパビリティで生きる 答えを急がず立ち止まる力",
+    "author": "谷川嘉浩 著／朱喜哲 著／杉谷和哉 著／三宅香帆 解説",
+    "url": "https://www.chikumashobo.co.jp/product/9784480441096/",
+    "amazon": "https://www.amazon.co.jp/dp/4480441093",
+    "cover": {
+      "credit": "谷川嘉浩 著／朱喜哲 著／杉谷和哉 著／三宅香帆 解説『増補 ネガティヴ・ケイパビリティで生きる 答えを急がず立ち止まる力』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480441096.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480441096.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480441096/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "出版社の書籍紹介用公式書影の条件を同日確認済み。原画像無加工、書名・全著訳者・出版社の出典を近接表示。",
+      "sha256": "8ffee99f2f3fd13125c3dd7ed335d2ecc94b26c3b050c56f4f427a532cac46ac",
+      "width": 852,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "9784480441096",
+      "format": "ちくま文庫",
+      "published": "2026-06-10",
+      "pages": 432,
+      "pages_source": "https://www.chikumashobo.co.jp/product/9784480441096/"
+    }
+  },
+  "isbn-9784811808604": {
+    "title": "〈公正（フェアネス）〉を乗りこなす 正義の反対は別の正義か",
+    "author": "朱喜哲",
+    "url": "https://www.hanmoto.com/bd/isbn/9784811808604",
+    "amazon": "https://www.amazon.co.jp/dp/4811808606",
+    "cover": {
+      "credit": "朱喜哲『〈公正（フェアネス）〉を乗りこなす 正義の反対は別の正義か』（太郎次郎社エディタス刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784811808604",
+      "file": "9784811808604.jpg",
+      "image": "https://img.hanmoto.com/bd/img/9784811808604_600.jpg",
+      "publisher": "太郎次郎社エディタス",
+      "source": "https://www.hanmoto.com/bd/isbn/9784811808604",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムのISBN詳細で書影利用可・連絡不要を同日確認。原画像無加工、書名・全著訳者・出版社の出典を近接表示。",
+      "sha256": "a21b48476184daa9f4c4bd3a49e05cbde674b1cf22470893ee72ef691c3bee49",
+      "width": 600,
+      "height": 875
+    },
+    "metadata": {
+      "isbn": "9784811808604",
+      "format": "単行本",
+      "published": "2023-09-10",
+      "pages": 272,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784811808604"
+    }
+  },
+  "isbn-9784774406589": {
+    "title": "蒐める人",
+    "author": "南陀楼綾繁 著／金井真紀 イラスト",
+    "url": "https://www.hanmoto.com/bd/isbn/9784774406589",
+    "amazon": "https://www.amazon.co.jp/dp/4774406589",
+    "cover": {
+      "credit": "南陀楼綾繁 著／金井真紀 イラスト『蒐める人』（皓星社刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784774406589",
+      "file": "9784774406589.jpg",
+      "image": "https://img.hanmoto.com/bd/img/9784774406589_600.jpg?lastupdated=2022-08-05T08%3A07%3A28%2B09%3A00",
+      "publisher": "皓星社",
+      "source": "https://www.hanmoto.com/bd/isbn/9784774406589",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムのISBN詳細で書影利用可・連絡不要を同日確認。原画像無加工、書名・全著訳者・出版社の出典を近接表示。",
+      "sha256": "82c6e324ef48cd945acb15c1ba3955b5cd09b5e0484bb68c277ae57eb0804472",
+      "width": 529,
+      "height": 797
+    },
+    "metadata": {
+      "isbn": "9784774406589",
+      "format": "単行本",
+      "published": "2018-08-01",
+      "pages": 264,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784774406589"
+    }
+  },
+  "isbn-9784480685001": {
+    "title": "やさしい日本語ってなんだろう",
+    "author": "岩田一成",
+    "url": "https://www.chikumashobo.co.jp/product/9784480685001/",
+    "amazon": "https://www.amazon.co.jp/dp/4480685006",
+    "cover": {
+      "credit": "岩田一成『やさしい日本語ってなんだろう』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480685001.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480685001.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480685001/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "出版社の書籍紹介用公式書影の条件を同日確認済み。原画像無加工、書名・全著訳者・出版社の出典を近接表示。",
+      "sha256": "8c7b197a921c76a20e0c4a43a89ac2dde945fb887ce372dcfb68e52333d7c904",
+      "width": 735,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "9784480685001",
+      "format": "ちくまプリマー新書",
+      "published": "2024-11-06",
+      "pages": 208,
+      "pages_source": "https://www.chikumashobo.co.jp/product/9784480685001/"
+    }
   }
 }
