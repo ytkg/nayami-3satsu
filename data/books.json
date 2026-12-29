@@ -10427,60 +10427,6 @@
       "pages": 224
     }
   },
-  "isbn-9784480431912": {
-    "title": "貧乏は幸せのはじまり",
-    "author": "岡崎武志",
-    "url": "https://www.chikumashobo.co.jp/product/9784480431912/",
-    "amazon": "https://www.amazon.co.jp/dp/4480431918",
-    "cover": {
-      "credit": "岡崎武志『貧乏は幸せのはじまり』（筑摩書房刊）",
-      "evidence": "https://www.chikumashobo.co.jp/contact/",
-      "file": "9784480431912.jpg",
-      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480431912.jpg",
-      "publisher": "筑摩書房",
-      "source": "https://www.chikumashobo.co.jp/product/9784480431912/",
-      "review_status": "allowed-book-introduction",
-      "checked": "2026-12-25",
-      "rights_url": "https://www.chikumashobo.co.jp/contact/",
-      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途",
-      "sha256": "fb0a3b04b6cfacc1b32b97c88f1efba035067e8bd9b7cb8098c35e383b8d0d9e",
-      "width": 852,
-      "height": 1200
-    },
-    "metadata": {
-      "isbn": "978-4-480-43191-2",
-      "format": "文庫判",
-      "published": "2014-07-09",
-      "pages": 368
-    }
-  },
-  "isbn-9784480434388": {
-    "title": "幸福はただ私の部屋の中だけに",
-    "author": "森茉莉／早川茉莉",
-    "url": "https://www.chikumashobo.co.jp/product/9784480434388/",
-    "amazon": "https://www.amazon.co.jp/dp/4480434380",
-    "cover": {
-      "credit": "森茉莉／早川茉莉『幸福はただ私の部屋の中だけに』（筑摩書房刊）",
-      "evidence": "https://www.chikumashobo.co.jp/contact/",
-      "file": "9784480434388.jpg",
-      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480434388.jpg",
-      "publisher": "筑摩書房",
-      "source": "https://www.chikumashobo.co.jp/product/9784480434388/",
-      "review_status": "allowed-book-introduction",
-      "checked": "2026-12-25",
-      "rights_url": "https://www.chikumashobo.co.jp/contact/",
-      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途",
-      "sha256": "fa322fa1165fbc1797dfa03c5c5c7b635d34a968650769c75d91b986460b9476",
-      "width": 851,
-      "height": 1200
-    },
-    "metadata": {
-      "isbn": "978-4-480-43438-8",
-      "format": "文庫判",
-      "published": "2017-04-06",
-      "pages": 272
-    }
-  },
   "isbn-9784480436078": {
     "title": "年収９０万円でハッピーライフ",
     "author": "大原扁理",
@@ -28268,6 +28214,174 @@
       "published": "2022-01-22",
       "pages": 192,
       "pages_source": "https://www.hanmoto.com/bd/isbn/9784750517223"
+    }
+  },
+  "isbn-9784494008926": {
+    "title": "くれよんのくろくん",
+    "author": "なかやみわ さく・え",
+    "url": "https://www.doshinsha.co.jp/search/info.php?isbn=9784494008926",
+    "amazon": "https://www.amazon.co.jp/dp/4494008923",
+    "cover": {
+      "credit": "なかやみわ さく・え『くれよんのくろくん』（童心社刊）",
+      "evidence": "https://www.doshinsha.co.jp/copyright/",
+      "file": "9784494008926.jpg",
+      "image": "https://www.doshinsha.co.jp/book_imgs/9784494008926.jpg",
+      "publisher": "童心社",
+      "source": "https://www.doshinsha.co.jp/search/info.php?isbn=9784494008926",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.doshinsha.co.jp/copyright/",
+      "conditions": "出版社の書籍紹介用公式書影の条件を同日確認済み。原画像無加工、書名・全著訳者・出版社の出典を近接表示。",
+      "sha256": "1b34e6681e53d1f9f2d23b64d5a7d96c08edfcb4b84b28bc507ad54c3c2dd161",
+      "width": 1500,
+      "height": 1077
+    },
+    "metadata": {
+      "isbn": "9784494008926",
+      "format": "絵本",
+      "published": "2001-10-15",
+      "pages": 32,
+      "pages_source": "https://www.doshinsha.co.jp/search/info.php?isbn=9784494008926"
+    }
+  },
+  "isbn-9784910815596": {
+    "title": "まほうの絵本屋さん 七色の手紙",
+    "author": "小手鞠るい 著／たかすかずみ 絵",
+    "url": "https://www.hanmoto.com/bd/isbn/9784910815596",
+    "amazon": "https://www.amazon.co.jp/dp/4910815597",
+    "cover": {
+      "credit": "小手鞠るい 著／たかすかずみ 絵『まほうの絵本屋さん 七色の手紙』（出版ワークス刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784910815596",
+      "file": "9784910815596.jpg",
+      "image": "https://img.hanmoto.com/bd/img/9784910815596_600.jpg?lastupdated=2025-01-29T10%3A26%3A30%2B09%3A00",
+      "publisher": "出版ワークス",
+      "source": "https://www.hanmoto.com/bd/isbn/9784910815596",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムのISBN詳細で書影利用可・連絡不要を同日確認。原画像無加工、書名・全著訳者・出版社の出典を近接表示。",
+      "sha256": "46730705d1cf340135e5389c6e2f39225cfa7ebc7fd1debc6104512d6e222785",
+      "width": 600,
+      "height": 844
+    },
+    "metadata": {
+      "isbn": "9784910815596",
+      "format": "単行本",
+      "published": "2025-01-30",
+      "pages": 80,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784910815596"
+    }
+  },
+  "isbn-9784751532669": {
+    "title": "タンザナイトの石言葉",
+    "author": "小手鞠るい",
+    "url": "https://www.hanmoto.com/bd/isbn/9784751532669",
+    "amazon": "https://www.amazon.co.jp/dp/4751532669",
+    "cover": {
+      "credit": "小手鞠るい『タンザナイトの石言葉』（あすなろ書房刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784751532669",
+      "file": "9784751532669.jpg",
+      "image": "https://img.hanmoto.com/bd/img/9784751532669_600.jpg?lastupdated=2026-06-24T12%3A15%3A27%2B09%3A00",
+      "publisher": "あすなろ書房",
+      "source": "https://www.hanmoto.com/bd/isbn/9784751532669",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムのISBN詳細で書影利用可・連絡不要を同日確認。原画像無加工、書名・全著訳者・出版社の出典を近接表示。",
+      "sha256": "9ff55b14f8506ae5ee8c893482a7a1091e45b19536b61d8c2f57dff1515b7a7f",
+      "width": 600,
+      "height": 881
+    },
+    "metadata": {
+      "isbn": "9784751532669",
+      "format": "単行本",
+      "published": "2026-04-09",
+      "pages": 200,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784751532669"
+    }
+  },
+  "isbn-9784750517056": {
+    "title": "ハリー、大きな幸せ",
+    "author": "村井理子",
+    "url": "https://www.hanmoto.com/bd/isbn/9784750517056",
+    "amazon": "https://www.amazon.co.jp/dp/4750517054",
+    "cover": {
+      "credit": "村井理子『ハリー、大きな幸せ』（亜紀書房刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784750517056",
+      "file": "9784750517056.jpg",
+      "image": "https://cover.openbd.jp/9784750517056.jpg",
+      "publisher": "亜紀書房",
+      "source": "https://www.hanmoto.com/bd/isbn/9784750517056",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムのISBN詳細で書影利用可・連絡不要を同日確認。原画像無加工、書名・全著訳者・出版社の出典を近接表示。",
+      "sha256": "54b3d8508dfc2a717bd5241a7f4627474cc921b3fa0cacd12a58088d46161af5",
+      "width": 200,
+      "height": 294
+    },
+    "metadata": {
+      "isbn": "9784750517056",
+      "format": "単行本",
+      "published": "2021-08-25",
+      "pages": 176,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784750517056"
+    }
+  },
+  "isbn-9784907349257": {
+    "title": "青の国、うたの国",
+    "author": "俵万智",
+    "url": "https://www.hanmoto.com/bd/isbn/9784907349257",
+    "amazon": "https://www.amazon.co.jp/dp/4907349254",
+    "cover": {
+      "credit": "俵万智『青の国、うたの国』（ハモニカブックス刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784907349257",
+      "file": "9784907349257.jpg",
+      "image": "https://img.hanmoto.com/bd/img/9784907349257_600.jpg?lastupdated=2025-12-22T23%3A37%3A40%2B09%3A00",
+      "publisher": "ハモニカブックス",
+      "source": "https://www.hanmoto.com/bd/isbn/9784907349257",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムのISBN詳細で書影利用可・連絡不要を同日確認。原画像無加工、書名・全著訳者・出版社の出典を近接表示。",
+      "sha256": "3e0bfd51da9831624a6c7dbaa805835d47bc24ca4efd90a8ffa328b6cacb0eca",
+      "width": 600,
+      "height": 880
+    },
+    "metadata": {
+      "isbn": "9784907349257",
+      "format": "単行本",
+      "published": "2023-04-19",
+      "pages": 258,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784907349257"
+    }
+  },
+  "isbn-9784750517780": {
+    "title": "人類学者K",
+    "author": "奥野克巳",
+    "url": "https://www.hanmoto.com/bd/isbn/9784750517780",
+    "amazon": "https://www.amazon.co.jp/dp/475051778X",
+    "cover": {
+      "credit": "奥野克巳『人類学者K』（亜紀書房刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784750517780",
+      "file": "9784750517780.jpg",
+      "image": "https://img.hanmoto.com/bd/img/9784750517780_600.jpg?lastupdated=2023-10-25T08%3A52%3A04%2B09%3A00",
+      "publisher": "亜紀書房",
+      "source": "https://www.hanmoto.com/bd/isbn/9784750517780",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムのISBN詳細で書影利用可・連絡不要を同日確認。原画像無加工、書名・全著訳者・出版社の出典を近接表示。",
+      "sha256": "538f3e80ea67976d42a06be9379cac671dfe461905165d91f888ed9dd5467654",
+      "width": 600,
+      "height": 885
+    },
+    "metadata": {
+      "isbn": "9784750517780",
+      "format": "単行本",
+      "published": "2022-12-20",
+      "pages": 220,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784750517780"
     }
   }
 }
