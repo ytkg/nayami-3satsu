@@ -27540,5 +27540,173 @@
       "pages": 248,
       "pages_source": "https://www.hanmoto.com/bd/isbn/9784860648237"
     }
+  },
+  "isbn-9784909753137": {
+    "title": "デンマーク発 ジェンダー・ステレオタイプから自由になる子育て 多様性と平等を育む10の提案",
+    "author": "セシリエ・ノアゴー 著・さわひろあや 訳",
+    "url": "https://www.hanmoto.com/bd/isbn/9784909753137",
+    "amazon": "https://www.amazon.co.jp/dp/4909753133",
+    "cover": {
+      "credit": "セシリエ・ノアゴー 著・さわひろあや 訳『デンマーク発 ジェンダー・ステレオタイプから自由になる子育て 多様性と平等を育む10の提案』（ヘウレーカ刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784909753137",
+      "file": "9784909753137.jpg",
+      "image": "https://cover.openbd.jp/9784909753137.jpg",
+      "publisher": "ヘウレーカ",
+      "source": "https://www.hanmoto.com/bd/isbn/9784909753137",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNで書影利用可・連絡不要を確認。無加工の原画像と書名・全著訳者・出版社の出典を本紹介に掲載。",
+      "sha256": "851f2bb643433ee495ade445a2c9752de4f2bc6498056b7f4066d7d9b43cf4fc",
+      "width": 200,
+      "height": 294
+    },
+    "metadata": {
+      "isbn": "9784909753137",
+      "format": "単行本",
+      "published": "2022-08-03",
+      "pages": 208,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784909753137"
+    }
+  },
+  "isbn-9784750356129": {
+    "title": "フェミニスト男子の育て方 ジェンダー、同意、共感について伝えよう",
+    "author": "ボビー・ウェグナー 著・上田勢子 訳",
+    "url": "https://www.hanmoto.com/bd/isbn/9784750356129",
+    "amazon": "https://www.amazon.co.jp/dp/4750356123",
+    "cover": {
+      "credit": "ボビー・ウェグナー 著・上田勢子 訳『フェミニスト男子の育て方 ジェンダー、同意、共感について伝えよう』（明石書店刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784750356129",
+      "file": "9784750356129.jpg",
+      "image": "https://cover.openbd.jp/9784750356129.jpg",
+      "publisher": "明石書店",
+      "source": "https://www.hanmoto.com/bd/isbn/9784750356129",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNで書影利用可・連絡不要を確認。無加工の原画像と書名・全著訳者・出版社の出典を本紹介に掲載。",
+      "sha256": "617b0f9720b73aec4ac32426d10676559a8ef00b9f7be420e4f0b7c4492b5910",
+      "width": 200,
+      "height": 305
+    },
+    "metadata": {
+      "isbn": "9784750356129",
+      "format": "単行本",
+      "published": "2023-07-14",
+      "pages": 272,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784750356129"
+    }
+  },
+  "isbn-9784476033243": {
+    "title": "親ケア奮闘記 がんばれ、母さん。たのむよ、父さん。",
+    "author": "横井孝治 著",
+    "url": "https://www.hanmoto.com/bd/isbn/9784476033243",
+    "amazon": "https://www.amazon.co.jp/dp/4476033245",
+    "cover": {
+      "credit": "横井孝治 著『親ケア奮闘記 がんばれ、母さん。たのむよ、父さん。』（第三文明社刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784476033243",
+      "file": "9784476033243.jpg",
+      "image": "https://img.hanmoto.com/bd/img/9784476033243_600.jpg?lastupdated=2016-09-08T08%3A13%3A09%2B09%3A00",
+      "publisher": "第三文明社",
+      "source": "https://www.hanmoto.com/bd/isbn/9784476033243",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNで書影利用可・連絡不要を確認。無加工の原画像と書名・全著訳者・出版社の出典を本紹介に掲載。",
+      "sha256": "82c767f6fcebb48b004a6e67e6ffbbab72bc40d3e039d41b9944803f8db94077",
+      "width": 353,
+      "height": 500
+    },
+    "metadata": {
+      "isbn": "9784476033243",
+      "format": "単行本",
+      "published": "2013-10-31",
+      "pages": 288,
+      "pages_source": "https://daisanbunmei.co.jp/books/book.php?mt=1&no=03324"
+    }
+  },
+  "isbn-9784004320289": {
+    "title": "介護格差",
+    "author": "結城康博 著",
+    "url": "https://www.hanmoto.com/bd/isbn/9784004320289",
+    "amazon": "https://www.amazon.co.jp/dp/4004320283",
+    "cover": {
+      "credit": "結城康博 著『介護格差』（岩波書店刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784004320289",
+      "file": "9784004320289.jpg",
+      "image": "https://img.hanmoto.com/bd/img/9784004320289_600.jpg?lastupdated=2024-08-09T10%3A24%3A52%2B09%3A00",
+      "publisher": "岩波書店",
+      "source": "https://www.hanmoto.com/bd/isbn/9784004320289",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNで書影利用可・連絡不要を確認。無加工の原画像と書名・全著訳者・出版社の出典を本紹介に掲載。",
+      "sha256": "76873490512466a3a2cc1121630f3145a108d0d3f76507b6dcb298ea58249f95",
+      "width": 600,
+      "height": 970
+    },
+    "metadata": {
+      "isbn": "9784004320289",
+      "format": "新書",
+      "published": "2024-08-22",
+      "pages": 270,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784004320289"
+    }
+  },
+  "isbn-9784905197096": {
+    "title": "プルーストが読みきれない あるいは中年男性がビジネスケアラーになるための心構えについて",
+    "author": "高橋文樹 著",
+    "url": "https://www.hanmoto.com/bd/isbn/9784905197096",
+    "amazon": "https://www.amazon.co.jp/dp/4905197090",
+    "cover": {
+      "credit": "高橋文樹 著『プルーストが読みきれない あるいは中年男性がビジネスケアラーになるための心構えについて』（破滅派刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784905197096",
+      "file": "9784905197096.jpg",
+      "image": "https://cover.openbd.jp/9784905197096.jpg",
+      "publisher": "破滅派",
+      "source": "https://www.hanmoto.com/bd/isbn/9784905197096",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNで書影利用可・連絡不要を確認。無加工の原画像と書名・全著訳者・出版社の出典を本紹介に掲載。",
+      "sha256": "cd32edd1e7ea172d2d6fa42c5919c9241a4edaa6abeb7e78ccef1cd483158556",
+      "width": 200,
+      "height": 320
+    },
+    "metadata": {
+      "isbn": "9784905197096",
+      "format": "単行本",
+      "published": "2026-09-08",
+      "pages": 192,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784905197096"
+    }
+  },
+  "isbn-9784434340031": {
+    "title": "ハートレス・ケア",
+    "author": "小原瑞樹 著",
+    "url": "https://www.hanmoto.com/bd/isbn/9784434340031",
+    "amazon": "https://www.amazon.co.jp/dp/4434340034",
+    "cover": {
+      "credit": "小原瑞樹 著『ハートレス・ケア』（opsol book刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784434340031",
+      "file": "9784434340031.jpg",
+      "image": "https://cover.openbd.jp/9784434340031.jpg",
+      "publisher": "opsol book",
+      "source": "https://www.hanmoto.com/bd/isbn/9784434340031",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムの個別ISBNで書影利用可・連絡不要を確認。無加工の原画像と書名・全著訳者・出版社の出典を本紹介に掲載。",
+      "sha256": "0521767081eebd2ee63c6bd8f10132b6f003c3deb76cda8c79f4efebc81047d6",
+      "width": 200,
+      "height": 294
+    },
+    "metadata": {
+      "isbn": "9784434340031",
+      "format": "単行本",
+      "published": "2024-09-03",
+      "pages": 328,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784434340031"
+    }
   }
 }
