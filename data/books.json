@@ -29001,5 +29001,33 @@
       "pages": 208,
       "pages_source": "https://www.shinchosha.co.jp/book/610593/"
     }
+  },
+  "isbn-9784759221770": {
+    "title": "対話が開く人権教育 子どもの尊厳を守る教室のつくりかた",
+    "author": "山中信幸",
+    "url": "https://www.hanmoto.com/bd/isbn/9784759221770",
+    "amazon": "https://www.amazon.co.jp/dp/4759221778",
+    "cover": {
+      "credit": "山中信幸『対話が開く人権教育 子どもの尊厳を守る教室のつくりかた』（解放出版社刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784759221770",
+      "file": "9784759221770.jpg",
+      "image": "https://cover.openbd.jp/9784759221770.jpg",
+      "publisher": "解放出版社",
+      "source": "https://www.hanmoto.com/bd/isbn/9784759221770",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムのISBN詳細で書影利用可・連絡不要を同日確認。原画像無加工、書名・全著訳者・出版社の出典を近接表示。",
+      "sha256": "74f94543659241ee02966475306c6b9ec290a6ba126bc26d1c8ab0d873c8ecaf",
+      "width": 200,
+      "height": 289
+    },
+    "metadata": {
+      "isbn": "9784759221770",
+      "format": "単行本",
+      "published": "2026-07-09",
+      "pages": 264,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784759221770"
+    }
   }
 }
