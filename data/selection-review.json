@@ -11697,5 +11697,101 @@
       "pa-housework",
       "c-dialogue"
     ]
+  },
+  "n093-04|understand": {
+    "before": [],
+    "changes": [
+      {
+        "selected": "isbn-9784106105937",
+        "source": "https://www.shinchosha.co.jp/book/610593/",
+        "reason": "休む時間は取っているのに夜眠れず疲れが重なるなら、長く不眠を経験した椎名誠の随筆から、眠れない夜を過ごす一人の人の生活を知りたい。個人の体験として読み、自己判断で治療法を試す本ではない。"
+      },
+      {
+        "selected": "isbn-9784788511903",
+        "source": "https://www.hanmoto.com/bd/isbn/9784788511903",
+        "reason": "十分に休んだつもりでも眠りの時間や質が気になるなら、体内時計や眠りの仕組みを研究データとともに説明する入門書から、睡眠を取り巻く条件を整理したい。"
+      },
+      {
+        "selected": "isbn-9784865784381",
+        "source": "https://www.hanmoto.com/bd/isbn/9784865784381",
+        "reason": "疲れが残ると休み方が悪いのではないかと責めがちなとき、休息の意味が時代によって変わってきた歴史を読み、休みを成果や効率だけで測らない見方を考えたい。疲労が続くときは医療機関へ相談することも大切。"
+      }
+    ],
+    "reviewed": "2026-12-29",
+    "after": [
+      "isbn-9784106105937",
+      "isbn-9784788511903",
+      "isbn-9784865784381"
+    ]
+  },
+  "n043-01|understand": {
+    "before": [
+      "isbn-9784480684912",
+      "isbn-9784480439291",
+      "isbn-9784480684400"
+    ],
+    "changes": [],
+    "reviewed": "2026-12-29",
+    "after": [
+      "isbn-9784480684912",
+      "isbn-9784480439291",
+      "isbn-9784480684400"
+    ]
+  },
+  "n083-06|change": {
+    "before": [
+      "isbn-9784480874122",
+      "isbn-9784480879127",
+      "isbn-9784480879158"
+    ],
+    "changes": [],
+    "reviewed": "2026-12-29",
+    "after": [
+      "isbn-9784480874122",
+      "isbn-9784480879127",
+      "isbn-9784480879158"
+    ]
+  },
+  "n046-02|understand": {
+    "before": [
+      "s9784791633746",
+      "b-not-angry",
+      "ud-reflection"
+    ],
+    "changes": [
+      {
+        "replaced": "s9784791633746",
+        "selected": "isbn-9784480432902",
+        "source": "https://www.chikumashobo.co.jp/product/9784480432902/",
+        "reason": "怒ってから後悔するという流れを繰り返すなら、怒りを扱う九つのレッスンを読み、その感情が大きくなった場面と自分の対応を分けて振り返りたい。"
+      }
+    ],
+    "reviewed": "2026-12-29",
+    "after": [
+      "isbn-9784480432902",
+      "b-not-angry",
+      "ud-reflection"
+    ]
+  },
+  "n083-07|change": {
+    "before": [
+      "isbn-9784480437051",
+      "ua-craft-object",
+      "isbn-9784480432636"
+    ],
+    "changes": [
+      {
+        "replaced": "ua-craft-object",
+        "selected": "isbn-9784104350032",
+        "source": "https://www.shinchosha.co.jp/book/435003/",
+        "reason": "形が似た家具を見比べて決められないとき、建築家の中村好文が窓や家具など居心地をつくる細部を図や写真で示した本から、使う場所と家具の関係を考えたい。"
+      }
+    ],
+    "reviewed": "2026-12-29",
+    "after": [
+      "isbn-9784480437051",
+      "isbn-9784104350032",
+      "isbn-9784480432636"
+    ]
   }
 }

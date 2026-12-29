@@ -28973,5 +28973,33 @@
       "pages": 176,
       "pages_source": "https://www.chikumashobo.co.jp/product/9784480684974/"
     }
+  },
+  "isbn-9784106105937": {
+    "title": "ぼくは眠れない",
+    "author": "椎名誠",
+    "url": "https://www.shinchosha.co.jp/book/610593/",
+    "amazon": "https://www.amazon.co.jp/dp/4106105934",
+    "cover": {
+      "credit": "椎名誠『ぼくは眠れない』（新潮社刊）",
+      "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+      "file": "9784106105937.jpg",
+      "image": "https://www.shinchosha.co.jp/images_v2/book/cover/610593/610593_xl.jpg",
+      "publisher": "新潮社",
+      "source": "https://www.shinchosha.co.jp/book/610593/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.shinchosha.co.jp/help/ask.html",
+      "conditions": "出版社の書籍紹介用公式書影の条件を同日確認済み。原画像無加工、書名・全著訳者・出版社の出典を近接表示。",
+      "sha256": "0a0e4f5d3ec5842c62073cee7ee43a78d495fca5222ed789301a9341df7dd3d0",
+      "width": 312,
+      "height": 500
+    },
+    "metadata": {
+      "isbn": "9784106105937",
+      "format": "新潮新書",
+      "published": "2014-11-17",
+      "pages": 208,
+      "pages_source": "https://www.shinchosha.co.jp/book/610593/"
+    }
   }
 }
