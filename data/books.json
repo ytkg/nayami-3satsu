@@ -27932,5 +27932,145 @@
       "pages": 400,
       "pages_source": "https://www.shinchosha.co.jp/book/120242/"
     }
+  },
+  "isbn-9784480439055": {
+    "title": "娘の学校",
+    "author": "なだいなだ 著",
+    "url": "https://www.chikumashobo.co.jp/product/9784480439055/",
+    "amazon": "https://www.amazon.co.jp/dp/4480439056",
+    "cover": {
+      "credit": "なだいなだ 著『娘の学校』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480439055.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480439055.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480439055/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "出版社の書籍紹介用公式書影の条件を同日確認済み。原画像無加工、書名・全著訳者・出版社の出典を近接表示。",
+      "sha256": "5d7f3572d652e2f1cdcfaaee48b565ce39de4a3b6e89f0fad284d4b649f502de",
+      "width": 852,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "9784480439055",
+      "format": "ちくま文庫",
+      "published": "2023-09-07",
+      "pages": 304,
+      "pages_source": "https://www.chikumashobo.co.jp/product/9784480439055/"
+    }
+  },
+  "isbn-9784480878786": {
+    "title": "子育ては諭吉に学べ！",
+    "author": "齋藤孝 著",
+    "url": "https://www.chikumashobo.co.jp/product/9784480878786/",
+    "amazon": "https://www.amazon.co.jp/dp/4480878785",
+    "cover": {
+      "credit": "齋藤孝 著『子育ては諭吉に学べ！』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480878786.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480878786.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480878786/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "出版社の書籍紹介用公式書影の条件を同日確認済み。原画像無加工、書名・全著訳者・出版社の出典を近接表示。",
+      "sha256": "b87442d372d26c46c5c737da121512ab7fa5be01c33bf417654018d178bd5a38",
+      "width": 827,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "9784480878786",
+      "format": "単行本",
+      "published": "2014-08-25",
+      "pages": 208,
+      "pages_source": "https://www.chikumashobo.co.jp/product/9784480878786/"
+    }
+  },
+  "isbn-9784480440778": {
+    "title": "新編 黒柳徹子の一生懸命対談",
+    "author": "黒柳徹子 著",
+    "url": "https://www.chikumashobo.co.jp/product/9784480440778/",
+    "amazon": "https://www.amazon.co.jp/dp/4480440771",
+    "cover": {
+      "credit": "黒柳徹子 著『新編 黒柳徹子の一生懸命対談』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480440778.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480440778.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480440778/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "出版社の書籍紹介用公式書影の条件を同日確認済み。原画像無加工、書名・全著訳者・出版社の出典を近接表示。",
+      "sha256": "613986bbe80294820166d106ea5281dc7d75e8f41864363da40de0e03b90c70e",
+      "width": 852,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "9784480440778",
+      "format": "ちくま文庫",
+      "published": "2025-12-10",
+      "pages": 384,
+      "pages_source": "https://www.chikumashobo.co.jp/product/9784480440778/"
+    }
+  },
+  "isbn-9784480025777": {
+    "title": "三島由紀夫レター教室",
+    "author": "三島由紀夫 著／山本容子 挿画／群ようこ 解説",
+    "url": "https://www.chikumashobo.co.jp/product/9784480025777/",
+    "amazon": "https://www.amazon.co.jp/dp/4480025774",
+    "cover": {
+      "credit": "三島由紀夫 著／山本容子 挿画／群ようこ 解説『三島由紀夫レター教室』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480025777.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480025777.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480025777/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "出版社の書籍紹介用公式書影の条件を同日確認済み。原画像無加工、書名・全著訳者・出版社の出典を近接表示。",
+      "sha256": "c35f1bdaaec30431ddde32276e4989404667ef872a3be5d39b3a77230e93ee9c",
+      "width": 843,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "9784480025777",
+      "format": "ちくま文庫",
+      "published": "1991-12-04",
+      "pages": 240,
+      "pages_source": "https://www.chikumashobo.co.jp/product/9784480025777/"
+    }
+  },
+  "isbn-9784101307022": {
+    "title": "錦繍",
+    "author": "宮本輝",
+    "url": "https://www.shinchosha.co.jp/book/130702/",
+    "amazon": "https://www.amazon.co.jp/dp/4101307024",
+    "cover": {
+      "credit": "宮本輝『錦繍』（新潮社刊）",
+      "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+      "file": "9784101307022.jpg",
+      "image": "https://www.shinchosha.co.jp/images_v2/book/cover/130702/130702_xl.jpg",
+      "publisher": "新潮社",
+      "source": "https://www.shinchosha.co.jp/book/130702/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.shinchosha.co.jp/help/ask.html",
+      "conditions": "出版社の書籍紹介用公式書影の条件を同日確認済み。原画像無加工、書名・全著訳者・出版社の出典を近接表示。",
+      "sha256": "430ad4ffc84add8e83a4021c6eac6e0df754ca2f6e496aca0208a677e91d9b2c",
+      "width": 423,
+      "height": 600
+    },
+    "metadata": {
+      "isbn": "9784101307022",
+      "format": "新潮文庫",
+      "published": "1985-05-28",
+      "pages": 272,
+      "pages_source": "https://www.shinchosha.co.jp/book/130702/"
+    }
   }
 }

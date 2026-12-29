@@ -10743,5 +10743,97 @@
       "e-own-time",
       "isbn-9784910108117"
     ]
+  },
+  "n040-07|understand": {
+    "before": [
+      "e9784781671840",
+      "chat",
+      "h681146"
+    ],
+    "changes": [
+      {
+        "replaced": "e9784781671840",
+        "selected": "isbn-9784101307022",
+        "source": "https://www.shinchosha.co.jp/book/130702/",
+        "reason": "顔を合わせると気持ちが高ぶり過去の傷を話せないとき、手紙で時間をかけて語り合う二人の心情から、伝える方法や間の取り方を考えたい。"
+      },
+      {
+        "replaced": "chat",
+        "selected": "isbn-9784910693019",
+        "source": "https://www.hanmoto.com/bd/isbn/9784910693019",
+        "reason": "本音を言い合うだけではお互いを責めてしまうなら、相手が言葉の奥で何を感じ何を必要としているのか、共感的に聴く方法を知りたい。"
+      },
+      {
+        "replaced": "h681146",
+        "selected": "isbn-9784480072184",
+        "source": "https://www.chikumashobo.co.jp/product/9784480072184/",
+        "reason": "喧嘩が始まると意図とは違う怒りが表に出てしまうとき、感情が生まれる仕組みを知り、話し合いの前に自分の気持ちを整える視点を持ちたい。"
+      }
+    ],
+    "reviewed": "2026-12-29",
+    "after": [
+      "isbn-9784101307022",
+      "isbn-9784910693019",
+      "isbn-9784480072184"
+    ]
+  },
+  "n016-07|change": {
+    "before": [
+      "isbn-9784480687555",
+      "c-dialogue",
+      "s9784791624980"
+    ],
+    "changes": [
+      {
+        "replaced": "isbn-9784480687555",
+        "selected": "isbn-9784480025777",
+        "source": "https://www.chikumashobo.co.jp/product/9784480025777/",
+        "reason": "メッセージを自分から送るときに文面が浮かばないなら、手紙に表れる五人の個性や失敗を読み、完璧な挨拶にこだわらずどんな書き方なら気持ちを伝えられるか考えたい。"
+      },
+      {
+        "replaced": "c-dialogue",
+        "selected": "isbn-9784480440778",
+        "source": "https://www.chikumashobo.co.jp/product/9784480440778/",
+        "reason": "何を話題にすればいいか悩むとき、黒柳徹子がそれぞれの相手の経験や仕事に関心を持って会話を始める様子から、連絡のきっかけになる素朴な好奇心を思い出したい。"
+      },
+      {
+        "replaced": "s9784791624980",
+        "selected": "c-dialogue",
+        "source": "https://www.chikumashobo.co.jp/product/9784480072290/",
+        "reason": "連絡してからどんな会話をしたいのか見えないとき、相手の話を聞いて自分の考えも伝える対話の考え方を学び、やり取りを急いで成功させようとしないようにしたい。"
+      }
+    ],
+    "reviewed": "2026-12-29",
+    "after": [
+      "isbn-9784480025777",
+      "isbn-9784480440778",
+      "c-dialogue"
+    ]
+  },
+  "n073-05|understand": {
+    "before": [],
+    "changes": [
+      {
+        "selected": "isbn-9784480878786",
+        "source": "https://www.chikumashobo.co.jp/product/9784480878786/",
+        "reason": "子どもの友達の選び方に介入しすぎるとき、親友の有無よりも心を開いて多くの人と付き合うことを重んじる福澤諭吉の教育観を手がかりに、子どもの交友を見守りたい。"
+      },
+      {
+        "selected": "isbn-9784480439055",
+        "source": "https://www.chikumashobo.co.jp/product/9784480439055/",
+        "reason": "親が自分の常識から望ましい友達を決めたくなるとき、娘たちに考えることを促す父の言葉を読み、子どもが自分で選び考える余地を残すことを考えたい。"
+      },
+      {
+        "selected": "isbn-9784866161587",
+        "source": "https://www.hanmoto.com/bd/isbn/9784866161587",
+        "reason": "子どもの対人関係が心配なとき、親が友達を選ぶのではなく、気持ちを伝えたり相手の反応を受け止めたりできるように具体的な支援方法を知りたい。"
+      }
+    ],
+    "reviewed": "2026-12-29",
+    "after": [
+      "isbn-9784480878786",
+      "isbn-9784480439055",
+      "isbn-9784866161587"
+    ]
   }
 }
