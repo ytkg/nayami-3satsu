@@ -9131,33 +9131,6 @@
       "pages": 272
     }
   },
-  "isbn-9784480438676": {
-    "title": "できない相談 ——ｐｉｅｃｅ ｏｆ ｒｅｓｉｓｔａｎｃｅ",
-    "author": "森絵都",
-    "url": "https://www.chikumashobo.co.jp/product/9784480438676/",
-    "amazon": "https://www.amazon.co.jp/dp/448043867X",
-    "cover": {
-      "credit": "森絵都『できない相談 ——ｐｉｅｃｅ ｏｆ ｒｅｓｉｓｔａｎｃｅ』（筑摩書房刊）",
-      "evidence": "https://www.chikumashobo.co.jp/contact/",
-      "file": "9784480438676.jpg",
-      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480438676.jpg",
-      "publisher": "筑摩書房",
-      "source": "https://www.chikumashobo.co.jp/product/9784480438676/",
-      "review_status": "allowed-book-introduction",
-      "checked": "2026-12-25",
-      "rights_url": "https://www.chikumashobo.co.jp/contact/",
-      "conditions": "公式書影を加工せず、書名・全著訳者名・発行元を近接表示する本の紹介用途",
-      "sha256": "649f52a297df1c70c4f409dba42c2da8c7fa87282afffaee2838237c38d94d84",
-      "width": 852,
-      "height": 1200
-    },
-    "metadata": {
-      "isbn": "978-4-480-43867-6",
-      "format": "文庫判",
-      "published": "2023-03-09",
-      "pages": 224
-    }
-  },
   "isbn-9784480879042": {
     "title": "拝啓 元トモ様",
     "author": "ＴＢＳラジオ「ライムスター宇多丸のウィークエンドシャッフル」",
@@ -28071,6 +28044,230 @@
       "published": "1985-05-28",
       "pages": 272,
       "pages_source": "https://www.shinchosha.co.jp/book/130702/"
+    }
+  },
+  "isbn-9784788516144": {
+    "title": "いま生きているという冒険 増補新版",
+    "author": "石川直樹",
+    "url": "https://www.hanmoto.com/bd/isbn/9784788516144",
+    "amazon": "https://www.amazon.co.jp/dp/4788516144",
+    "cover": {
+      "credit": "石川直樹『いま生きているという冒険 増補新版』（新曜社刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784788516144",
+      "file": "9784788516144.jpg",
+      "image": "https://img.hanmoto.com/bd/img/9784788516144_600.jpg?lastupdated=2019-07-11T11%3A30%3A50%2B09%3A00",
+      "publisher": "新曜社",
+      "source": "https://www.hanmoto.com/bd/isbn/9784788516144",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムのISBN詳細で書影利用可・連絡不要を同日確認。原画像無加工、書名・全著訳者・出版社の出典を近接表示。",
+      "sha256": "fa1fbece13c3c29ebd6c69d9db4eb6cc1716586c038c46befcb124516944fa15",
+      "width": 600,
+      "height": 884
+    },
+    "metadata": {
+      "isbn": "9784788516144",
+      "format": "単行本",
+      "published": "2019-05-15",
+      "pages": 320,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784788516144"
+    }
+  },
+  "isbn-9784480689009": {
+    "title": "僕らが世界に出る理由",
+    "author": "石井光太",
+    "url": "https://www.chikumashobo.co.jp/product/9784480689009/",
+    "amazon": "https://www.amazon.co.jp/dp/4480689001",
+    "cover": {
+      "credit": "石井光太『僕らが世界に出る理由』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480689009.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480689009.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480689009/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "出版社の書籍紹介用公式書影の条件を同日確認済み。原画像無加工、書名・全著訳者・出版社の出典を近接表示。",
+      "sha256": "3d83cf35b3f4e21b50913814a0e2b6501fbdeee1eb3ccc49b069b5adcdd69c32",
+      "width": 738,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "9784480689009",
+      "format": "ちくまプリマー新書",
+      "published": "2013-07-08",
+      "pages": 224,
+      "pages_source": "https://www.chikumashobo.co.jp/product/9784480689009/"
+    }
+  },
+  "isbn-9784101801827": {
+    "title": "青ノ果テ―花巻農芸高校地学部の夏―",
+    "author": "伊与原新",
+    "url": "https://www.shinchosha.co.jp/book/180182/",
+    "amazon": "https://www.amazon.co.jp/dp/4101801827",
+    "cover": {
+      "credit": "伊与原新『青ノ果テ―花巻農芸高校地学部の夏―』（新潮社刊）",
+      "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+      "file": "9784101801827.jpg",
+      "image": "https://www.shinchosha.co.jp/images_v2/book/cover/180182/180182_xl.jpg",
+      "publisher": "新潮社",
+      "source": "https://www.shinchosha.co.jp/book/180182/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.shinchosha.co.jp/help/ask.html",
+      "conditions": "出版社の書籍紹介用公式書影の条件を同日確認済み。原画像無加工、書名・全著訳者・出版社の出典を近接表示。",
+      "sha256": "f76aa8e183194c45010b9277a476c03ab72a1fdfc6faf0cde7b7c8f7e19296a1",
+      "width": 421,
+      "height": 600
+    },
+    "metadata": {
+      "isbn": "9784101801827",
+      "format": "新潮文庫nex",
+      "published": "2020-01-29",
+      "pages": 288,
+      "pages_source": "https://www.shinchosha.co.jp/book/180182/"
+    }
+  },
+  "isbn-9784480818584": {
+    "title": "ルポ 自助2020－",
+    "author": "石井光太",
+    "url": "https://www.chikumashobo.co.jp/product/9784480818584/",
+    "amazon": "https://www.amazon.co.jp/dp/4480818588",
+    "cover": {
+      "credit": "石井光太『ルポ 自助2020－』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480818584.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480818584.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480818584/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "出版社の書籍紹介用公式書影の条件を同日確認済み。原画像無加工、書名・全著訳者・出版社の出典を近接表示。",
+      "sha256": "5fd51ace338967444a5e5f13f9ec6804ab483078b23f90efcae919e204788b25",
+      "width": 830,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "9784480818584",
+      "format": "単行本",
+      "published": "2022-01-31",
+      "pages": 256,
+      "pages_source": "https://www.chikumashobo.co.jp/product/9784480818584/"
+    }
+  },
+  "isbn-9784480430151": {
+    "title": "包帯クラブ",
+    "author": "天童荒太",
+    "url": "https://www.chikumashobo.co.jp/product/9784480430151/",
+    "amazon": "https://www.amazon.co.jp/dp/4480430156",
+    "cover": {
+      "credit": "天童荒太『包帯クラブ』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480430151.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480430151.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480430151/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "出版社の書籍紹介用公式書影の条件を同日確認済み。原画像無加工、書名・全著訳者・出版社の出典を近接表示。",
+      "sha256": "27586fe1df69202609af1c5543888a51ba5d922245eddee66a21ae2e28fa0f7c",
+      "width": 852,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "9784480430151",
+      "format": "ちくま文庫",
+      "published": "2013-06-10",
+      "pages": 240,
+      "pages_source": "https://www.chikumashobo.co.jp/product/9784480430151/"
+    }
+  },
+  "isbn-9784251011060": {
+    "title": "やまねこのこんにちは",
+    "author": "はせがわさとみ",
+    "url": "https://www.hanmoto.com/bd/isbn/9784251011060",
+    "amazon": "https://www.amazon.co.jp/dp/4251011066",
+    "cover": {
+      "credit": "はせがわさとみ『やまねこのこんにちは』（あかね書房刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784251011060",
+      "file": "9784251011060.jpg",
+      "image": "https://img.hanmoto.com/bd/img/9784251011060_600.jpg?lastupdated=2019-09-26T16%3A16%3A19%2B09%3A00",
+      "publisher": "あかね書房",
+      "source": "https://www.hanmoto.com/bd/isbn/9784251011060",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムのISBN詳細で書影利用可・連絡不要を同日確認。原画像無加工、書名・全著訳者・出版社の出典を近接表示。",
+      "sha256": "574e4fef96d31f81747150b1edb2f1398428d138e3e40465a699f7e9c4f37b3b",
+      "width": 600,
+      "height": 749
+    },
+    "metadata": {
+      "isbn": "9784251011060",
+      "format": "単行本",
+      "published": "2019-10-21",
+      "pages": 63,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784251011060"
+    }
+  },
+  "isbn-9784103355335": {
+    "title": "あいにくあんたのためじゃない",
+    "author": "柚木麻子",
+    "url": "https://www.shinchosha.co.jp/book/335533/",
+    "amazon": "https://www.amazon.co.jp/dp/4103355336",
+    "cover": {
+      "credit": "柚木麻子『あいにくあんたのためじゃない』（新潮社刊）",
+      "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+      "file": "9784103355335.jpg",
+      "image": "https://www.shinchosha.co.jp/images_v2/book/cover/335533/335533_xl.jpg",
+      "publisher": "新潮社",
+      "source": "https://www.shinchosha.co.jp/book/335533/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.shinchosha.co.jp/help/ask.html",
+      "conditions": "出版社の書籍紹介用公式書影の条件を同日確認済み。原画像無加工、書名・全著訳者・出版社の出典を近接表示。",
+      "sha256": "a2f8fd6544293255064a85e2584eddd5d963acee56c6dc959d4b50f6b15bb692",
+      "width": 412,
+      "height": 600
+    },
+    "metadata": {
+      "isbn": "9784103355335",
+      "format": "単行本",
+      "published": "2024-03-21",
+      "pages": 256,
+      "pages_source": "https://www.shinchosha.co.jp/book/335533/"
+    }
+  },
+  "isbn-9784750517223": {
+    "title": "家族",
+    "author": "村井理子",
+    "url": "https://www.hanmoto.com/bd/isbn/9784750517223",
+    "amazon": "https://www.amazon.co.jp/dp/4750517224",
+    "cover": {
+      "credit": "村井理子『家族』（亜紀書房刊）",
+      "evidence": "https://www.hanmoto.com/bd/isbn/9784750517223",
+      "file": "9784750517223.jpg",
+      "image": "https://cover.openbd.jp/9784750517223.jpg",
+      "publisher": "亜紀書房",
+      "source": "https://www.hanmoto.com/bd/isbn/9784750517223",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.hanmoto.com/use_bibliographic_information",
+      "conditions": "版元ドットコムのISBN詳細で書影利用可・連絡不要を同日確認。原画像無加工、書名・全著訳者・出版社の出典を近接表示。",
+      "sha256": "45c63d3cde73d3d9cca2691a6de307c7e9e045e8a4d18406fe2c547c2b3132e7",
+      "width": 200,
+      "height": 289
+    },
+    "metadata": {
+      "isbn": "9784750517223",
+      "format": "単行本",
+      "published": "2022-01-22",
+      "pages": 192,
+      "pages_source": "https://www.hanmoto.com/bd/isbn/9784750517223"
     }
   }
 }
